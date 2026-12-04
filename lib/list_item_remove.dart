@@ -1,3 +1,4 @@
+
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
@@ -12,7 +13,19 @@ class InboxApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: ThemeData.dark(),
+      theme: ThemeData(
+        brightness: Brightness.light,
+        scaffoldBackgroundColor: const Color(0xFFF5F6FA),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFFB817D9),
+          brightness: Brightness.light,
+        ),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Color(0xFFB817D9),
+          foregroundColor: Colors.white,
+          elevation: 0,
+        ),
+      ),
       home: const InboxScreen(),
     );
   }
@@ -27,23 +40,19 @@ class InboxMessage {
   final String name;
   final String subject;
   final String description;
-  final String time;
   final bool unread;
-  final bool starred;
 
   const InboxMessage({
     required this.id,
     required this.name,
     required this.subject,
     required this.description,
-    required this.time,
     this.unread = false,
-    this.starred = false,
   });
 }
 
 // -----------------------------------------------------------------------------
-// PARTICLE MODEL
+// DELETE PARTICLE MODEL
 // -----------------------------------------------------------------------------
 
 class Particle {
@@ -88,9 +97,7 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit. '
           'Suspendisse potenti. Nam suscipit.',
-      time: '11:45 PM',
       unread: true,
-      starred: true,
     ),
     const InboxMessage(
       id: 2,
@@ -99,9 +106,7 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Vestibulum consectetur augue non lacus vulputate '
           'mattis. Sed vitae neque.',
-      time: '11:45 PM',
       unread: true,
-      starred: true,
     ),
     const InboxMessage(
       id: 3,
@@ -110,7 +115,6 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit. '
           'Vestibulum ante ipsum.',
-      time: '11:45 PM',
     ),
     const InboxMessage(
       id: 4,
@@ -119,7 +123,6 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit. '
           'Donec tincidunt.',
-      time: '11:45 PM',
       unread: true,
     ),
     const InboxMessage(
@@ -129,7 +132,6 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Vestibulum consectetur augue non lacus vulputate '
           'mattis. Sed vitae neque.',
-      time: '11:45 PM',
       unread: true,
     ),
     const InboxMessage(
@@ -139,7 +141,6 @@ class _InboxScreenState extends State<InboxScreen>
       description:
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit. '
           'Suspendisse potenti.',
-      time: '11:45 PM',
     ),
   ];
 
@@ -155,7 +156,7 @@ class _InboxScreenState extends State<InboxScreen>
     Color(0xFFD946EF),
     Color(0xFFB026FF),
     Color(0xFF8B5CF6),
-    Color(0xFF00D4FF),
+    Color(0xFF00BFEA),
     Color(0xFFFFFFFF),
   ];
 
@@ -200,7 +201,6 @@ class _InboxScreenState extends State<InboxScreen>
       name: 'New User $_nextId',
       subject: 'New message notification',
       description: 'This is a newly added inbox message.',
-      time: 'Now',
       unread: true,
     );
 
@@ -228,13 +228,14 @@ class _InboxScreenState extends State<InboxScreen>
 
     _particles.clear();
 
-    // Bottom particles start first; top particles start last.
     for (int i = 0; i < 260; i++) {
       final x = random.nextDouble() * width;
       final y = random.nextDouble() * height;
       final progressY = y / height;
+
       final delay = (1 - progressY) * 0.58 +
           random.nextDouble() * 0.12;
+
       final velocityX = (random.nextDouble() - 0.5) * 75;
       final velocityY = -(25 + random.nextDouble() * 85);
 
@@ -242,10 +243,10 @@ class _InboxScreenState extends State<InboxScreen>
         Particle(
           position: Offset(x, y),
           velocity: Offset(velocityX, velocityY),
-          // Smaller particles: approximately 0.7–1.9 logical pixels.
           size: 0.7 + random.nextDouble() * 1.2,
           delay: delay,
-          color: _particleColors[random.nextInt(_particleColors.length)],
+          color: _particleColors[
+              random.nextInt(_particleColors.length)],
         ),
       );
     }
@@ -270,8 +271,6 @@ class _InboxScreenState extends State<InboxScreen>
 
     final itemSize = itemObject.size;
 
-    // Prepare particles, then start the particle and collapse animations
-    // together so the particles remain aligned with the disappearing card.
     _createParticles(itemSize);
 
     _messages.removeAt(index);
@@ -294,11 +293,14 @@ class _InboxScreenState extends State<InboxScreen>
               animation: _particleController,
               builder: (context, child) {
                 final progress = _particleController.value;
+
                 return Stack(
                   clipBehavior: Clip.hardEdge,
                   children: [
                     ClipPath(
-                      clipper: BottomToTopClipper(progress: progress),
+                      clipper: BottomToTopClipper(
+                        progress: progress,
+                      ),
                       child: _buildMessageCard(
                         removedMessage,
                         showDelete: false,
@@ -345,7 +347,7 @@ class _InboxScreenState extends State<InboxScreen>
 
     final result = await showMenu<String>(
       context: context,
-      color: const Color(0xFF292942),
+      color: Colors.white,
       position: RelativeRect.fromLTRB(
         localPosition.dx,
         localPosition.dy,
@@ -363,7 +365,10 @@ class _InboxScreenState extends State<InboxScreen>
                 size: 20,
               ),
               SizedBox(width: 10),
-              Text('Delete'),
+              Text(
+                'Delete',
+                style: TextStyle(color: Color(0xFF292942)),
+              ),
             ],
           ),
         ),
@@ -392,9 +397,15 @@ class _InboxScreenState extends State<InboxScreen>
     return Container(
       key: _itemKeys[message.id],
       width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(18, 13, 14, 13),
+      padding: const EdgeInsets.fromLTRB(18, 15, 14, 15),
       decoration: const BoxDecoration(
-        color: Color(0xFF22223E),
+        color: Colors.white,
+        border: Border(
+          bottom: BorderSide(
+            color: Color(0xFFECEEF3),
+            width: 1,
+          ),
+        ),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -405,11 +416,11 @@ class _InboxScreenState extends State<InboxScreen>
               right: 10,
             ),
             child: Container(
-              width: 6,
-              height: 6,
+              width: 7,
+              height: 7,
               decoration: BoxDecoration(
                 color: message.unread
-                    ? const Color(0xFFD42BFF)
+                    ? const Color(0xFFB817D9)
                     : Colors.transparent,
                 shape: BoxShape.circle,
               ),
@@ -424,70 +435,50 @@ class _InboxScreenState extends State<InboxScreen>
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
-                    color: Colors.white,
+                    color: const Color(0xFF25253A),
                     fontSize: 14,
                     fontWeight: message.unread
                         ? FontWeight.bold
                         : FontWeight.w500,
                   ),
                 ),
-                const SizedBox(height: 3),
+                const SizedBox(height: 4),
                 Text(
                   message.subject,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    color: Color(0xFFD0CDE0),
-                    fontSize: 11,
+                    color: Color(0xFF55566A),
+                    fontSize: 12,
+                    fontWeight: FontWeight.w500,
                   ),
                 ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 5),
                 Text(
                   message.description,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    color: Color(0xFF9998B5),
-                    fontSize: 10,
-                    height: 1.35,
+                    color: Color(0xFF85869A),
+                    fontSize: 11,
+                    height: 1.4,
                   ),
                 ),
               ],
             ),
           ),
           const SizedBox(width: 8),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-              Text(
-                message.time,
-                style: const TextStyle(
-                  color: Color(0xFFD0CDE0),
-                  fontSize: 9,
-                ),
-              ),
-              const SizedBox(height: 9),
-              Icon(
-                message.starred
-                    ? Icons.star
-                    : Icons.star_border,
-                color: message.starred
-                    ? const Color(0xFF77D9E9)
-                    : Colors.white38,
-                size: 17,
-              ),
-            ],
-          ),
+          const FavoriteButton(),
           if (showDelete)
             PopupMenuButton<String>(
               padding: EdgeInsets.zero,
-              iconSize: 17,
+              iconSize: 18,
               icon: const Icon(
                 Icons.more_vert,
-                color: Colors.white54,
-                size: 17,
+                color: Color(0xFF85869A),
+                size: 19,
               ),
-              color: const Color(0xFF292942),
+              color: Colors.white,
               onSelected: (value) {
                 if (value == 'delete') {
                   final index = _messages.indexWhere(
@@ -510,7 +501,12 @@ class _InboxScreenState extends State<InboxScreen>
                         size: 20,
                       ),
                       SizedBox(width: 10),
-                      Text('Delete'),
+                      Text(
+                        'Delete',
+                        style: TextStyle(
+                          color: Color(0xFF292942),
+                        ),
+                      ),
                     ],
                   ),
                 ),
@@ -545,7 +541,6 @@ class _InboxScreenState extends State<InboxScreen>
               details.globalPosition,
             );
           },
-          // Swipe gestures are intentionally disabled.
           child: _buildMessageCard(message),
         ),
       ),
@@ -559,7 +554,7 @@ class _InboxScreenState extends State<InboxScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF17172F),
+      backgroundColor: const Color(0xFFF5F6FA),
       appBar: AppBar(
         backgroundColor: const Color(0xFFB817D9),
         elevation: 0,
@@ -592,7 +587,11 @@ class _InboxScreenState extends State<InboxScreen>
         padding: const EdgeInsets.symmetric(vertical: 8),
         itemBuilder: (context, index, animation) {
           final message = _messages[index];
-          return _buildAnimatedMessage(message, animation);
+
+          return _buildAnimatedMessage(
+            message,
+            animation,
+          );
         },
       ),
       floatingActionButton: FloatingActionButton(
@@ -606,22 +605,296 @@ class _InboxScreenState extends State<InboxScreen>
 }
 
 // -----------------------------------------------------------------------------
+// FAVOURITE BUTTON WITH HEART + PARTICLE ANIMATION
+// -----------------------------------------------------------------------------
+
+class FavoriteButton extends StatefulWidget {
+  const FavoriteButton({super.key});
+
+  @override
+  State<FavoriteButton> createState() => _FavoriteButtonState();
+}
+
+class _FavoriteButtonState extends State<FavoriteButton>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+
+  late final Animation<double> _scaleAnimation;
+  late final Animation<double> _rotationAnimation;
+
+  bool _isFavorite = false;
+
+  final List<FavoriteParticle> _particles = [];
+
+  static const Color _favoriteColor = Color(0xFFFF477E);
+
+  @override
+  void initState() {
+    super.initState();
+
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 550),
+    );
+
+    _scaleAnimation = TweenSequence<double>([
+      TweenSequenceItem(
+        tween: Tween<double>(
+          begin: 0.65,
+          end: 1.35,
+        ).chain(
+          CurveTween(curve: Curves.easeOutBack),
+        ),
+        weight: 45,
+      ),
+      TweenSequenceItem(
+        tween: Tween<double>(
+          begin: 1.35,
+          end: 1.0,
+        ).chain(
+          CurveTween(curve: Curves.easeOut),
+        ),
+        weight: 55,
+      ),
+    ]).animate(_controller);
+
+    _rotationAnimation = Tween<double>(
+      begin: -0.18,
+      end: 0,
+    ).animate(
+      CurvedAnimation(
+        parent: _controller,
+        curve: Curves.elasticOut,
+      ),
+    );
+
+    _controller.addStatusListener((status) {
+      if (status == AnimationStatus.completed && mounted) {
+        setState(() {
+          _particles.clear();
+        });
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  // ---------------------------------------------------------------------------
+  // CREATE FAVOURITE PARTICLES
+  // ---------------------------------------------------------------------------
+
+  void _createFavoriteParticles() {
+    final random = math.Random();
+
+    _particles.clear();
+
+    for (int i = 0; i < 12; i++) {
+      final angle = (math.pi * 2 / 12) * i +
+          (random.nextDouble() - 0.5) * 0.35;
+
+      final speed = 15 + random.nextDouble() * 13;
+
+      _particles.add(
+        FavoriteParticle(
+          velocity: Offset(
+            math.cos(angle) * speed,
+            math.sin(angle) * speed,
+          ),
+          size: 1.2 + random.nextDouble() * 1.5,
+          color: i.isEven
+              ? _favoriteColor
+              : const Color(0xFFFFB5CA),
+        ),
+      );
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // TOGGLE FAVOURITE
+  // ---------------------------------------------------------------------------
+
+  void _toggleFavorite() {
+    setState(() {
+      _isFavorite = !_isFavorite;
+      _createFavoriteParticles();
+    });
+
+    _controller.forward(from: 0);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: _toggleFavorite,
+      child: SizedBox(
+        width: 34,
+        height: 34,
+        child: AnimatedBuilder(
+          animation: _controller,
+          builder: (context, child) {
+            return Stack(
+              alignment: Alignment.center,
+              clipBehavior: Clip.none,
+              children: [
+                Positioned.fill(
+                  child: CustomPaint(
+                    painter: FavoriteParticlePainter(
+                      particles: _particles,
+                      progress: _controller.value,
+                    ),
+                  ),
+                ),
+                Transform.rotate(
+                  angle: _rotationAnimation.value,
+                  child: Transform.scale(
+                    scale: _controller.isAnimating
+                        ? _scaleAnimation.value
+                        : 1,
+                    child: Icon(
+                      _isFavorite
+                          ? Icons.favorite
+                          : Icons.favorite_border,
+                      color: _isFavorite
+                          ? _favoriteColor
+                          : const Color(0xFF9A9BAA),
+                      size: 19,
+                    ),
+                  ),
+                ),
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+// -----------------------------------------------------------------------------
+// FAVOURITE PARTICLE MODEL
+// -----------------------------------------------------------------------------
+
+class FavoriteParticle {
+  final Offset velocity;
+  final double size;
+  final Color color;
+
+  const FavoriteParticle({
+    required this.velocity,
+    required this.size,
+    required this.color,
+  });
+}
+
+// -----------------------------------------------------------------------------
+// FAVOURITE PARTICLE PAINTER
+// -----------------------------------------------------------------------------
+
+class FavoriteParticlePainter extends CustomPainter {
+  final List<FavoriteParticle> particles;
+  final double progress;
+
+  FavoriteParticlePainter({
+    required this.particles,
+    required this.progress,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (particles.isEmpty || progress <= 0) return;
+
+    final center = Offset(
+      size.width / 2,
+      size.height / 2,
+    );
+
+    final movement = Curves.easeOutCubic.transform(
+      progress,
+    );
+
+    final fade = (1 - progress).clamp(0.0, 1.0);
+
+    final paint = Paint()
+      ..style = PaintingStyle.fill;
+
+    for (final particle in particles) {
+      final position = center + particle.velocity * movement;
+
+      final particleSize =
+          particle.size * (1 - progress * 0.55);
+
+      if (particleSize <= 0 || fade <= 0) continue;
+
+      paint
+        ..color = particle.color.withOpacity(fade * 0.35)
+        ..maskFilter = const MaskFilter.blur(
+          BlurStyle.normal,
+          3,
+        );
+
+      canvas.drawCircle(
+        position,
+        particleSize * 1.8,
+        paint,
+      );
+
+      paint
+        ..color = particle.color.withOpacity(fade)
+        ..maskFilter = null;
+
+      canvas.drawCircle(
+        position,
+        particleSize,
+        paint,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(
+    covariant FavoriteParticlePainter oldDelegate,
+  ) {
+    return oldDelegate.progress != progress ||
+        oldDelegate.particles != particles;
+  }
+}
+
+// -----------------------------------------------------------------------------
 // BOTTOM-TO-TOP CLIPPER
 // -----------------------------------------------------------------------------
 
 class BottomToTopClipper extends CustomClipper<Path> {
   final double progress;
 
-  const BottomToTopClipper({required this.progress});
+  const BottomToTopClipper({
+    required this.progress,
+  });
 
   @override
   Path getClip(Size size) {
-    final visibleHeight = size.height * (1 - progress.clamp(0.0, 1.0));
-    return Path()..addRect(Rect.fromLTWH(0, 0, size.width, visibleHeight));
+    final visibleHeight =
+        size.height * (1 - progress.clamp(0.0, 1.0));
+
+    return Path()
+      ..addRect(
+        Rect.fromLTWH(
+          0,
+          0,
+          size.width,
+          visibleHeight,
+        ),
+      );
   }
 
   @override
-  bool shouldReclip(covariant BottomToTopClipper oldClipper) {
+  bool shouldReclip(
+    covariant BottomToTopClipper oldClipper,
+  ) {
     return oldClipper.progress != progress;
   }
 }
@@ -643,7 +916,6 @@ class ParticlePainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     canvas.save();
 
-    // Keep all particles inside the item's bounds.
     canvas.clipRRect(
       RRect.fromRectAndRadius(
         Offset.zero & size,
@@ -655,7 +927,6 @@ class ParticlePainter extends CustomPainter {
       ..style = PaintingStyle.fill;
 
     for (final particle in particles) {
-      // Each particle starts according to its vertical position.
       final localProgress = (
         (progress - particle.delay) /
         (1 - particle.delay)
@@ -671,7 +942,6 @@ class ParticlePainter extends CustomPainter {
         1 - Curves.easeInCubic.transform(localProgress)
       ).clamp(0.0, 1.0);
 
-      // Particles rise from the bottom towards the top.
       final dx = particle.position.dx +
           particle.velocity.dx * movement;
 
@@ -681,12 +951,11 @@ class ParticlePainter extends CustomPainter {
 
       final position = Offset(dx, dy);
 
-      final particleSize = particle.size *
-          (1 - movement * 0.7);
+      final particleSize =
+          particle.size * (1 - movement * 0.7);
 
       if (particleSize <= 0 || fade <= 0) continue;
 
-      // Outer glowing particle.
       paint
         ..color = particle.color.withOpacity(fade * 0.35)
         ..maskFilter = const MaskFilter.blur(
@@ -696,11 +965,10 @@ class ParticlePainter extends CustomPainter {
 
       canvas.drawCircle(
         position,
-        particleSize * 2.0,
+        particleSize * 2,
         paint,
       );
 
-      // Particle core.
       paint
         ..color = particle.color.withOpacity(fade)
         ..maskFilter = null;
