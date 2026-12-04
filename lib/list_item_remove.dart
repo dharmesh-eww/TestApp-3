@@ -223,7 +223,7 @@ class _InboxScreenState extends State<InboxScreen>
   }
 
   // ---------------------------------------------------------------------------
-  // CREATE LEFT-TO-RIGHT PARTICLES
+  // CREATE BOTTOM-TO-TOP PARTICLES
   // ---------------------------------------------------------------------------
 
   void _createParticles(InboxMessage message) {
@@ -256,18 +256,20 @@ class _InboxScreenState extends State<InboxScreen>
 
     _particles.clear();
 
-    // Each particle starts according to its horizontal position,
-    // creating a left-to-right dissolve.
+    // Each particle starts according to its vertical position.
+    // Bottom particles start first, creating a bottom-to-top dissolve.
     for (int i = 0; i < 260; i++) {
       final x = random.nextDouble() * width;
       final y = random.nextDouble() * height;
 
-      final progressX = x / width;
-      final delay = progressX * 0.58 + random.nextDouble() * 0.12;
+      final progressY = y / height;
+      // Bottom particles (larger y) start first; top particles start last.
+      final delay = (1 - progressY) * 0.58 +
+          random.nextDouble() * 0.12;
 
-      // Particles travel predominantly towards the right.
-      final velocityX = 25 + random.nextDouble() * 85;
-      final velocityY = (random.nextDouble() - 0.5) * 100;
+      // Particles rise upwards with a subtle horizontal drift.
+      final velocityX = (random.nextDouble() - 0.5) * 75;
+      final velocityY = -(25 + random.nextDouble() * 85);
 
       _particles.add(
         Particle(
@@ -662,7 +664,7 @@ class _InboxScreenState extends State<InboxScreen>
 }
 
 // -----------------------------------------------------------------------------
-// LEFT-TO-RIGHT PARTICLE PAINTER
+// BOTTOM-TO-TOP PARTICLE PAINTER
 // -----------------------------------------------------------------------------
 
 class ParticlePainter extends CustomPainter {
@@ -690,7 +692,7 @@ class ParticlePainter extends CustomPainter {
       ..style = PaintingStyle.fill;
 
     for (final particle in particles) {
-      // Each particle starts according to its horizontal position.
+      // Each particle starts according to its vertical position.
       final localProgress = (
         (progress - particle.delay) /
         (1 - particle.delay)
@@ -706,13 +708,13 @@ class ParticlePainter extends CustomPainter {
         1 - Curves.easeInCubic.transform(localProgress)
       ).clamp(0.0, 1.0);
 
-      // Particles move predominantly towards the right.
+      // Particles rise from the bottom towards the top.
       final dx = particle.position.dx +
           particle.velocity.dx * movement;
 
       final dy = particle.position.dy +
-          particle.velocity.dy * movement +
-          25 * movement * movement;
+          particle.velocity.dy * movement -
+          12 * movement * movement;
 
       final position = Offset(dx, dy);
 
