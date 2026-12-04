@@ -78,8 +78,6 @@ class _InboxScreenState extends State<InboxScreen>
   final GlobalKey<AnimatedListState> _listKey =
       GlobalKey<AnimatedListState>();
 
-  final GlobalKey _stackKey = GlobalKey();
-
   final Map<int, GlobalKey> _itemKeys = {};
 
   final List<InboxMessage> _messages = [
@@ -148,8 +146,6 @@ class _InboxScreenState extends State<InboxScreen>
   final List<Particle> _particles = [];
 
   late final AnimationController _particleController;
-
-  Rect? _particleRect;
 
   int _nextId = 7;
 
@@ -226,48 +222,20 @@ class _InboxScreenState extends State<InboxScreen>
   // CREATE BOTTOM-TO-TOP PARTICLES
   // ---------------------------------------------------------------------------
 
-  void _createParticles(InboxMessage message) {
-    final itemContext = _itemKeys[message.id]?.currentContext;
-    final stackContext = _stackKey.currentContext;
-
-    if (itemContext == null || stackContext == null) return;
-
-    final itemObject = itemContext.findRenderObject();
-    final stackObject = stackContext.findRenderObject();
-
-    if (itemObject is! RenderBox || stackObject is! RenderBox) {
-      return;
-    }
-
-    final globalPosition = itemObject.localToGlobal(Offset.zero);
-    final localPosition = stackObject.globalToLocal(globalPosition);
-
-    final width = itemObject.size.width;
-    final height = itemObject.size.height;
-
+  void _createParticles(Size itemSize) {
+    final width = itemSize.width;
+    final height = itemSize.height;
     final random = math.Random();
-
-    _particleRect = Rect.fromLTWH(
-      localPosition.dx,
-      localPosition.dy,
-      width,
-      height,
-    );
 
     _particles.clear();
 
-    // Each particle starts according to its vertical position.
-    // Bottom particles start first, creating a bottom-to-top dissolve.
+    // Bottom particles start first; top particles start last.
     for (int i = 0; i < 260; i++) {
       final x = random.nextDouble() * width;
       final y = random.nextDouble() * height;
-
       final progressY = y / height;
-      // Bottom particles (larger y) start first; top particles start last.
       final delay = (1 - progressY) * 0.58 +
           random.nextDouble() * 0.12;
-
-      // Particles rise upwards with a subtle horizontal drift.
       final velocityX = (random.nextDouble() - 0.5) * 75;
       final velocityY = -(25 + random.nextDouble() * 85);
 
@@ -275,19 +243,15 @@ class _InboxScreenState extends State<InboxScreen>
         Particle(
           position: Offset(x, y),
           velocity: Offset(velocityX, velocityY),
-          size: 1.0 + random.nextDouble() * 2.2,
+          // Smaller particles: approximately 0.7–1.9 logical pixels.
+          size: 0.7 + random.nextDouble() * 1.2,
           delay: delay,
-          color: _particleColors[
-              random.nextInt(_particleColors.length)],
+          color: _particleColors[random.nextInt(_particleColors.length)],
         ),
       );
     }
 
     _isDeleting = true;
-
-    setState(() {});
-
-    _particleController.forward(from: 0);
   }
 
   // ---------------------------------------------------------------------------
@@ -300,9 +264,16 @@ class _InboxScreenState extends State<InboxScreen>
     }
 
     final removedMessage = _messages[index];
+    final itemContext = _itemKeys[removedMessage.id]?.currentContext;
+    final itemObject = itemContext?.findRenderObject();
 
-    // Generate particles before removing the item.
-    _createParticles(removedMessage);
+    if (itemObject is! RenderBox) return;
+
+    final itemSize = itemObject.size;
+
+    // Prepare particles, then start the particle and collapse animations
+    // together so the particles remain aligned with the disappearing card.
+    _createParticles(itemSize);
 
     _messages.removeAt(index);
     _itemKeys.remove(removedMessage.id);
@@ -312,27 +283,49 @@ class _InboxScreenState extends State<InboxScreen>
       (context, animation) {
         final collapseAnimation = CurvedAnimation(
           parent: animation,
-          curve: const Interval(
-            0.05,
-            1.0,
-            curve: Curves.easeInOutCubic,
-          ),
+          curve: Curves.easeInOutCubic,
         );
 
         return SizeTransition(
           sizeFactor: collapseAnimation,
           axisAlignment: -1,
-          child: FadeTransition(
-            opacity: animation,
-            child: _buildMessageCard(
-              removedMessage,
-              showDelete: false,
+          child: SizedBox(
+            height: itemSize.height,
+            child: AnimatedBuilder(
+              animation: _particleController,
+              builder: (context, child) {
+                final progress = _particleController.value;
+                return Stack(
+                  clipBehavior: Clip.hardEdge,
+                  children: [
+                    ClipPath(
+                      clipper: BottomToTopClipper(progress: progress),
+                      child: _buildMessageCard(
+                        removedMessage,
+                        showDelete: false,
+                      ),
+                    ),
+                    Positioned.fill(
+                      child: IgnorePointer(
+                        child: CustomPaint(
+                          painter: ParticlePainter(
+                            particles: _particles,
+                            progress: progress,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                );
+              },
             ),
           ),
         );
       },
       duration: const Duration(milliseconds: 950),
     );
+
+    _particleController.forward(from: 0);
   }
 
   // ---------------------------------------------------------------------------
@@ -561,44 +554,6 @@ class _InboxScreenState extends State<InboxScreen>
   }
 
   // ---------------------------------------------------------------------------
-  // PARTICLE OVERLAY
-  // ---------------------------------------------------------------------------
-
-  Widget _buildParticleOverlay() {
-    final rect = _particleRect;
-
-    if (rect == null) {
-      return const SizedBox.shrink();
-    }
-
-    return Positioned(
-      left: rect.left,
-      top: rect.top,
-      width: rect.width,
-      height: rect.height,
-      child: IgnorePointer(
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(4),
-          child: RepaintBoundary(
-            child: AnimatedBuilder(
-              animation: _particleController,
-              builder: (context, child) {
-                return CustomPaint(
-                  size: Size(rect.width, rect.height),
-                  painter: ParticlePainter(
-                    particles: _particles,
-                    progress: _particleController.value,
-                  ),
-                );
-              },
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  // ---------------------------------------------------------------------------
   // BUILD
   // ---------------------------------------------------------------------------
 
@@ -632,26 +587,14 @@ class _InboxScreenState extends State<InboxScreen>
           ),
         ],
       ),
-      body: Stack(
-        key: _stackKey,
-        clipBehavior: Clip.hardEdge,
-        children: [
-          AnimatedList(
-            key: _listKey,
-            initialItemCount: _messages.length,
-            padding: const EdgeInsets.symmetric(vertical: 8),
-            itemBuilder: (context, index, animation) {
-              final message = _messages[index];
-
-              return _buildAnimatedMessage(
-                message,
-                animation,
-              );
-            },
-          ),
-          // Particle animation only inside deleted item.
-          _buildParticleOverlay(),
-        ],
+      body: AnimatedList(
+        key: _listKey,
+        initialItemCount: _messages.length,
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        itemBuilder: (context, index, animation) {
+          final message = _messages[index];
+          return _buildAnimatedMessage(message, animation);
+        },
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _addMessage,
@@ -660,6 +603,27 @@ class _InboxScreenState extends State<InboxScreen>
         child: const Icon(Icons.add),
       ),
     );
+  }
+}
+
+// -----------------------------------------------------------------------------
+// BOTTOM-TO-TOP CLIPPER
+// -----------------------------------------------------------------------------
+
+class BottomToTopClipper extends CustomClipper<Path> {
+  final double progress;
+
+  const BottomToTopClipper({required this.progress});
+
+  @override
+  Path getClip(Size size) {
+    final visibleHeight = size.height * (1 - progress.clamp(0.0, 1.0));
+    return Path()..addRect(Rect.fromLTWH(0, 0, size.width, visibleHeight));
+  }
+
+  @override
+  bool shouldReclip(covariant BottomToTopClipper oldClipper) {
+    return oldClipper.progress != progress;
   }
 }
 
