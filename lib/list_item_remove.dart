@@ -1,9 +1,23 @@
-
 import 'dart:math' as math;
+
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
 void main() {
   runApp(const InboxApp());
+}
+
+// Enable mouse dragging to scroll lists on desktop and Flutter web.
+class AppScrollBehavior extends MaterialScrollBehavior {
+  const AppScrollBehavior();
+
+  @override
+  Set<PointerDeviceKind> get dragDevices => {
+        PointerDeviceKind.touch,
+        PointerDeviceKind.mouse,
+        PointerDeviceKind.stylus,
+        PointerDeviceKind.invertedStylus,
+      };
 }
 
 class InboxApp extends StatelessWidget {
@@ -13,6 +27,7 @@ class InboxApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      scrollBehavior: const AppScrollBehavior(),
       theme: ThemeData(
         brightness: Brightness.light,
         scaffoldBackgroundColor: const Color(0xFFF5F6FA),
@@ -52,7 +67,7 @@ class InboxMessage {
 }
 
 // -----------------------------------------------------------------------------
-// DELETE PARTICLE MODEL
+// PARTICLE MODEL
 // -----------------------------------------------------------------------------
 
 class Particle {
@@ -68,6 +83,32 @@ class Particle {
     required this.size,
     required this.delay,
     required this.color,
+  });
+}
+
+// -----------------------------------------------------------------------------
+// REMOVAL DATA
+// -----------------------------------------------------------------------------
+
+class _RemovalData {
+  final InboxMessage message;
+  final Size size;
+  final List<Particle> particles;
+
+  const _RemovalData({
+    required this.message,
+    required this.size,
+    required this.particles,
+  });
+}
+
+class _IndexedRemoval {
+  final int index;
+  final _RemovalData data;
+
+  const _IndexedRemoval({
+    required this.index,
+    required this.data,
   });
 }
 
@@ -88,6 +129,8 @@ class _InboxScreenState extends State<InboxScreen>
       GlobalKey<AnimatedListState>();
 
   final Map<int, GlobalKey> _itemKeys = {};
+
+  final ScrollController _scrollController = ScrollController();
 
   final List<InboxMessage> _messages = [
     const InboxMessage(
@@ -142,13 +185,58 @@ class _InboxScreenState extends State<InboxScreen>
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit. '
           'Suspendisse potenti.',
     ),
+    const InboxMessage(
+      id: 7,
+      name: 'Olivia Bennett',
+      subject: 'Updated Project Timeline',
+      description:
+          'Please review the revised project timeline and share your feedback.',
+      unread: true,
+    ),
+    const InboxMessage(
+      id: 8,
+      name: 'Noah Williams',
+      subject: 'Team Meeting Notes',
+      description:
+          'The notes from our latest team meeting are ready for review.',
+    ),
+    const InboxMessage(
+      id: 9,
+      name: 'Sophia Martinez',
+      subject: 'Design Review',
+      description:
+          'The latest design updates are available. Let me know what you think.',
+      unread: true,
+    ),
+    const InboxMessage(
+      id: 10,
+      name: 'Liam Anderson',
+      subject: 'Invoice and Payment Details',
+      description:
+          'Attached are the invoice details for the recently completed work.',
+    ),
+    const InboxMessage(
+      id: 11,
+      name: 'Isabella Taylor',
+      subject: 'Weekly Performance Report',
+      description:
+          'Your weekly performance report is ready to view and download.',
+      unread: true,
+    ),
+    const InboxMessage(
+      id: 12,
+      name: 'Ethan Thomas',
+      subject: 'Product Launch Reminder',
+      description:
+          'A quick reminder about the upcoming product launch and checklist.',
+    ),
   ];
 
-  final List<Particle> _particles = [];
+  final Set<int> _selectedIds = {};
 
   late final AnimationController _particleController;
 
-  int _nextId = 7;
+  int _nextId = 13;
 
   bool _isDeleting = false;
 
@@ -159,6 +247,12 @@ class _InboxScreenState extends State<InboxScreen>
     Color(0xFF00BFEA),
     Color(0xFFFFFFFF),
   ];
+
+  bool get _hasSelection => _selectedIds.isNotEmpty;
+
+  bool get _allSelected =>
+      _messages.isNotEmpty &&
+      _selectedIds.length == _messages.length;
 
   @override
   void initState() {
@@ -176,7 +270,6 @@ class _InboxScreenState extends State<InboxScreen>
     _particleController.addStatusListener((status) {
       if (status == AnimationStatus.completed && mounted) {
         setState(() {
-          _particles.clear();
           _isDeleting = false;
         });
       }
@@ -186,6 +279,7 @@ class _InboxScreenState extends State<InboxScreen>
   @override
   void dispose() {
     _particleController.dispose();
+    _scrollController.dispose();
     super.dispose();
   }
 
@@ -194,7 +288,7 @@ class _InboxScreenState extends State<InboxScreen>
   // ---------------------------------------------------------------------------
 
   void _addMessage() {
-    if (_isDeleting) return;
+    if (_isDeleting || _hasSelection) return;
 
     final message = InboxMessage(
       id: _nextId,
@@ -218,28 +312,66 @@ class _InboxScreenState extends State<InboxScreen>
   }
 
   // ---------------------------------------------------------------------------
+  // SELECTION
+  // ---------------------------------------------------------------------------
+
+  void _toggleSelection(int messageId) {
+    if (_isDeleting) return;
+
+    setState(() {
+      if (_selectedIds.contains(messageId)) {
+        _selectedIds.remove(messageId);
+      } else {
+        _selectedIds.add(messageId);
+      }
+    });
+  }
+
+  void _handleMessageTap(int messageId) {
+    if (_isDeleting) return;
+
+    if (_hasSelection) {
+      _toggleSelection(messageId);
+    }
+  }
+
+  void _toggleSelectAll() {
+    if (_isDeleting || _messages.isEmpty) return;
+
+    setState(() {
+      if (_allSelected) {
+        _selectedIds.clear();
+      } else {
+        _selectedIds
+          ..clear()
+          ..addAll(_messages.map((message) => message.id));
+      }
+    });
+  }
+
+  // ---------------------------------------------------------------------------
   // CREATE BOTTOM-TO-TOP PARTICLES
   // ---------------------------------------------------------------------------
 
-  void _createParticles(Size itemSize) {
+  List<Particle> _createParticles(Size itemSize) {
     final width = itemSize.width;
     final height = itemSize.height;
     final random = math.Random();
 
-    _particles.clear();
+    final particles = <Particle>[];
 
     for (int i = 0; i < 260; i++) {
       final x = random.nextDouble() * width;
       final y = random.nextDouble() * height;
       final progressY = y / height;
 
-      final delay = (1 - progressY) * 0.58 +
-          random.nextDouble() * 0.12;
+      final delay =
+          (1 - progressY) * 0.58 + random.nextDouble() * 0.12;
 
       final velocityX = (random.nextDouble() - 0.5) * 75;
       final velocityY = -(25 + random.nextDouble() * 85);
 
-      _particles.add(
+      particles.add(
         Particle(
           position: Offset(x, y),
           velocity: Offset(velocityX, velocityY),
@@ -251,11 +383,29 @@ class _InboxScreenState extends State<InboxScreen>
       );
     }
 
-    _isDeleting = true;
+    return particles;
   }
 
   // ---------------------------------------------------------------------------
-  // DELETE MESSAGE
+  // GET ITEM SIZE
+  // ---------------------------------------------------------------------------
+
+  Size _getMessageSize(InboxMessage message) {
+    final itemContext = _itemKeys[message.id]?.currentContext;
+    final itemObject = itemContext?.findRenderObject();
+
+    if (itemObject is RenderBox && itemObject.hasSize) {
+      return itemObject.size;
+    }
+
+    return Size(
+      MediaQuery.of(context).size.width,
+      100,
+    );
+  }
+
+  // ---------------------------------------------------------------------------
+  // DELETE ONE MESSAGE
   // ---------------------------------------------------------------------------
 
   void _deleteMessage(int index) {
@@ -263,127 +413,141 @@ class _InboxScreenState extends State<InboxScreen>
       return;
     }
 
-    final removedMessage = _messages[index];
-    final itemContext = _itemKeys[removedMessage.id]?.currentContext;
-    final itemObject = itemContext?.findRenderObject();
+    final message = _messages[index];
 
-    if (itemObject is! RenderBox) return;
+    _removeMessages({message.id});
+  }
 
-    final itemSize = itemObject.size;
+  // ---------------------------------------------------------------------------
+  // DELETE SELECTED MESSAGES
+  // ---------------------------------------------------------------------------
 
-    _createParticles(itemSize);
+  void _deleteSelectedMessages() {
+    if (_isDeleting || _selectedIds.isEmpty) return;
 
-    _messages.removeAt(index);
-    _itemKeys.remove(removedMessage.id);
+    _removeMessages(Set<int>.from(_selectedIds));
+  }
 
-    _listKey.currentState?.removeItem(
-      index,
-      (context, animation) {
-        final collapseAnimation = CurvedAnimation(
-          parent: animation,
-          curve: Curves.easeInOutCubic,
-        );
+  // ---------------------------------------------------------------------------
+  // REMOVE MESSAGES WITH PARTICLE ANIMATION
+  // ---------------------------------------------------------------------------
 
-        return SizeTransition(
-          sizeFactor: collapseAnimation,
-          axisAlignment: -1,
-          child: SizedBox(
-            height: itemSize.height,
-            child: AnimatedBuilder(
-              animation: _particleController,
-              builder: (context, child) {
-                final progress = _particleController.value;
+  void _removeMessages(Set<int> messageIds) {
+    if (_isDeleting || messageIds.isEmpty) return;
 
-                return Stack(
-                  clipBehavior: Clip.hardEdge,
-                  children: [
-                    ClipPath(
-                      clipper: BottomToTopClipper(
-                        progress: progress,
-                      ),
-                      child: _buildMessageCard(
-                        removedMessage,
-                        showDelete: false,
-                      ),
-                    ),
-                    Positioned.fill(
-                      child: IgnorePointer(
-                        child: CustomPaint(
-                          painter: ParticlePainter(
-                            particles: _particles,
-                            progress: progress,
-                          ),
-                        ),
-                      ),
-                    ),
-                  ],
-                );
-              },
-            ),
-          ),
-        );
-      },
-      duration: const Duration(milliseconds: 950),
+    final removals = <_IndexedRemoval>[];
+
+    for (final messageId in messageIds) {
+      final index = _messages.indexWhere(
+        (message) => message.id == messageId,
+      );
+
+      if (index == -1) continue;
+
+      final message = _messages[index];
+      final itemSize = _getMessageSize(message);
+
+      final removalData = _RemovalData(
+        message: message,
+        size: itemSize,
+        particles: _createParticles(itemSize),
+      );
+
+      removals.add(
+        _IndexedRemoval(
+          index: index,
+          data: removalData,
+        ),
+      );
+    }
+
+    if (removals.isEmpty) return;
+
+    removals.sort(
+      (a, b) => b.index.compareTo(a.index),
     );
+
+    setState(() {
+      _isDeleting = true;
+      _selectedIds.clear();
+    });
+
+    for (final removal in removals) {
+      final index = removal.index;
+      final data = removal.data;
+      final message = data.message;
+
+      _messages.removeAt(index);
+      _itemKeys.remove(message.id);
+
+      _listKey.currentState?.removeItem(
+        index,
+        (context, animation) {
+          return _buildRemovalItem(
+            data,
+            animation,
+          );
+        },
+        duration: const Duration(milliseconds: 950),
+      );
+    }
 
     _particleController.forward(from: 0);
   }
 
   // ---------------------------------------------------------------------------
-  // LONG PRESS POPUP MENU
+  // BUILD REMOVAL ANIMATION
   // ---------------------------------------------------------------------------
 
-  Future<void> _showMessageMenu(
-    InboxMessage message,
-    Offset globalPosition,
-  ) async {
-    if (_isDeleting) return;
+  Widget _buildRemovalItem(
+    _RemovalData data,
+    Animation<double> animation,
+  ) {
+    final collapseAnimation = CurvedAnimation(
+      parent: animation,
+      curve: Curves.easeInOutCubic,
+    );
 
-    final overlay = Overlay.of(context);
-    final renderBox =
-        overlay.context.findRenderObject() as RenderBox;
+    return SizeTransition(
+      sizeFactor: collapseAnimation,
+      axisAlignment: -1,
+      child: SizedBox(
+        height: data.size.height,
+        child: AnimatedBuilder(
+          animation: _particleController,
+          builder: (context, child) {
+            final progress = _particleController.value;
 
-    final localPosition = renderBox.globalToLocal(globalPosition);
-
-    final result = await showMenu<String>(
-      context: context,
-      color: Colors.white,
-      position: RelativeRect.fromLTRB(
-        localPosition.dx,
-        localPosition.dy,
-        renderBox.size.width - localPosition.dx,
-        renderBox.size.height - localPosition.dy,
-      ),
-      items: const [
-        PopupMenuItem<String>(
-          value: 'delete',
-          child: Row(
-            children: [
-              Icon(
-                Icons.delete_outline,
-                color: Colors.redAccent,
-                size: 20,
-              ),
-              SizedBox(width: 10),
-              Text(
-                'Delete',
-                style: TextStyle(color: Color(0xFF292942)),
-              ),
-            ],
-          ),
+            return Stack(
+              clipBehavior: Clip.hardEdge,
+              children: [
+                ClipPath(
+                  clipper: BottomToTopClipper(
+                    progress: progress,
+                  ),
+                  child: _buildMessageCard(
+                    data.message,
+                    showDelete: false,
+                    isSelected: false,
+                    selectionMode: false,
+                  ),
+                ),
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: CustomPaint(
+                      painter: ParticlePainter(
+                        particles: data.particles,
+                        progress: progress,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            );
+          },
         ),
-      ],
+      ),
     );
-
-    if (!mounted || result != 'delete') return;
-
-    final index = _messages.indexWhere(
-      (item) => item.id == message.id,
-    );
-
-    if (index != -1) {
-      _deleteMessage(index);
-    }
   }
 
   // ---------------------------------------------------------------------------
@@ -393,126 +557,181 @@ class _InboxScreenState extends State<InboxScreen>
   Widget _buildMessageCard(
     InboxMessage message, {
     bool showDelete = true,
+    bool isSelected = false,
+    bool selectionMode = false,
   }) {
-    return Container(
-      key: _itemKeys[message.id],
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(18, 15, 14, 15),
-      decoration: const BoxDecoration(
-        color: Colors.white,
-        border: Border(
-          bottom: BorderSide(
-            color: Color(0xFFECEEF3),
-            width: 1,
+    return AnimatedScale(
+      scale: isSelected ? 0.985 : 1,
+      duration: const Duration(milliseconds: 220),
+      curve: Curves.easeOutCubic,
+      child: AnimatedContainer(
+        key: _itemKeys[message.id],
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeInOut,
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(18, 15, 14, 15),
+        decoration: BoxDecoration(
+          color: isSelected
+              ? const Color(0xFFF6E9FA)
+              : Colors.white,
+          border: Border(
+            bottom: const BorderSide(
+              color: Color(0xFFECEEF3),
+              width: 1,
+            ),
+            left: BorderSide(
+              color: isSelected
+                  ? const Color(0xFFB817D9)
+                  : Colors.transparent,
+              width: 3,
+            ),
           ),
         ),
-      ),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.only(
-              top: 5,
-              right: 10,
-            ),
-            child: Container(
-              width: 7,
-              height: 7,
-              decoration: BoxDecoration(
-                color: message.unread
-                    ? const Color(0xFFB817D9)
-                    : Colors.transparent,
-                shape: BoxShape.circle,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(
+                top: 2,
+                right: 10,
               ),
-            ),
-          ),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  message.name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: const Color(0xFF25253A),
-                    fontSize: 14,
-                    fontWeight: message.unread
-                        ? FontWeight.bold
-                        : FontWeight.w500,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  message.subject,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: Color(0xFF55566A),
-                    fontSize: 12,
-                    fontWeight: FontWeight.w500,
-                  ),
-                ),
-                const SizedBox(height: 5),
-                Text(
-                  message.description,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: Color(0xFF85869A),
-                    fontSize: 11,
-                    height: 1.4,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 8),
-          const FavoriteButton(),
-          if (showDelete)
-            PopupMenuButton<String>(
-              padding: EdgeInsets.zero,
-              iconSize: 18,
-              icon: const Icon(
-                Icons.more_vert,
-                color: Color(0xFF85869A),
-                size: 19,
-              ),
-              color: Colors.white,
-              onSelected: (value) {
-                if (value == 'delete') {
-                  final index = _messages.indexWhere(
-                    (item) => item.id == message.id,
+              child: AnimatedSwitcher(
+                duration: const Duration(milliseconds: 220),
+                transitionBuilder: (child, animation) {
+                  return ScaleTransition(
+                    scale: animation,
+                    child: child,
                   );
-
-                  if (index != -1) {
-                    _deleteMessage(index);
-                  }
-                }
-              },
-              itemBuilder: (context) => const [
-                PopupMenuItem(
-                  value: 'delete',
-                  child: Row(
-                    children: [
-                      Icon(
-                        Icons.delete_outline,
-                        color: Colors.redAccent,
-                        size: 20,
-                      ),
-                      SizedBox(width: 10),
-                      Text(
-                        'Delete',
-                        style: TextStyle(
-                          color: Color(0xFF292942),
+                },
+                child: selectionMode
+                    ? Container(
+                        key: ValueKey(
+                          'selection_${message.id}_$isSelected',
+                        ),
+                        width: 22,
+                        height: 22,
+                        decoration: BoxDecoration(
+                          color: isSelected
+                              ? const Color(0xFFB817D9)
+                              : Colors.transparent,
+                          shape: BoxShape.circle,
+                          border: Border.all(
+                            color: isSelected
+                                ? const Color(0xFFB817D9)
+                                : const Color(0xFFB5B5C2),
+                            width: 1.5,
+                          ),
+                        ),
+                        child: isSelected
+                            ? const Icon(
+                                Icons.check,
+                                color: Colors.white,
+                                size: 15,
+                              )
+                            : null,
+                      )
+                    : Container(
+                        key: ValueKey('unread_${message.id}'),
+                        margin: const EdgeInsets.only(top: 7),
+                        width: 7,
+                        height: 7,
+                        decoration: BoxDecoration(
+                          color: message.unread
+                              ? const Color(0xFFB817D9)
+                              : Colors.transparent,
+                          shape: BoxShape.circle,
                         ),
                       ),
-                    ],
-                  ),
-                ),
-              ],
+              ),
             ),
-        ],
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    message.name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: const Color(0xFF25253A),
+                      fontSize: 14,
+                      fontWeight: message.unread
+                          ? FontWeight.bold
+                          : FontWeight.w500,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    message.subject,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                      color: Color(0xFF55566A),
+                      fontSize: 12,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
+                  const SizedBox(height: 5),
+                  Text(
+                    message.description,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                      color: Color(0xFF85869A),
+                      fontSize: 11,
+                      height: 1.4,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 8),
+            const FavoriteButton(),
+            if (showDelete && !selectionMode)
+              PopupMenuButton<String>(
+                padding: EdgeInsets.zero,
+                iconSize: 18,
+                icon: const Icon(
+                  Icons.more_vert,
+                  color: Color(0xFF85869A),
+                  size: 19,
+                ),
+                color: Colors.white,
+                onSelected: (value) {
+                  if (value == 'delete') {
+                    final index = _messages.indexWhere(
+                      (item) => item.id == message.id,
+                    );
+
+                    if (index != -1) {
+                      _deleteMessage(index);
+                    }
+                  }
+                },
+                itemBuilder: (context) => const [
+                  PopupMenuItem(
+                    value: 'delete',
+                    child: Row(
+                      children: [
+                        Icon(
+                          Icons.delete_outline,
+                          color: Colors.redAccent,
+                          size: 20,
+                        ),
+                        SizedBox(width: 10),
+                        Text(
+                          'Delete',
+                          style: TextStyle(
+                            color: Color(0xFF292942),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+          ],
+        ),
       ),
     );
   }
@@ -525,6 +744,9 @@ class _InboxScreenState extends State<InboxScreen>
     InboxMessage message,
     Animation<double> animation,
   ) {
+    final isSelected = _selectedIds.contains(message.id);
+    final selectionMode = _hasSelection;
+
     return FadeTransition(
       opacity: animation,
       child: SizeTransition(
@@ -535,13 +757,17 @@ class _InboxScreenState extends State<InboxScreen>
         axisAlignment: -1,
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
-          onLongPressStart: (details) {
-            _showMessageMenu(
-              message,
-              details.globalPosition,
-            );
+          onTap: () {
+            _handleMessageTap(message.id);
           },
-          child: _buildMessageCard(message),
+          onLongPress: () {
+            _toggleSelection(message.id);
+          },
+          child: _buildMessageCard(
+            message,
+            isSelected: isSelected,
+            selectionMode: selectionMode,
+          ),
         ),
       ),
     );
@@ -553,6 +779,8 @@ class _InboxScreenState extends State<InboxScreen>
 
   @override
   Widget build(BuildContext context) {
+    final selectedCount = _selectedIds.length;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F6FA),
       appBar: AppBar(
@@ -563,43 +791,87 @@ class _InboxScreenState extends State<InboxScreen>
           Icons.menu,
           color: Colors.white,
         ),
-        title: const Text(
-          'Inbox',
-          style: TextStyle(
+        title: Text(
+          _hasSelection ? '$selectedCount selected' : 'Inbox',
+          style: const TextStyle(
             color: Colors.white,
             fontSize: 19,
             fontWeight: FontWeight.w500,
           ),
         ),
         actions: [
-          IconButton(
-            onPressed: _addMessage,
-            icon: const Icon(
-              Icons.add,
-              color: Colors.white,
+          if (_hasSelection) ...[
+            IconButton(
+              tooltip: _allSelected ? 'Deselect all' : 'Select all',
+              onPressed: _isDeleting ? null : _toggleSelectAll,
+              icon: Icon(
+                _allSelected
+                    ? Icons.check_box
+                    : Icons.select_all,
+                color: Colors.white,
+              ),
             ),
-          ),
+            IconButton(
+              tooltip: 'Delete selected',
+              onPressed:
+                  _isDeleting ? null : _deleteSelectedMessages,
+              icon: const Icon(
+                Icons.delete_outline,
+                color: Colors.white,
+              ),
+            ),
+          ] else ...[
+            IconButton(
+              tooltip: 'Add message',
+              onPressed: _isDeleting ? null : _addMessage,
+              icon: const Icon(
+                Icons.add,
+                color: Colors.white,
+              ),
+            ),
+          ],
         ],
       ),
-      body: AnimatedList(
-        key: _listKey,
-        initialItemCount: _messages.length,
-        padding: const EdgeInsets.symmetric(vertical: 8),
-        itemBuilder: (context, index, animation) {
-          final message = _messages[index];
+      body: Scrollbar(
+        controller: _scrollController,
+        thumbVisibility: true,
+        interactive: true,
+        child: AnimatedList(
+          key: _listKey,
+          controller: _scrollController,
+          primary: false,
+          shrinkWrap: false,
+          physics: const BouncingScrollPhysics(
+            parent: AlwaysScrollableScrollPhysics(),
+          ),
+          initialItemCount: _messages.length,
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          itemBuilder: (context, index, animation) {
+            final message = _messages[index];
 
-          return _buildAnimatedMessage(
-            message,
-            animation,
-          );
-        },
+            return _buildAnimatedMessage(
+              message,
+              animation,
+            );
+          },
+        ),
       ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _addMessage,
-        backgroundColor: const Color(0xFFB817D9),
-        foregroundColor: Colors.white,
-        child: const Icon(Icons.add),
-      ),
+      floatingActionButton: _hasSelection
+          ? FloatingActionButton.extended(
+              onPressed: _isDeleting
+                  ? null
+                  : _deleteSelectedMessages,
+              backgroundColor: const Color(0xFFB817D9),
+              foregroundColor: Colors.white,
+              icon: const Icon(Icons.delete_outline),
+              label: Text('Delete ($selectedCount)'),
+            )
+          : FloatingActionButton(
+              onPressed: _isDeleting ? null : _addMessage,
+              backgroundColor: const Color(0xFFB817D9),
+              foregroundColor: Colors.white,
+              child: const Icon(Icons.add),
+            ),
     );
   }
 }
