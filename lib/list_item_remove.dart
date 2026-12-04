@@ -176,7 +176,6 @@ class _InboxScreenState extends State<InboxScreen>
       if (status == AnimationStatus.completed && mounted) {
         setState(() {
           _particles.clear();
-          _particleRect = null;
           _isDeleting = false;
         });
       }
