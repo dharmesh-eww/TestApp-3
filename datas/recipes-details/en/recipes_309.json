@@ -1,0 +1,480 @@
+{
+  "recipe_id": "rec_309",
+  "title": "Bibimbap",
+  "description": "Recipe VIDEO above. One of Korea's most famous food exports! The key here is the Bibimbap Sauce - feel free to switch the veg and meat, whatever you use is going to be amazing once mixed up with that Sauce. There's a lot of components here but there's repeat ingredients and it's an easy recipe - and it's MEANT to be served at room temp so don't rush!",
+  "images": {
+    "banner": "images/rec_309_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_681",
+      "name": "cooked white rice )",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_682",
+      "name": "sesame seeds",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_683",
+      "name": "/8oz beef tenderloin or thick steak )",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_684",
+      "name": "green apple )",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_685",
+      "name": "minced ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_127",
+      "name": "honey )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_060",
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_332",
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_687",
+      "name": "of spinach",
+      "quantity": 1.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_688",
+      "name": "dried shiitake mushrooms )",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_149",
+      "name": "bean sprouts",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 8.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_079",
+      "name": "fish sauce )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_689",
+      "name": "white sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "Sesame oil )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_690",
+      "name": "gochujang paste )",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_063",
+      "name": "rice vinegar )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_689",
+      "name": "white sugar",
+      "quantity": 3.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_080",
+      "name": "garlic clove",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil )",
+      "quantity": 2.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Mix ingredients until sugar",
+      "description": "Mix ingredients until sugar is dissolved.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Mix the marinade in",
+      "description": "Mix the marinade in a bowl, then add beef. Marinate for 30 minutes to overnight.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Heat 2 tsp oil",
+      "description": "Heat 2 tsp oil in a large skillet over high heat. Let excess marinade drip off then add beef. Cook for 3 - 4 minutes until cooked and there's some caramelised bits, then remove from skillet.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Keep warm until required",
+      "description": "Keep warm until required or reheat to warm.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Shiitake: soak mushrooms in",
+      "description": "Shiitake: Soak mushrooms in a large bowl of boiling water for 30 minutes, or until rehydrated. Drain, squeeze out excess water, then slice.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Carrot and zucchini salting",
+      "description": "Carrot and Zucchini salting (optional, Note 10): Place carrot and zucchini in separate bowls, sprinkle each with 1/4 tsp salt, toss, leave for 20 minutes then drain excess liquid.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Get 2 skillets going",
+      "description": "Get 2 skillets going if you can!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Shiitake: heat 2 tsp",
+      "description": "Shiitake: Heat 2 tsp oil oil in a skillet over medium high heat. Cook mushrooms for 2 minutes. Add 1.5 tsp soy, 1/4 tsp sugar, 1/2 tsp of garlic. Stir for 1 minute, then remove.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Carrot: add 2 tsp",
+      "description": "Carrot: Add 2 tsp oil into the skillet, cook carrot until just tender (5 to 8 minutes), then remove.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Zucchini: cook as with",
+      "description": "Zucchini: Cook as with carrot for 4 minutes.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Spinach: heat 2 tsp",
+      "description": "Spinach: Heat 2 tsp veg with a splash of sesame oil. Saute until starting to wilt. Add 1/2 tsp garlic, and salt to taste, stir, then remove. When cool, squeeze to drain out excess liquid.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Beansprouts: simmer in water",
+      "description": "Beansprouts: Simmer in water for 5 min or steam in microwave for 3 min until floppy. Drain under cold water, then cool. Squeeze out excess liquid with hands, place in bowl. Mix with 2 tsp sesame oil, 1 tsp garlic, 1/4 tsp fish sauce.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Vegetables can cool, they",
+      "description": "Vegetables can cool, they are meant to be at room temp or slightly warm.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Fry eggs in a",
+      "description": "Fry eggs in a skillet to your taste (I like mine with runny yolks).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Place warm rice in",
+      "description": "Place warm rice in bowls.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Top with vegetables and",
+      "description": "Top with vegetables and beef, as pictured in post, then lastly, the egg.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Sprinkle with sesame seeds",
+      "description": "Sprinkle with sesame seeds, drizzled with sesame oil. Serve with Bibimbap Sauce!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 689.0,
+    "protein": 27.0,
+    "carbohydrates": 73.0,
+    "fat": 32.0,
+    "saturated_fat": 14.0,
+    "trans_fat": null,
+    "cholesterol": 207.0,
+    "sodium": 1021.0,
+    "fiber": 5.0,
+    "sugar": 20.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_fish",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy, fish, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this South Korea dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "recipetineats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/bibimbap/",
+    "country": "South Korea",
+    "external_id": "recipetineats:bibimbap",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "recipe_id": "rec_326",
+  "title": "Tzatziki Sauce Recipe",
+  "description": "Creamy Greek Tzatziki Sauce recipe with cucumber, yogurt, and garlic. Add a tablespoon or two of fresh dill or mint, if you like. Do not skip draining the cucumbers, or the sauce will be watery. And for the best texture, cover and refrigerate for 30 minutes to 2 hours before serving. This versatile cucumber yogurt sauce can be used in many ways.",
+  "images": {
+    "banner": "images/rec_326_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/AfUGe9z0.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/AfUGe9z0-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_789",
+      "name": "English cucumber",
+      "quantity": 0.75,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "kosher salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_288",
+      "name": "white vinegar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_797",
+      "name": "Early Harvest Greek Extra Virgin Olive Oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_798",
+      "name": "plain Greek yogurt",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_799",
+      "name": "Handful of chopped fresh dill or mint",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_800",
+      "name": "ground white pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_801",
+      "name": "Warm pita bread for serving",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_802",
+      "name": "Sliced vegetables for serving",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare the cucumbers. manually",
+      "description": "Prepare the cucumbers. Manually grate the cucumbers with a box grater to finely grate the cucumbers as I do in this recipe. Toss the grated cucumbers with 1/2 tsp kosher salt. Spoon the grated cucumber into a cheesecloth or a double thickness napkin and squeeze dry. There will be a lot of liquid.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Combine the garlic mixture",
+      "description": "Combine the garlic mixture. In one large mixing bowl, place the garlic with the remaining 1/2 tsp salt, white vinegar, and extra virgin olive oil. Mix to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the cucumber. add",
+      "description": "Add the cucumber. Add the grated cucumber, yogurt, and a pinch of white or black pepper to the bowl with the garlic mixture, along with the fresh herbs, if using. Stir to combine. (I did not use fresh herbs in the video.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Refrigerate. cover and refrigerate",
+      "description": "Refrigerate. Cover and refrigerate for a bit (anywhere from 30 minutes to a couple of hours before serving). This will help thicken the sauce and give it the best texture, while allowing the flavors to meld.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Serve. when ready to",
+      "description": "Serve. When ready to serve, stir the tzatziki sauce to refresh and transfer to a serving bowl, drizzle with more extra virgin olive oil, if you like. Serve with your favorite veggies, pita chips, or wedges.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 16.3,
+    "protein": 1.5,
+    "carbohydrates": 1.0,
+    "fat": 0.7,
+    "saturated_fat": 0.2,
+    "trans_fat": null,
+    "cholesterol": 0.8,
+    "sodium": 78.7,
+    "fiber": 0.1,
+    "sugar": 0.7
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Greece dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/tzatziki-sauce-recipe/",
+    "country": "Greece",
+    "external_id": "themediterraneandish:tzatziki-sauce-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

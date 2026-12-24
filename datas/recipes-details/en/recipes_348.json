@@ -1,0 +1,179 @@
+{
+  "recipe_id": "rec_348",
+  "title": "Easy Vegan Pesto (5 minutes!)",
+  "description": "The easiest vegan pesto in 5 minutes! Cheesy and flavorful despite being dairy-free, plus an option for lower oil/fat. It's the perfect plant-based spread for Italian dishes and more!",
+  "images": {
+    "banner": "images/rec_348_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/dijEdNb1dgo?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/dijEdNb1dgo/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_946",
+      "name": "packed fresh basil )",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_947",
+      "name": "pine nuts or walnuts )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_948",
+      "name": "cloves garlic )",
+      "quantity": 3.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_949",
+      "name": "nutritional yeast",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil*",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To a food processor",
+      "description": "To a food processor or small blender, add the basil, nuts, garlic, lemon juice, nutritional yeast, and sea salt and blend/mix on high until a loose paste forms.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add olive oil a",
+      "description": "Add olive oil a little at a time (streaming in while the machine is on if possible) and scrape down sides as needed. Then add 1 Tbsp (15 ml) water at a time until the desired consistency is reached - a thick but pourable sauce. (If avoiding oil altogether, sub the oil with vegetable broth or just use all water.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Taste and adjust flavor",
+      "description": "Taste and adjust flavor as needed, adding more nutritional yeast for cheesy flavor, salt for overall flavor, nuts for nuttiness, garlic for bite / zing, or lemon juice for acidity.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Perfect for adding to",
+      "description": "Perfect for adding to sauces, dressings, breads, and more! My favorite recently has been adding it straight to zucchini or carrot noodles (see photo) for a beautiful, healthy side dish.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Store leftovers covered in",
+      "description": "Store leftovers covered in the refrigerator up to 1 week. After that, pour into ice cube molds, freeze, and store up to 1 month or more.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 39.0,
+    "protein": 0.8,
+    "carbohydrates": 1.2,
+    "fat": 3.8,
+    "saturated_fat": 0.4,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 32.0,
+    "fiber": 0.7,
+    "sugar": 0.2
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/easy-vegan-pesto/",
+    "country": "Italy",
+    "external_id": "minimalistbaker:easy-vegan-pesto-5-minutes",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

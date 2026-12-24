@@ -1,0 +1,304 @@
+{
+  "recipe_id": "rec_314",
+  "title": "Japanese GYOZA (Dumplings)",
+  "description": "My mother's traditional recipe for Gyoza, Japanese dumplings. You can get the gyoza wrappers at Woolworths and Coles! The best way to learn how to make these is to watch the RECIPE VIDEO below!",
+  "images": {
+    "banner": "images/rec_314_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_724",
+      "name": "green cabbage",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "very finely chopped",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "separated",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_725",
+      "name": "/ 500g ground pork",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_726",
+      "name": "garlic chives",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "finely chopped",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "crushed",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "grated",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_727",
+      "name": "cornstarch / corn flour",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_728",
+      "name": "cornflour  - for tray",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_729",
+      "name": "round wonton  wrappers  - 1 1/2 packets",
+      "quantity": 40.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "Soy sauce",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_730",
+      "name": "Rice wine vinegar",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_731",
+      "name": "Chili oil",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Combine cabbage and 1/2",
+      "description": "Combine cabbage and 1/2 tsp salt in a small bowl, then set aside for 20 minutes to allow the cabbage to wilt slightly.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Place remaining filling ingredients",
+      "description": "Place remaining Filling ingredients (including remaining 1/2 tsp salt) in a large bowl. Squeeze out any excess water from the cabbage and add to the bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Use your hands to",
+      "description": "Use your hands to mix the Filling.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Sprinkle a baking tray",
+      "description": "Sprinkle a baking tray with 1 tsp of cornstarch / cornflour.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Place 1 gyoza wrapper",
+      "description": "Place 1 gyoza wrapper on your palm (left hand for right-handed people). Dip your finger in water and run it around the edge of half the gyoza wrapper (to seal).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Place 1 slightly heaped",
+      "description": "Place 1 slightly heaped tbsp of Filling on the wrapper. Fold wrapper over and use your right hand assisted by your left hand thumb to create 4 pleats. Press to seal and place on the tray. Repeat with remaining wrappers. (See video for demo)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Heat 1 tbsp oil",
+      "description": "Heat 1 tbsp oil in a large skillet (that has a lid) over medium high heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Place about 12 gyoza",
+      "description": "Place about 12 gyoza in rows, slightly overlapping each other. Cook until the underside is light golden, then pour 1/3 cup of water around the gyoza and place the lid on.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Cook until the water",
+      "description": "Cook until the water has completely evaporated (so the golden underside is not wet and soggy) and the wrapper is slightly translucent on top - about 3 to 4 minutes. (See video)",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Use an egg flip",
+      "description": "Use an egg flip to transfer onto a plate upside down i.e. golden side up.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Serve with dipping sauce",
+      "description": "Serve with Dipping Sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Serve each ingredient separately",
+      "description": "Serve each ingredient separately so people can mix according to their taste. I use about equal portions of soy sauce and vinegar with a generous splash of chili oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 28.0,
+    "serving_unit_id": "unit_g",
+    "calories": 72.0,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/gyoza-japanese-dumplings/",
+    "country": "Japan",
+    "external_id": "recipetineats:japanese-gyoza-dumplings",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

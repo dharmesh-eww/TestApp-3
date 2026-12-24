@@ -1,0 +1,217 @@
+{
+  "recipe_id": "rec_334",
+  "title": "Healthy Banana Bread",
+  "description": "With this healthy banana bread recipe, you're only a few simple ingredients away from the best banana bread ever! It's made with whole wheat flour and naturally sweetened with honey or maple syrup. You can easily make this banana bread vegan or gluten free—check the recipe notes for details. Recipe yields 1 loaf (about 10 slices).",
+  "images": {
+    "banner": "images/rec_334_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/0G3Jk7MG.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/0G3Jk7MG-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_875",
+      "name": "melted coconut oil or extra-virgin olive oil or high quality vegetable oil*",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_876",
+      "name": "honey  or maple syrup",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_877",
+      "name": "mashed ripe bananas",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Mashed"
+    },
+    {
+      "ingredient_id": "ing_878",
+      "name": "milk of choice or water",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "plus more to swirl on top",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_879",
+      "name": "¾ cups  white whole wheat flour or regular whole wheat flour**",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_880",
+      "name": "Totally optional: ½ cup mix-ins like chopped walnuts or pecans",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "chocolate chips, raisins, chopped dried fruit, fresh banana slices…",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 325",
+      "description": "Preheat oven to 325 degrees Fahrenheit (165 degrees Celsius) and grease a 9×5-inch loaf pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large bowl",
+      "description": "In a large bowl, beat the oil and honey together with a whisk. Add the eggs and beat well, then whisk in the mashed bananas and milk. (If your coconut oil solidifies on contact with cold ingredients, simply let the bowl rest in a warm place for a few minutes, like on top of your stove, or warm it for about 10 seconds in the microwave.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the baking soda",
+      "description": "Add the baking soda, vanilla, salt and cinnamon, and whisk to blend. Lastly, switch to a big spoon and stir in the flour, just until combined. Some lumps are ok! If you’re adding any additional mix-ins, gently fold them in now.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour the batter into",
+      "description": "Pour the batter into your greased loaf pan and sprinkle lightly with cinnamon. If you’d like a pretty swirled effect, run the tip of a knife across the batter in a zig-zag pattern.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bake for 55 to",
+      "description": "Bake for 55 to 60 minutes, or until a toothpick inserted into the center comes out clean (typically, if I haven’t added any mix-ins, my bread is done at 55 minutes; if I have added mix-ins, it needs closer to 60 minutes). Let the bread cool in the loaf pan for at least 10 minutes. You may need to run a butter knife around the edges to loosen the bread from the pan. Carefully transfer the loaf to a wire rack to cool before slicing.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 233.0,
+    "protein": 4.6,
+    "carbohydrates": 36.3,
+    "fat": 8.9,
+    "saturated_fat": 6.5,
+    "trans_fat": 0.0,
+    "cholesterol": 37.7,
+    "sodium": 260.6,
+    "fiber": 3.1,
+    "sugar": 18.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/healthy-banana-bread-recipe/",
+    "country": "United States",
+    "external_id": "cookieandkate:healthy-banana-bread",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

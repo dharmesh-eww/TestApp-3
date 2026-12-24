@@ -1,0 +1,257 @@
+{
+  "recipe_id": "rec_339",
+  "title": "My Best Blueberry Muffins",
+  "description": "These blueberry muffins are buttery, soft, and moist. For that bakery-style goodness, add an easy cinnamon brown sugar topping. This thick muffin batter combined with my initial high oven temperature trick guarantees tall muffin tops. Prepared with basic ingredients and a couple mixing bowls, you'll appreciate this easy breakfast recipe.",
+  "images": {
+    "banner": "images/rec_339_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/nlMt6KhVdaw?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/nlMt6KhVdaw/hqdefault.jpg",
+    "duration_seconds": 480
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_903",
+      "name": "packed light or dark brown sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_907",
+      "name": "chopped walnuts",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_908",
+      "name": "and 3/4 cups  all-purpose flour",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "softened to room temperature",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_903",
+      "name": "packed light or dark brown sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_909",
+      "name": "sour cream or plain/vanilla yogurt",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "at room temperature",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "at room temperature",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_910",
+      "name": "and 1/2 teaspoons pure vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "at room temperature",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_911",
+      "name": "and 1/2 cups  fresh or frozen blueberries",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 425°f",
+      "description": "Preheat oven to 425°F (218°C). Line a 12-count muffin pan with muffin liners. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a small bowl",
+      "description": "In a small bowl, mix all of the topping ingredients together. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Whisk the flour, baking",
+      "description": "Whisk the flour, baking soda, baking powder, and salt together in a large bowl. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Using a handheld or",
+      "description": "Using a handheld or stand mixer fitted with a paddle attachment, beat the butter, granulated sugar, and brown sugar together on medium-high speed until smooth and creamy, about 3 minutes. (Here’s a helpful tutorial if you need guidance on how to cream butter and sugar.) Add the sour cream, eggs, and vanilla extract, and beat on medium speed until combined. Add in the dry ingredients and beat on low speed until almost combined. Add the milk and beat on low speed until combined. Batter is thick and creamy. Fold in the blueberries.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Spoon the batter into",
+      "description": "Spoon the batter into liners, filling them all the way to the top. Spoon brown sugar topping on each, gently pressing it down into the surface so it sticks. Bake for 5 minutes at 425°F and then, keeping the muffins in the oven, reduce the oven temperature to 350°F (177°C). Bake for an additional 16–19 minutes or until a toothpick inserted in the center comes out clean. Allow the muffins to cool for 5–10 minutes in the pan set on a cooling rack, then transfer the muffins directly to the rack to continue cooling.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Muffins stay fresh covered",
+      "description": "Muffins stay fresh covered at room temperature for a few days or in the refrigerator for up to 1 week.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Sally",
+    "platform": "sallysbakingaddiction",
+    "source": "https://sallysbakingaddiction.com/blueberry-muffins/",
+    "country": "United States",
+    "external_id": "sallysbakingaddiction:my-best-blueberry-muffins",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

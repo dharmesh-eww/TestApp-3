@@ -1,0 +1,222 @@
+{
+  "recipe_id": "rec_343",
+  "title": "Best Greek Salad Recipe",
+  "description": "This Greek salad is fresh, easy, and made with the best homemade Greek salad dressing! Watch the video below to see how it all comes together.",
+  "images": {
+    "banner": "images/rec_343_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/dDhOpHcAJGo?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/dDhOpHcAJGo/hqdefault.jpg",
+    "duration_seconds": 480
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_148",
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_924",
+      "name": "pint grape tomatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_925",
+      "name": "green bell pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_926",
+      "name": "red onion",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_927",
+      "name": "Kalamata olives",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_928",
+      "name": "feta cheese",
+      "quantity": 4.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_929",
+      "name": "salt and pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_096",
+      "name": "red wine vinegar",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_338",
+      "name": "dried oregano",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Add the cucumber, tomatoes",
+      "description": "Add the cucumber, tomatoes, bell pepper, onion, olives, and feta cheese to a large mixing bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a separate small",
+      "description": "In a separate small mixing bowl, add the vinegar, lemon juice, mustard, garlic, oregano, salt, and pepper. Slowly add the olive oil and whisk vigorously while pouring until the dressing is emulsified.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Drizzle the dressing on",
+      "description": "Drizzle the dressing on the salad and gently stir to combine. Season with additional salt and pepper, if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 396.0,
+    "protein": 7.0,
+    "carbohydrates": 14.0,
+    "fat": 36.0,
+    "saturated_fat": 8.0,
+    "trans_fat": null,
+    "cholesterol": 25.0,
+    "sodium": 757.0,
+    "fiber": 4.0,
+    "sugar": 6.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Greece dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Lisa Bryan",
+    "platform": "downshiftology",
+    "source": "https://downshiftology.com/recipes/greek-salad/",
+    "country": "Greece",
+    "external_id": "downshiftology:best-greek-salad-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

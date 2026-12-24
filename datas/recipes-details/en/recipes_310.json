@@ -1,0 +1,282 @@
+{
+  "recipe_id": "rec_310",
+  "title": "Kung Pao Chicken",
+  "description": "Recipe video above. Kung Pao chicken - done right! The flavour of this sauce is very similar to proper restaurant versions, with a great balance of savoury-sweet and sour with the numbing tingle from Sichuan pepper. Use whole Sichuan peppercorns if you have them, otherwise ground is fine (which is what I use).",
+  "images": {
+    "banner": "images/rec_310_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_691",
+      "name": "/ 500g chicken thigh",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_692",
+      "name": "cornflour / cornstarch",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_693",
+      "name": "light soy sauce )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_287",
+      "name": "dark soy sauce )",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_694",
+      "name": "Chinese black vinegar )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_695",
+      "name": "Chinese cooking wine )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_289",
+      "name": "peanut oil )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_696",
+      "name": "dried chillies",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "cut into 2cm/ 3/4\" pieces, most seeds discarded )",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_698",
+      "name": "ground sichuan peppercorns )",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_699",
+      "name": "whole peanuts",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roasted"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Mix cornflour and soy",
+      "description": "Mix cornflour and soy sauce in a small bowl until cornflour is dissolved. Then mix in remaining Sauce ingredients EXCEPT water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Pour 1.5 tbsp sauce",
+      "description": "Pour 1.5 tbsp Sauce over chicken. Toss to coat, set aside for 10 - 20 minutes.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add water into remaining",
+      "description": "Add water into remaining Sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat oil in wok",
+      "description": "Heat oil in wok over high heat. Add garlic, ginger and chillies. Cook for 30 seconds or until fragrant.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add chicken, cook until",
+      "description": "Add chicken, cook until it turns white, then add the white part of the green onions. Cook until chicken is cooked through - about 2 minutes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Add sauce and sichuan",
+      "description": "Add Sauce and Sichuan pepper. Bring to simmer, mixing constantly, until almost all the sauce reduces to a thick syrup.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Just before the end",
+      "description": "Just before the end, mix through peanuts and green part of the green onions. Also check spiciness - add more Sichuan pepper if you can handle the heat!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Serve immediately with rice",
+      "description": "Serve immediately with rice - or for a low carb, low cal option, try Cauliflower Rice!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 195.0,
+    "serving_unit_id": "unit_g",
+    "calories": 555.0,
+    "protein": 28.0,
+    "carbohydrates": 18.0,
+    "fat": 41.0,
+    "saturated_fat": 8.0,
+    "trans_fat": null,
+    "cholesterol": 122.0,
+    "sodium": 604.0,
+    "fiber": 2.0,
+    "sugar": 10.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_peanuts",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, peanuts, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this China dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/kung-pao-chicken/",
+    "country": "China",
+    "external_id": "recipetineats:kung-pao-chicken",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

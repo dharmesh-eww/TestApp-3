@@ -1,0 +1,439 @@
+{
+  "recipe_id": "rec_328",
+  "title": "Palak Paneer Recipe",
+  "description": "Palak Paneer is a smooth and creamy North Indian dish made with paneer cooked in a fresh spinach gravy. This easy Palak Paneer recipe uses fresh spinach leaves, paneer, onions, tomatoes, ginger, garlic, herbs and spices. The gravy has a mild flavor with a natural green color from the spinach. It is one of the most popular vegetarian paneer dishes served with roti or rice.",
+  "images": {
+    "banner": "images/rec_328_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/J4VbKEXJ.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/J4VbKEXJ-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_255",
+      "name": "spinach",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_809",
+      "name": "green chilies",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_810",
+      "name": "to medium garlic cloves )",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_812",
+      "name": "oil  or butter)",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_162",
+      "name": "cumin seeds",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_813",
+      "name": "to medium tej patta )",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_814",
+      "name": "finely chopped onions",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_815",
+      "name": "finely chopped garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_816",
+      "name": "finely chopped tomatoes",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_607",
+      "name": "turmeric powder )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_817",
+      "name": "red chili powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_818",
+      "name": "asafoetida  - optional)",
+      "quantity": 1.0,
+      "unit_id": "unit_pinch",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_819",
+      "name": "or ½ teaspoon garam masala",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_820",
+      "name": "paneer",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_821",
+      "name": "low fat cream",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_822",
+      "name": "kasuri methi leaves",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_823",
+      "name": "salt as required",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_824",
+      "name": "cream  or butter for garnish - optional)",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_825",
+      "name": "to 1 inch ginger",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Rinse the palak or",
+      "description": "Rinse the palak or spinach leaves very well in running water. Tender stem are fine. If the stems are stringy, then discard the stems.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Boil 3 cups water",
+      "description": "Boil 3 cups water in a pan or microwave or electric heater. Add ¼ teaspoon salt to the hot water and stir.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "When the water comes",
+      "description": "When the water comes to a rolling boil, turn off the heat. Add the spinach leaves in the hot water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Let the spinach leaves",
+      "description": "Let the spinach leaves sit in the water for about 1 minute. After 1 minute, using a pasta tong, take the leaves.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Immediately add the palak",
+      "description": "Immediately add the palak or spinach leaves in a pan or bowl containing ice cold water. This method helps in preserving the green color of the spinach.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Just add 8 to",
+      "description": "Just add 8 to 10 ice cubes to 3 cups water to get cold water. Allow the spinach leaves to be in the cold water for a minute.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Then drain the ice",
+      "description": "Then drain the ice cold water. Add the spinach in a blender or grinder jar with chopped ginger, garlic and green chilies.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Make a smooth palak",
+      "description": "Make a smooth palak puree. No need to add water while making the puree. Keep the spinach puree aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Heat oil or ghee",
+      "description": "Heat oil or ghee or butter in a pan or kadai. If using butter, melt it a low heat making sure that the butter does not brown.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Add the cumin and",
+      "description": "Add the cumin and let them splutter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Then add the tej",
+      "description": "Then add the tej patta or Indian bay leaf.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Add the finely chopped",
+      "description": "Add the finely chopped onions. Saute till the onions become golden.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Then add the finely",
+      "description": "Then add the finely chopped garlic. Saute till the raw aroma of garlic goes away. No need to brown the garlic.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Add the chopped tomatoes",
+      "description": "Add the chopped tomatoes. Stir and saute the tomatoes till they soften.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Once the tomatoes are",
+      "description": "Once the tomatoes are softened and you see fat releasing from the sides of the mixture.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Then add the turmeric",
+      "description": "Then add the turmeric powder, red chili powder and asafoetida/hing and mix very well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Then add the palak",
+      "description": "Then add the palak puree and mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Add about ½ cup",
+      "description": "Add about ½ cup water or as required. Mix again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 265.0,
+    "protein": 10.0,
+    "carbohydrates": 8.0,
+    "fat": 23.0,
+    "saturated_fat": 10.0,
+    "trans_fat": null,
+    "cholesterol": 43.0,
+    "sodium": 419.0,
+    "fiber": 2.0,
+    "sugar": 2.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/palak-paneer-restaurant-style-recipe/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:palak-paneer-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "recipe_id": "rec_317",
+  "title": "Onigiri (Japanese Rice Balls)",
+  "description": "Stuffed with a variety of fillings and flavors, Onigiri or Japanese Rice Balls make an ideal, quick snack and a fun alternative to sandwiches for lunch. In this recipe, you‘ll learn how to make these onigiri using common fillings for rice balls in Japan.",
+  "images": {
+    "banner": "images/rec_317_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/hjfPFK4bCog?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/hjfPFK4bCog/hqdefault.jpg",
+    "duration_seconds": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_750",
+      "name": "uncooked Japanese short-grain white rice",
+      "quantity": 2.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water )",
+      "quantity": 2.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_740",
+      "name": "Diamond Crystal kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_751",
+      "name": "sheets nori seaweed",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_752",
+      "name": "fillet salmon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_740",
+      "name": "Diamond Crystal kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_753",
+      "name": "katsuobushi  )",
+      "quantity": 1.0,
+      "unit_id": "unit_packet",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_754",
+      "name": "albacore tuna",
+      "quantity": 1.0,
+      "unit_id": "unit_can",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_755",
+      "name": "Japanese Kewpie mayonnaise",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_756",
+      "name": "umeboshi",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_757",
+      "name": "sacs spicy salted pollock roe or cod roe",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_758",
+      "name": "shio kombu )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_759",
+      "name": "furikake",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To measure 2¼ cups",
+      "description": "To measure 2¼ cups uncooked Japanese short-grain white rice, overfill a US cup measure (a ¾-cup measure works well for this) or a rice cooker cup with uncooked short-grain rice and level it off. Put the rice in a large bowl. Repeat until you have the amount of rice you need. Tip: Please note that 2¼ cups (450 g, 3 rice cooker cups) of uncooked Japanese short-grain rice yield 6⅔ cups (990 g) of cooked white rice. This is enough for 9 onigiri rice balls (typically 110 g each). One cup of cooked white rice weighs about 5.3 oz (150 g).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Next, rinse and wash",
+      "description": "Next, rinse and wash the short-grain white rice and cook it with a rice cooker, pot over a stove, Instant Pot, or donabe. Please follow the detailed instructions in any one of these posts for how to rinse and cook the rice. Here, I‘m adding 2½ cups water to the drained rice in a rice cooker. Tip: The rice-to-water ratio is 1 to 1.1 (or 1.2) for Japanese short-grain white rice. This rice requires a soaking time of 20–30 minutes. Please read this blog post for a detailed explanation.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "While the rice is",
+      "description": "While the rice is cooking, let‘s prepare the ingredients for the fillings.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Japanese salted salmon filling",
+      "description": "Japanese Salted Salmon Filling: Place 1–2 fillet salmon on a baking sheet lined with aluminum foil (for broiling) or parchment paper (for baking). Sprinkle Diamond Crystal kosher salt on both sides. Tip: This is a quick version of salted salmon; for the traditional method, see my Japanese Salted Salmon recipe.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Broil or bake at",
+      "description": "Broil or bake at 425ºF (218ºC) in a toaster oven or standard oven for 10–20 minutes. Japanese salted salmon is cooked until well done (you want it dry and flaky). Break the cooked salmon into flakes and set aside.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Okaka filling: put 1",
+      "description": "Okaka Filling: Put 1 packet katsuobushi (dried bonito flakes) in a bowl and add 1 Tbsp soy sauce. Mix to combine. The katsuobushi should be moistened but not drenched in the soy sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Tuna mayo filling: put",
+      "description": "Tuna Mayo Filling: Put 1 (5-ounce) can albacore tuna (preferably packed in olive oil), drained, in a bowl. Add 2 Tbsp Japanese Kewpie mayonnaise and ½ Tbsp soy sauce. Mix to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Umeboshi filling: remove and",
+      "description": "Umeboshi Filling: Remove and discard the seed from 2 umeboshi (Japanese pickled plum) and put the umeboshi flesh on a small plate or bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Mentaiko filling: cut 2",
+      "description": "Mentaiko Filling: Cut 2 sacs spicy salted pollock roe or cod roe (karashi mentaiko) in half and squeeze out the roe from the sacs with your hands or a knife. Set aside on a small plate or bowl.Shio Kombu Filling: Put the prepared shio kombu in a bowl for easy access later.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Gather all the ingredients",
+      "description": "Gather all the ingredients to make the onigiri and a bowl filled with water for your hands. If you are shaping the onigiri with your hands, transfer the freshly cooked rice to a large bowl, baking sheet, or sushi oke (hangiri) and let it cool slightly until it‘s cool enough to handle. The rice should be warm when making onigiri.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Prepare another bowl filled",
+      "description": "Prepare another bowl filled with water. Soak the onigiri mold and lid in the water to moisten so the rice doesn‘t stick to it. Remove the mold and drain the excess water. Next, sprinkle salt in the moistened mold. Salt is used not only for seasoning but also for food safety.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Fill it halfway with",
+      "description": "Fill it halfway with warm rice, making sure the rice is filled to the corners. Add a spoonful of your filling of choice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Fill the rest of",
+      "description": "Fill the rest of the mold with more rice, all the way to the edges. Sprinkle the top of the rice with more salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Cover with the lid",
+      "description": "Cover with the lid and push down firmly. You should feel a slight resistance to it; if not, you may want to add a bit more rice. Remove the lid, flip the mold over, and push the “button” to release your onigiri onto a baking sheet or plate lined with parchment paper. Repeat with the remaining rice. Tip: Always dip your fingers in water before touching the onigiri to prevent the rice from sticking to your fingers.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "First, wet both of",
+      "description": "First, wet both of your palms with a bit of water to prevent the rice from sticking to your hands. Then, apply some Diamond Crystal kosher salt and spread it on both palms. How much salt? I dip 2–3 fingers in the kosher salt, as pictured below. If you are using table salt, use half the amount as it’s saltier than kosher salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Scoop a handful (about",
+      "description": "Scoop a handful (about ⅓ cup, 50 g) of slightly cooled but still hot rice onto your left (non-dominant) hand. Tip: Your left hand holds the rice ball and flattens the onigiri’s sides. Always keep it underneath the onigiri. Create a small well (indentation) in the center of the rice. Add 1–2 tsp of one kind of filling inside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Scoop some more rice",
+      "description": "Scoop some more rice (another ⅓ cup, 50 g) to cover your filling completely. Mold the rice with your hands and gently press the rice around the filling to form the rice into a ball.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Bend your right (dominant)",
+      "description": "Bend your right (dominant) hand slightly to form a “mountain” shape and place it on top of the rice. Your right hand forms the triangle corners of the onigiri. Always keep it on top of the rice ball.Gently press the rice with your top hand to make a triangle corner. Tip: Make your hands just firm enough so the onigiri doesn’t fall apart, but don’t squeeze too tightly. Try to keep the density of the rice ball as airy as possible.At the same time, squeeze the fingers and heel of your bottom (left) hand on either side of the onigiri to gently press the sides flat.Now, rotate the triangle corner you just made toward you. I use a single upward motion to barely toss the rice ball in my bottom hand while I use my top hand to rotate it toward me clockwise (since I’m right-handed). The first corner will now point at you while the tip of the second corner points up.Repeat the “press and rotate” steps to form the second and third triangle corners. Then press and rotate 2–3 more times to finish shaping the triangle.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 174.0,
+    "protein": 7.0,
+    "carbohydrates": 29.0,
+    "fat": 3.0,
+    "saturated_fat": 1.0,
+    "trans_fat": 1.0,
+    "cholesterol": 11.0,
+    "sodium": 341.0,
+    "fiber": 1.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 2,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/onigiri-rice-balls/",
+    "country": "Japan",
+    "external_id": "justonecookbook:onigiri-japanese-rice-balls",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

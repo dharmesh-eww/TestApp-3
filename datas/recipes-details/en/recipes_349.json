@@ -1,0 +1,275 @@
+{
+  "recipe_id": "rec_349",
+  "title": "Shrimp Boil",
+  "description": "Shrimp Boil smothered in garlic butter and Old Bay seasoning made easy in the oven. Ready in 30 minutes, this shrimp boil recipe comes fully loaded! Slices of smoked andouille sausage with tender-crisp shrimp, sweet juicy corn and creamy potatoes. Add even MORE flavour and serve straight out of the oven with a drizzle of extra garlic butter, parsley, green onions and lemon wedges.",
+  "images": {
+    "banner": "images/rec_349_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_950",
+      "name": "baby potatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_951",
+      "name": "ears corn on the cob",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_952",
+      "name": "Old Bay seasoning",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_953",
+      "name": "shrimp",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_954",
+      "name": "smoked andouille sausage",
+      "quantity": 12.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_955",
+      "name": "cracked pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "fresh parsley",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_957",
+      "name": "fresh green onions",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_006",
+      "name": "lemons",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 425°f",
+      "description": "Preheat oven to 425°F (220°C). Lightly grease a large baking sheet or tray with nonstick cooking oil spray or a smear of butter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large pot",
+      "description": "In a large pot of salted boiling water, cook potatoes and onion wedges for 5 minutes. Add in corn, mix through and continue boiling until potatoes are just tender, (about 5-7 minutes). Drain well.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Arrange cooked potatoes and",
+      "description": "Arrange cooked potatoes and corn on prepared baking sheet with shrimp and sausage.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Mix together melted butter",
+      "description": "Mix together melted butter, olive oil, garlic and Old Bay seasoning in a small bowl. Pour over the butter mixture and gently toss until all ingredients are evenly coated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bake until shrimp are",
+      "description": "Bake until shrimp are opaque and cooked through and corn is tender, about 10 minutes. Broil (grill) for 1-2 minutes for crispy edges.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "After baking, mix an",
+      "description": "After baking, mix an extra 2 tablespoons melted butter with 1 clove minced garlic. Pour over the shrimp and lightly mix through with 2 spoons.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Top with pepper, parsley",
+      "description": "Top with pepper, parsley and green onions. Serve on the table with lemon wedges, a tin of Old Bay for extra seasoning and hot sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 560.0,
+    "protein": 30.0,
+    "carbohydrates": 32.0,
+    "fat": 37.0,
+    "saturated_fat": 16.0,
+    "trans_fat": 1.0,
+    "cholesterol": 211.0,
+    "sodium": 689.0,
+    "fiber": 4.0,
+    "sugar": 7.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_shellfish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, shellfish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/garlic-butter-shrimp/",
+    "country": "United States",
+    "external_id": "cafedelites:shrimp-boil",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "recipe_id": "rec_341",
+  "title": "Chicken Parmesan",
+  "description": "Classic Chicken Parmesan recipe with parmesan-crusted tender chicken, topped with marinara and cheese. Chicken Parm is an easy, excellent chicken dinner.",
+  "images": {
+    "banner": "images/rec_341_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/gwSOwAe_IVY?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/gwSOwAe_IVY/hqdefault.jpg",
+    "duration_seconds": 600
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_244",
+      "name": "chicken breasts",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "about 1 1/2 lbs*)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Beaten"
+    },
+    {
+      "ingredient_id": "ing_916",
+      "name": "Italian bread crumbs",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_023",
+      "name": "parmesan cheese",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_917",
+      "name": "Light olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_918",
+      "name": "marinara sauce",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_919",
+      "name": "mozzarella cheese )",
+      "quantity": 4.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_920",
+      "name": "fresh basil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare the chicken -",
+      "description": "Prepare the chicken - Trim chicken breasts and slice in half length-wise so you end up with 4 equal-thickness cutlets. *Pound larger chicken breasts to 1/3-inch thick. Season with salt and pepper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Set up dredging station",
+      "description": "Set up dredging station - In the first shallow bowl, stir together 1/2 cup flour, 1 tsp salt, and 1/2 tsp black pepper. In a second bowl, whisk 2 eggs until frothy. In a third bowl, stir together 1/2 cup Italian bread crumbs with 1/2 cup parmesan cheese. Dip both sides of each chicken cutlet into the flour, tapping off the excess, then dip in beaten eggs, letting excess egg drip off and finally dip into the cheesy breadcrumbs, pressing cutlets into breading to ensure a thick, even coating of crumbs. Let the breading sit for 5 minutes so it adheres better when frying.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Pan-fry - heat a",
+      "description": "Pan-fry - Heat a large non-stick pan over medium heat and add enough olive oil to lightly coat the bottom of the pan. Once oil is hot, add chicken in batches (don't crowd the pan) - the chicken should sizzle. Sauté 3-4 min per side or until golden brown - it doesn't have to be cooked through at this point.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Assemble and bake -",
+      "description": "Assemble and bake - Pour half of the marinara* into a 9x13 casserole baking dish. Arrange chicken over the sauce in a single layer. Top each chicken down the center with remaining marinara, then cover with shredded mozzarella. Bake uncovered at 425˚F for 15 minutes or until the chicken reaches a safe 165˚F on an instant-read thermometer, the cheese is melted, and the sauce is bubbling. Garnish with chopped parsley or basil if desired.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 502.0,
+    "protein": 44.0,
+    "carbohydrates": 33.0,
+    "fat": 21.0,
+    "saturated_fat": 8.0,
+    "trans_fat": 0.0,
+    "cholesterol": 181.0,
+    "sodium": 2191.0,
+    "fiber": 4.0,
+    "sugar": 8.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "natashaskitchen",
+    "platform": "natashaskitchen",
+    "source": "https://natashaskitchen.com/chicken-parmesan-recipe/",
+    "country": "Italy",
+    "external_id": "natashaskitchen:chicken-parmesan",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

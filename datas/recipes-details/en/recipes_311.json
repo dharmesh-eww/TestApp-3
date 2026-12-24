@@ -1,0 +1,296 @@
+{
+  "recipe_id": "rec_311",
+  "title": "Spaghetti Bolognese",
+  "description": "Recipe video above. My everyday Bolognese recipe I make over and over again. This Meat Sauce has terrific depth of flavour for such a quick recipe - though if you have the time, it's stellar cooked slowly for a couple of hours. My 3 \"secret\" tips are: Worcestershire Sauce, Beef Bouillon Cubes and a touch of sugar.",
+  "images": {
+    "banner": "images/rec_311_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_700",
+      "name": "/ 500g beef mince  )",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_701",
+      "name": "dry red wine )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_702",
+      "name": "beef bouillon cubes )",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_703",
+      "name": "/ 28 oz can crushed tomato )",
+      "quantity": 800.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_704",
+      "name": "tomato paste",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_689",
+      "name": "white sugar )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_179",
+      "name": "Worcestershire sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_705",
+      "name": "dried bay leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_368",
+      "name": "fresh thyme )",
+      "quantity": 2.0,
+      "unit_id": "unit_sprig",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_706",
+      "name": "cooking salt",
+      "quantity": 0.75,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_707",
+      "name": "/ 13 oz spaghetti",
+      "quantity": 400.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_023",
+      "name": "Parmesan cheese )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Sauté - heat oil",
+      "description": "Sauté - Heat oil in a large pot or deep skillet over medium high heat. Add onion and garlic, cook for 3 minutes or until light golden and softened.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cook beef - turn",
+      "description": "Cook beef - Turn heat up to high and add beef. Cook, breaking it up as your go, until browned.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Reduce wine - add",
+      "description": "Reduce wine - Add red wine. Bring to simmer and cook for 1 minute, scraping the bottom of the pot, until the alcohol smell is gone.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Simmer - add the",
+      "description": "Simmer - Add the remaining ingredients. Stir, bring to a simmer then turn down to medium so it bubbles gently. Cook for 20 - 30 minutes (no lid), adding water if the sauce gets too thick for your taste. Stir occasionally.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Slow simmer option: really",
+      "description": "Slow simmer option: really takes this to another level, if you have the time! Add 3/4 cup of water, cover with lid and simmer on very low for 2 - 2.5 hours, stirring every 30 minutes or so. (Note 5) Uncover, simmer 20 minutes to thicken sauce. (Note 6 for slow cooker)",
+      "duration_seconds": 18000,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Taste and add more",
+      "description": "Taste and add more salt it desired. Serve over spaghetti - though if you have the time, I recommend tossing the sauce and pasta per steps below.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Bring a large pot",
+      "description": "Bring a large pot of salted water to boil. Add pasta and cook per packet directions MINUS 1 minute.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Scoop out a mug",
+      "description": "Scoop out a mug of pasta cooking water and set aside, then drain the pasta.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add pasta into the",
+      "description": "Add pasta into the bolognese sauce with about 1/2 cup (125 ml) of reserved pasta water over medium heat. Toss gently for 1 1/2 - 2 minutes, or until the spaghetti turns red and the sauce thickens.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Divide between bowls. garnish",
+      "description": "Divide between bowls. Garnish with parmesan and parsley if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 396.0,
+    "serving_unit_id": "unit_g",
+    "calories": 510.0,
+    "protein": 40.9,
+    "carbohydrates": 53.2,
+    "fat": 12.6,
+    "saturated_fat": 3.3,
+    "trans_fat": null,
+    "cholesterol": 143.0,
+    "sodium": 368.0,
+    "fiber": 2.7,
+    "sugar": 8.4
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/spaghetti-bolognese/",
+    "country": "Italy",
+    "external_id": "recipetineats:spaghetti-bolognese",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

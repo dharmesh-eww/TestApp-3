@@ -1,0 +1,230 @@
+{
+  "recipe_id": "rec_301",
+  "title": "Chana masala",
+  "description": "Make this comforting chana masala as a main meal or side. This veggie chickpea curry is gluten-free, good for you and freezable, so you can save the leftovers.",
+  "images": {
+    "banner": "images/rec_301_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_618",
+      "name": "/1lb 12oz canned chickpeas or 720g jar giant chickpeas",
+      "quantity": 800.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_619",
+      "name": "onions quartered",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Quartered"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_621",
+      "name": "5cm piece of ginger",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_622",
+      "name": "green chillies roughly chopped",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_226",
+      "name": "ghee",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_305",
+      "name": "ground coriander",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_214",
+      "name": "chilli powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_157",
+      "name": "turmeric",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_234",
+      "name": "garam masala",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_623",
+      "name": "½ tsp amchoor powder",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_131",
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "roughly chopped, or 400g can chopped tomatoes",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_624",
+      "name": "lemon juiced",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_625",
+      "name": "pack coriander leaves",
+      "quantity": 0.5,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "to serve",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Drain the chickpeas, add",
+      "description": "Drain the chickpeas, add to a large pan with 400ml of water and season. Bring to the boil, then turn off the heat and set aside to allow the chickpea flavour to infuse the water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Blitz the onions with",
+      "description": "Blitz the onions with the garlic, ginger and green chillies. Melt the ghee in a large saucepan, then add the onion mix with a pinch of salt and cook for 8-10 mins, until softened.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Stir in the spices",
+      "description": "Stir in the spices, and cook for 3 more mins, adding a splash of the chickpea water to stop them sticking to the bottom of the pan. Add the tomatoes and another splash of water and cook for 5 mins, squishing the tomatoes with a spoon as they soften. Tip in the chickpeas, along with their cooking water. Cook for 10 mins. Season well, add the lemon juice, and a splash of water if you like a looser curry. Scatter with the coriander, to serve.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 140.0,
+    "protein": 6.0,
+    "carbohydrates": 15.0,
+    "fat": 5.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 0.1,
+    "fiber": 5.0,
+    "sugar": 5.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Elena Silcock",
+    "platform": "bbcgoodfood",
+    "source": "https://www.bbcgoodfood.com/recipes/chana-masala",
+    "country": "India",
+    "external_id": "bbcgoodfood:chana-masala",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

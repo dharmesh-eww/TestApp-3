@@ -1,0 +1,239 @@
+{
+  "recipe_id": "rec_335",
+  "title": "The ONLY Dumpling Recipe You’ll Ever Need",
+  "description": "We’ve been making this dumpling recipe for a long time. A LONG time. I remember sitting on a stool in my grandmother’s kitchen making this dumpling recipe.",
+  "images": {
+    "banner": "images/rec_335_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/MEGBsNWB.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/MEGBsNWB-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_881",
+      "name": "green leafy vegetable )",
+      "quantity": 3.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_882",
+      "name": "½ pounds ground pork )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_883",
+      "name": "shaoxing wine )",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_747",
+      "name": "neutral oil )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_884",
+      "name": "white pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water )",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_885",
+      "name": "packages dumpling wrappers",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Wash your vegetables thoroughly",
+      "description": "Wash your vegetables thoroughly and blanch them in a pot of boiling water. (1 minute for delicate leaves like Shepherd's purse, or 2 minutes for a more robust vegetable like napa cabbage or baby bok choy.) Cool by transferring to an ice bath or a colander under cold running water. Ring out all the water from the vegetables and chop very finely.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large bowl",
+      "description": "In a large bowl, stir together the vegetables, meat, wine, oil, sesame oil, salt, soy sauce, white pepper, and water. Mix vigorously for 6-8 minutes (or even up to 10 minutes), until very well-combined and paste-like.",
+      "duration_seconds": 360,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "To wrap the dumplings",
+      "description": "To wrap the dumplings, dampen the edges of each circular wrapper with some water. Put a little less than a tablespoon of filling in the middle. Fold the circle in half and pinch the wrapper together at the top. Then make two folds on each side, until the dumpling looks like a fan. Make sure it’s completely sealed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Boil a couple dumplings",
+      "description": "Boil a couple dumplings to taste test them, and adjust seasoning if needed. Finish assembling the dumplings, placing them on a parchment-lined baking sheet so they are not touching.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "To freeze: wrap the",
+      "description": "To freeze: wrap the baking sheets tightly with plastic wrap and put the pans in the freezer. Freeze overnight, then transfer the dumplings to freezer bags, and transfer back to the freezer for later.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "To boil: bring a",
+      "description": "To boil: bring a large pot of water to a boil, drop the dumplings in, and bring back up to a boil. Simmer for 6-8 minutes (shorter for fresh dumplings, longer for frozen).",
+      "duration_seconds": 360,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "To pan-fry: heat 2",
+      "description": "To pan-fry: heat 2 tablespoons oil in a non-stick pan over medium-high heat. Place the dumplings in the pan and allow to fry for 2 minutes. Pour a thin layer of water into the pan, cover, and reduce heat to medium-low. Allow dumplings to steam until the water has evaporated. Remove the cover, increase heat to medium-high and allow to fry for a few more minutes, until the bottoms of the dumplings are golden brown and crisp.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "To steam: place dumplings",
+      "description": "To steam: place dumplings in a steamer basket lined with damp cheesecloth, perforated parchment paper, or thin cabbage leaves. Bring water in a steamer to a simmer, and steam over medium-high heat for 8-10 minutes (shorter for fresh dumplings, longer for frozen).",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 387.0,
+    "protein": 14.0,
+    "carbohydrates": 35.0,
+    "fat": 19.0,
+    "saturated_fat": 4.0,
+    "trans_fat": null,
+    "cholesterol": 36.0,
+    "sodium": 1026.0,
+    "fiber": 2.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this China dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Sarah",
+    "platform": "thewoksoflife",
+    "source": "https://thewoksoflife.com/dumpling-recipe-youll-ever-need/",
+    "country": "China",
+    "external_id": "thewoksoflife:the-only-dumpling-recipe-you-ll-ever-need",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

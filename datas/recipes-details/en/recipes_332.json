@@ -1,0 +1,413 @@
+{
+  "recipe_id": "rec_332",
+  "title": "Paneer Butter Masala Recipe",
+  "description": "Paneer Butter Masala is a popular North Indian curry made with soft paneer cubes cooked in a creamy tomato-cashew gravy with butter, cream, and spices. This rich and lightly sweet curry is commonly served with roti, naan, paratha, or steamed rice.",
+  "images": {
+    "banner": "images/rec_332_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/of0NUOor.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/of0NUOor-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_860",
+      "name": "cashews",
+      "quantity": 18.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_861",
+      "name": "hot water",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_862",
+      "name": "/300 grams or 4 to 5 medium-sized tomato",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_832",
+      "name": "tej patta",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "optional)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_863",
+      "name": "to 1 teaspoon kashmiri chilli powder",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_864",
+      "name": "or 2 green chili",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_820",
+      "name": "paneer",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "cubed or diced)",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_837",
+      "name": "dry fenugreek leaves",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "optional)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_865",
+      "name": "to 1 teaspoon garam masala",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_866",
+      "name": "light cream",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_867",
+      "name": "to 1 teaspoon sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_082",
+      "name": "coriander leaves",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "optional)",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_866",
+      "name": "light cream",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Soak cashews in a",
+      "description": "Soak cashews in a hot water for 15 to 20 minutes. When the cashews are soaking, you can prep the other ingredients like chopping tomatoes, preparing ginger-garlic paste, slicing paneer etc.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Then drain and add",
+      "description": "Then drain and add the soaked cashews in a blender or mixer-grinder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add 2 to 3",
+      "description": "Add 2 to 3 tablespoons water and blend to a smooth and fine paste without any tiny bits or chunks of cashews.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In the same blender",
+      "description": "In the same blender add the roughly chopped tomatoes. No need to blanch the tomatoes before blending.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Blend to a smooth",
+      "description": "Blend to a smooth tomato puree. Set aside. Don’t add any water while blending the tomatoes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Melt butter in a",
+      "description": "Melt butter in a pan on a low heat. Add tej patta and fry for 2 to 3 seconds or till the oil become fragrant.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Add ginger-garlic paste and",
+      "description": "Add ginger-garlic paste and sauté for about 10 to 12 seconds till the raw aroma disappears.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add the tomato puree",
+      "description": "Add the tomato puree and mix. Cook for 5 to 6 minutes stirring a few times on low to medium heat.",
+      "duration_seconds": 360,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Next add kashmiri red",
+      "description": "Next add kashmiri red chili powder and stir again. Continue to sauté till the oil starts to leave the sides of the tomato paste. The tomato paste will thicken considerably and will start coming together as one whole lump.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Then add cashew paste",
+      "description": "Then add cashew paste and stir well. Sauté the cashew paste for a few minutes till the oil begins to leave the sides of the masala paste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "The cashew paste will",
+      "description": "The cashew paste will begin to cook fast. Approx 3 to 4 minutes on a low heat. So keep stirring non-stop.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Add water and mix",
+      "description": "Add water and mix very well. Simmer on a low to medium-low heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "The curry will come",
+      "description": "The curry will come to a boil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "After 2 to 3",
+      "description": "After 2 to 3 minutes of boiling, add ginger julienne. Reserve a few for garnishing. The curry will also begin to thicken.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add julienned ginger and",
+      "description": "Add julienned ginger and green chillies, salt and sugar and simmer till the curry begins to thicken.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "After 3 to 4",
+      "description": "After 3 to 4 minutes, add slit green chillies. also add salt as per taste and ½ to 1 teaspoon sugar (optional).",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "You can vary the",
+      "description": "You can vary the sugar quantity from ¼ tsp to 1 teaspoon or more depending on the sourness of the tomatoes. Sugar is optional and you can skip it too. If you add cream, then you will need to add less sugar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Mix very well and",
+      "description": "Mix very well and simmer for a minute.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 307.0,
+    "protein": 9.0,
+    "carbohydrates": 9.0,
+    "fat": 27.0,
+    "saturated_fat": 15.0,
+    "trans_fat": null,
+    "cholesterol": 66.0,
+    "sodium": 493.0,
+    "fiber": 2.0,
+    "sugar": 4.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/paneer-butter-masala/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:paneer-butter-masala-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

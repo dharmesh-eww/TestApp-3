@@ -1315,6 +1315,1314 @@
       "total_minutes": 54,
       "servings": 4,
       "details_file": "recipes-details/en/recipes_300.json"
+    },
+    {
+      "id": "rec_301",
+      "slug": "chana-masala",
+      "title": "Chana masala",
+      "short_description": "Make this comforting chana masala as a main meal or side. This veggie chickpea curry is gluten-free, good for you and freezable, so you can save the leftovers.",
+      "image": "images/rec_301_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_chickpeas",
+        "tag_curry",
+        "tag_gluten_free",
+        "tag_low_fat",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_301.json"
+    },
+    {
+      "id": "rec_302",
+      "slug": "classic-minestrone-soup",
+      "title": "Classic minestrone soup",
+      "short_description": "Make our minestrone soup recipe for a satisfying yet low calorie meal. This classic Italian vegetable soup is made with a rich tomato base and pasta pieces.",
+      "image": "images/rec_302_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews",
+        "cat_desserts",
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_soup",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 65,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_302.json"
+    },
+    {
+      "id": "rec_303",
+      "slug": "spiced-chickpea-soup",
+      "title": "Spiced chickpea soup",
+      "short_description": "This low-fat soup is packed with storecupboard pulses, healthy grains and North African spice- use cumin, ras el hanout, ginger and cinnamon",
+      "image": "images/rec_303_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_moroccan"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_lunchbox",
+        "tag_make_ahead",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_303.json"
+    },
+    {
+      "id": "rec_304",
+      "slug": "classic-victoria-sandwich-recipe",
+      "title": "Classic Victoria sandwich recipe",
+      "short_description": "The perfect party cake, a Victoria sponge is a traditional bake everyone will love. Makes an easy wedding cake, too",
+      "image": "images/rec_304_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_traditional",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 40,
+      "cook_minutes": 20,
+      "total_minutes": 60,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_304.json"
+    },
+    {
+      "id": "rec_305",
+      "slug": "spanish-omelette",
+      "title": "Spanish omelette",
+      "short_description": "Fluffy vegetarian tortilla is a great meal to make with older children - this one's filled with peppers and potatoes",
+      "image": "images/rec_305_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_tapas",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_305.json"
+    },
+    {
+      "id": "rec_306",
+      "slug": "french-onion-soup",
+      "title": "French onion soup",
+      "short_description": "Our French onion soup is deliciously rich and easy to make at home. This savoury soup is perfect for using up a garden glut and great for dinner parties",
+      "image": "images/rec_306_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_french"
+      ],
+      "tag_ids": [
+        "tag_french",
+        "tag_make_ahead",
+        "tag_spring",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 55,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_306.json"
+    },
+    {
+      "id": "rec_307",
+      "slug": "chilli-con-carne-recipe",
+      "title": "Chilli con carne recipe",
+      "short_description": "This great chilli recipe has to be one of the best dishes to serve to friends for a casual get-together. An easy sharing favourite that uses up storecupboard...",
+      "image": "images/rec_307_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_make_ahead",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 55,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_307.json"
+    },
+    {
+      "id": "rec_308",
+      "slug": "chicken-tikka-masala",
+      "title": "Chicken Tikka Masala",
+      "short_description": "Recipe VIDEO above. Make this iconic curry at home!!! It's a stunner - and although there's an extensive looking list of ingredients, it's astonishingly stra...",
+      "image": "images/rec_308_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_308.json"
+    },
+    {
+      "id": "rec_309",
+      "slug": "bibimbap",
+      "title": "Bibimbap",
+      "short_description": "Recipe VIDEO above. One of Korea's most famous food exports! The key here is the Bibimbap Sauce - feel free to switch the veg and meat, whatever you use is g...",
+      "image": "images/rec_309_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_korean"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 40,
+      "cook_minutes": 30,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_309.json"
+    },
+    {
+      "id": "rec_310",
+      "slug": "kung-pao-chicken",
+      "title": "Kung Pao Chicken",
+      "short_description": "Recipe video above. Kung Pao chicken - done right! The flavour of this sauce is very similar to proper restaurant versions, with a great balance of savoury-s...",
+      "image": "images/rec_310_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_310.json"
+    },
+    {
+      "id": "rec_311",
+      "slug": "spaghetti-bolognese",
+      "title": "Spaghetti Bolognese",
+      "short_description": "Recipe video above. My everyday Bolognese recipe I make over and over again. This Meat Sauce has terrific depth of flavour for such a quick recipe - though i...",
+      "image": "images/rec_311_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_311.json"
+    },
+    {
+      "id": "rec_312",
+      "slug": "chicken-fajitas",
+      "title": "Chicken Fajitas",
+      "short_description": "Recipe video above. The secret ingredient in this Fajita marinade is orange juice. It injects flavour as well as brining, and makes the chicken caramelise be...",
+      "image": "images/rec_312_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_312.json"
+    },
+    {
+      "id": "rec_313",
+      "slug": "tom-yum-soup-thai-soup",
+      "title": "Tom Yum Soup (Thai Soup)",
+      "short_description": "Recipe video above! The famous Thai Soup, made at home, and it's honestly the real deal!! See recipe notes for shortcut using frozen peeled prawns/shrimp. Al...",
+      "image": "images/rec_313_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews",
+        "cat_desserts",
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_313.json"
+    },
+    {
+      "id": "rec_314",
+      "slug": "japanese-gyoza-dumplings",
+      "title": "Japanese GYOZA (Dumplings)",
+      "short_description": "My mother's traditional recipe for Gyoza, Japanese dumplings. You can get the gyoza wrappers at Woolworths and Coles! The best way to learn how to make these...",
+      "image": "images/rec_314_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 45,
+      "servings": 40,
+      "details_file": "recipes-details/en/recipes_314.json"
+    },
+    {
+      "id": "rec_315",
+      "slug": "miso-soup-with-enoki-mushrooms-and-ground-sesame",
+      "title": "Miso Soup with Enoki Mushrooms and Ground Sesame",
+      "short_description": "Make this comforting, umami-rich miso soup in just 15 minutes with shortcut dashi stock! Tender enoki mushrooms, sweet Japanese long green onion, hand-torn t...",
+      "image": "images/rec_315_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_pescatarian",
+        "tag_under_20_min",
+        "tag_tofu",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "total_minutes": 15,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_315.json"
+    },
+    {
+      "id": "rec_316",
+      "slug": "okonomiyaki",
+      "title": "Okonomiyaki",
+      "short_description": "Learn how to make Okonomiyaki, Osaka’s savory cabbage pancake! This fun, customizable Japanese street food is perfect for dinner and parties.",
+      "image": "images/rec_316_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_316.json"
+    },
+    {
+      "id": "rec_317",
+      "slug": "onigiri-japanese-rice-balls",
+      "title": "Onigiri (Japanese Rice Balls)",
+      "short_description": "Stuffed with a variety of fillings and flavors, Onigiri or Japanese Rice Balls make an ideal, quick snack and a fun alternative to sandwiches for lunch. In t...",
+      "image": "images/rec_317_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_pescatarian",
+        "tag_rice",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 60,
+      "servings": 9,
+      "details_file": "recipes-details/en/recipes_317.json"
+    },
+    {
+      "id": "rec_318",
+      "slug": "dashimaki-tamago-japanese-dashi-rolled-omelette",
+      "title": "Dashimaki Tamago (Japanese Dashi Rolled Omelette)",
+      "short_description": "Make this Dashimaki Tamago recipe—Osaka's silky Tamagoyaki (rolled omelette) packed with dashi for a tender, custardy texture no other version can match.",
+      "image": "images/rec_318_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_pescatarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "total_minutes": 15,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_318.json"
+    },
+    {
+      "id": "rec_319",
+      "slug": "gyudon-japanese-beef-rice-bowl",
+      "title": "Gyudon (Japanese Beef Rice Bowl)",
+      "short_description": "With thinly sliced beef and tender onions simmered in a savory-sweet sauce and spooned over steamed rice, Gyudon (Japanese Beef Rice Bowl) is synonymous with...",
+      "image": "images/rec_319_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_under_20_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 5,
+      "cook_minutes": 15,
+      "total_minutes": 20,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_319.json"
+    },
+    {
+      "id": "rec_320",
+      "slug": "takoyaki-grilled-octopus-balls",
+      "title": "Takoyaki (Grilled Octopus Balls)",
+      "short_description": "My Takoyaki recipe of crispy yet pillowy-soft octopus dumplings is easy to make and share. A classic Japanese street food, these grilled treasures are filled...",
+      "image": "images/rec_320_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_street_food",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "servings": 26,
+      "details_file": "recipes-details/en/recipes_320.json"
+    },
+    {
+      "id": "rec_321",
+      "slug": "yaki-udon-japanese-stir-fried-udon-noodles",
+      "title": "Yaki Udon (Japanese Stir-Fried Udon Noodles)",
+      "short_description": "My Yaki Udon recipe stir-fries thick, chewy Japanese noodles with crisp vegetables and your choice of protein in a light, savory sauce. Ready in just 25 minu...",
+      "image": "images/rec_321_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_321.json"
+    },
+    {
+      "id": "rec_322",
+      "slug": "chicken-shawarma",
+      "title": "Chicken Shawarma",
+      "short_description": "Make this easy homemade chicken shawarma recipe! Chicken pieces, tossed in warm Middle Eastern spices, then baked until perfectly tender. Serve it in pita po...",
+      "image": "images/rec_322_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_middle_eastern"
+      ],
+      "tag_ids": [
+        "tag_middle_eastern",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_322.json"
+    },
+    {
+      "id": "rec_323",
+      "slug": "spanakopita-recipe-greek-spinach-pie",
+      "title": "Spanakopita Recipe (Greek Spinach Pie)",
+      "short_description": "Foolproof family recipe for Spanakopita! Delicious savory Greek pie made of perfectly crispy layers of phyllo dough and a comforting filling of spinach and f...",
+      "image": "images/rec_323_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 60,
+      "total_minutes": 80,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_323.json"
+    },
+    {
+      "id": "rec_324",
+      "slug": "tabouli-salad-recipe",
+      "title": "Tabouli Salad Recipe",
+      "short_description": "Traditional tabouli salad recipe with parsley, mint, bulgur wheat, finely chopped vegetables and a zesty dressing. Recipe with step-by-step photos.",
+      "image": "images/rec_324_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_lebanese"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 20,
+      "cook_minutes": 0,
+      "total_minutes": 20,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_324.json"
+    },
+    {
+      "id": "rec_325",
+      "slug": "turkish-lentil-soup-mercimek-orbas",
+      "title": "Turkish Lentil Soup (Mercimek Çorbası)",
+      "short_description": "Turkish Red Lentil Soup (Kırmızı Mercimek Çorbası) is velvety, comforting, and nutritious! Plus, it’s so easy to make with lentils, a few veggies, and spices...",
+      "image": "images/rec_325_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_mediterranean"
+      ],
+      "tag_ids": [
+        "tag_mediterranean",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 5,
+      "cook_minutes": 27,
+      "total_minutes": 32,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_325.json"
+    },
+    {
+      "id": "rec_326",
+      "slug": "tzatziki-sauce-recipe",
+      "title": "Tzatziki Sauce Recipe",
+      "short_description": "Creamy Greek Tzatziki Sauce recipe with cucumber, yogurt, and garlic. Add a tablespoon or two of fresh dill or mint, if you like. Do not skip draining the cu...",
+      "image": "images/rec_326_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 0,
+      "total_minutes": 10,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_326.json"
+    },
+    {
+      "id": "rec_327",
+      "slug": "fattoush-salad",
+      "title": "Fattoush Salad",
+      "short_description": "This fattoush salad pairs crisp romaine, radishes, and fresh herbs with a lemon-sumac dressing. Fry torn pita in olive oil and add it just before serving for...",
+      "image": "images/rec_327_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_lebanese"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 20,
+      "cook_minutes": 0,
+      "total_minutes": 20,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_327.json"
+    },
+    {
+      "id": "rec_328",
+      "slug": "palak-paneer-recipe",
+      "title": "Palak Paneer Recipe",
+      "short_description": "Palak Paneer is a smooth and creamy North Indian dish made with paneer cooked in a fresh spinach gravy. This easy Palak Paneer recipe uses fresh spinach leav...",
+      "image": "images/rec_328_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 10,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_328.json"
+    },
+    {
+      "id": "rec_329",
+      "slug": "dal-makhani-recipe-authentic-punjabi-style",
+      "title": "Dal Makhani Recipe (Authentic Punjabi Style)",
+      "short_description": "This Dal Makhani recipe is a restaurant style version with subtle smoky flavors and creaminess of the lentils. Dal Makhani is one of the most popular lentil...",
+      "image": "images/rec_329_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 480,
+      "cook_minutes": 60,
+      "total_minutes": 540,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_329.json"
+    },
+    {
+      "id": "rec_330",
+      "slug": "samosa-recipe-punjabi-aloo-samosa",
+      "title": "Samosa Recipe (Punjabi Aloo Samosa)",
+      "short_description": "A traditional Punjabi samosa is a deep-fried triangular snack with a flaky crust and a tangy, spiced potato and green peas filling. In this recipe, the dough...",
+      "image": "images/rec_330_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_appetizers",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 45,
+      "cook_minutes": 45,
+      "total_minutes": 90,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_330.json"
+    },
+    {
+      "id": "rec_331",
+      "slug": "chole-bhature-chana-bhatura",
+      "title": "Chole Bhature | Chana Bhatura",
+      "short_description": "Chole Bhature is a popular North Indian dish made with spicy chickpea curry (chole) served with deep-fried, fluffy bread (bhature). It’s a classic Delhi-styl...",
+      "image": "images/rec_331_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_curries_gravies",
+        "cat_breads_flatbreads"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 540,
+      "cook_minutes": 30,
+      "total_minutes": 570,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_331.json"
+    },
+    {
+      "id": "rec_332",
+      "slug": "paneer-butter-masala-recipe",
+      "title": "Paneer Butter Masala Recipe",
+      "short_description": "Paneer Butter Masala is a popular North Indian curry made with soft paneer cubes cooked in a creamy tomato-cashew gravy with butter, cream, and spices. This...",
+      "image": "images/rec_332_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_332.json"
+    },
+    {
+      "id": "rec_333",
+      "slug": "best-lentil-soup",
+      "title": "Best Lentil Soup",
+      "short_description": "This simple vegan lentil soup recipe comes together quickly with mostly pantry ingredients. Be sure to have your ingredients prepped and ready before you sta...",
+      "image": "images/rec_333_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_mediterranean"
+      ],
+      "tag_ids": [
+        "tag_mediterranean",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 45,
+      "total_minutes": 55,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_333.json"
+    },
+    {
+      "id": "rec_334",
+      "slug": "healthy-banana-bread",
+      "title": "Healthy Banana Bread",
+      "short_description": "With this healthy banana bread recipe, you're only a few simple ingredients away from the best banana bread ever! It's made with whole wheat flour and natura...",
+      "image": "images/rec_334_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_breads_flatbreads"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 55,
+      "total_minutes": 65,
+      "servings": 1,
+      "details_file": "recipes-details/en/recipes_334.json"
+    },
+    {
+      "id": "rec_335",
+      "slug": "the-only-dumpling-recipe-you-ll-ever-need",
+      "title": "The ONLY Dumpling Recipe You’ll Ever Need",
+      "short_description": "We’ve been making this dumpling recipe for a long time. A LONG time. I remember sitting on a stool in my grandmother’s kitchen making this dumpling recipe.",
+      "image": "images/rec_335_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 120,
+      "cook_minutes": 15,
+      "total_minutes": 135,
+      "servings": 16,
+      "details_file": "recipes-details/en/recipes_335.json"
+    },
+    {
+      "id": "rec_336",
+      "slug": "dan-dan-noodles",
+      "title": "Dan Dan Noodles",
+      "short_description": "A Dan Dan Noodles recipe that's tried, true, and authentic. With this recipe, you can try out this spicy, numbing Sichuan classic at home!",
+      "image": "images/rec_336_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 90,
+      "total_minutes": 90,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_336.json"
+    },
+    {
+      "id": "rec_337",
+      "slug": "cong-you-bing-scallion-pancakes-with-dipping-sauce",
+      "title": "Cong You Bing Scallion Pancakes with Dipping Sauce",
+      "short_description": "Scallion pancakes or cong you bing are the quintessential Chinese snack. This recipe is very easily multiplied for large crowds!",
+      "image": "images/rec_337_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_desserts",
+        "cat_appetizers",
+        "cat_sauces_dips",
+        "cat_breads_flatbreads",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 40,
+      "cook_minutes": 20,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_337.json"
+    },
+    {
+      "id": "rec_338",
+      "slug": "chewy-chocolate-chip-cookies",
+      "title": "Chewy Chocolate Chip Cookies",
+      "short_description": "These super soft and chewy chocolate chip cookies are the most popular cookie recipe on my website for good reason. Melted butter, more brown sugar than whit...",
+      "image": "images/rec_338_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 13,
+      "total_minutes": 165,
+      "servings": 16,
+      "details_file": "recipes-details/en/recipes_338.json"
+    },
+    {
+      "id": "rec_339",
+      "slug": "my-best-blueberry-muffins",
+      "title": "My Best Blueberry Muffins",
+      "short_description": "These blueberry muffins are buttery, soft, and moist. For that bakery-style goodness, add an easy cinnamon brown sugar topping. This thick muffin batter comb...",
+      "image": "images/rec_339_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_339.json"
+    },
+    {
+      "id": "rec_340",
+      "slug": "caesar-salad-recipe",
+      "title": "Caesar Salad Recipe",
+      "short_description": "A classic Caesar Salad with crisp bites of romaine lettuce, fresh parmesan cheese and crunchy croutons - all coated in a light Caesar salad dressing. You can...",
+      "image": "images/rec_340_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_340.json"
+    },
+    {
+      "id": "rec_341",
+      "slug": "chicken-parmesan",
+      "title": "Chicken Parmesan",
+      "short_description": "Classic Chicken Parmesan recipe with parmesan-crusted tender chicken, topped with marinara and cheese. Chicken Parm is an easy, excellent chicken dinner.",
+      "image": "images/rec_341_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_341.json"
+    },
+    {
+      "id": "rec_342",
+      "slug": "best-ever-guacamole-fresh-easy-authentic",
+      "title": "Best Ever Guacamole (Fresh, Easy & Authentic)",
+      "short_description": "A tried and true guacamole recipe that's easy to make, uses fresh ingredients and is loaded with flavor. It's the best guacamole dip hands down. Watch the vi...",
+      "image": "images/rec_342_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_sauces_dips",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 0,
+      "total_minutes": 10,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_342.json"
+    },
+    {
+      "id": "rec_343",
+      "slug": "best-greek-salad-recipe",
+      "title": "Best Greek Salad Recipe",
+      "short_description": "This Greek salad is fresh, easy, and made with the best homemade Greek salad dressing! Watch the video below to see how it all comes together.",
+      "image": "images/rec_343_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_mediterranean"
+      ],
+      "tag_ids": [
+        "tag_mediterranean",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 0,
+      "total_minutes": 5,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_343.json"
+    },
+    {
+      "id": "rec_344",
+      "slug": "best-deviled-eggs-recipe",
+      "title": "BEST Deviled Eggs Recipe",
+      "short_description": "Deviled eggs are hard boiled eggs where the yolk is mixed with mayonnaise, mustard, vinegar, salt and pepper. The little sprinkle of paprika on top is the pe...",
+      "image": "images/rec_344_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_344.json"
+    },
+    {
+      "id": "rec_345",
+      "slug": "creamy-tomato-and-spinach-pasta",
+      "title": "Creamy Tomato and Spinach Pasta",
+      "short_description": "Easier than a box meal, this creamy tomato and spinach pasta is also more flavorful and delicious. 100% real ingredients. Perfect for busy weeknights!",
+      "image": "images/rec_345_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_345.json"
+    },
+    {
+      "id": "rec_346",
+      "slug": "sesame-cucumber-salad",
+      "title": "Sesame Cucumber Salad",
+      "short_description": "This Thai Cucumber Salad is a quick, refreshing side dish with crisp cucumbers, rice vinegar, toasted sesame oil, green onions, and crunchy peanuts.",
+      "image": "images/rec_346_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 0,
+      "total_minutes": 15,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_346.json"
+    },
+    {
+      "id": "rec_347",
+      "slug": "easy-chana-masala",
+      "title": "Easy Chana Masala",
+      "short_description": "30 minute, 1-pot chana masala with green chili, cilantro, and garam masala. Easy to make, extremely flavorful, and satisfying. A healthy, plant-based meal.",
+      "image": "images/rec_347_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 5,
+      "cook_minutes": 25,
+      "total_minutes": 30,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_347.json"
+    },
+    {
+      "id": "rec_348",
+      "slug": "easy-vegan-pesto-5-minutes",
+      "title": "Easy Vegan Pesto (5 minutes!)",
+      "short_description": "The easiest vegan pesto in 5 minutes! Cheesy and flavorful despite being dairy-free, plus an option for lower oil/fat. It's the perfect plant-based spread fo...",
+      "image": "images/rec_348_banner.jpg",
+      "category_ids": [
+        "cat_appetizers",
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 0,
+      "total_minutes": 5,
+      "servings": 16,
+      "details_file": "recipes-details/en/recipes_348.json"
+    },
+    {
+      "id": "rec_349",
+      "slug": "shrimp-boil",
+      "title": "Shrimp Boil",
+      "short_description": "Shrimp Boil smothered in garlic butter and Old Bay seasoning made easy in the oven. Ready in 30 minutes, this shrimp boil recipe comes fully loaded! Slices o...",
+      "image": "images/rec_349_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_349.json"
+    },
+    {
+      "id": "rec_350",
+      "slug": "butter-chicken-recipe",
+      "title": "Butter Chicken Recipe",
+      "short_description": "Butter Chicken is creamy and easy to make right at home, in one pan with simple ingredients! Full of incredible flavours, it rivals any Indian restaurant! Ar...",
+      "image": "images/rec_350_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_under_45_min",
+        "tag_curry",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_350.json"
     }
   ]
 }

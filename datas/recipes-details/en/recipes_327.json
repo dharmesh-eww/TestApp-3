@@ -1,0 +1,277 @@
+{
+  "recipe_id": "rec_327",
+  "title": "Fattoush Salad",
+  "description": "This fattoush salad pairs crisp romaine, radishes, and fresh herbs with a lemon-sumac dressing. Fry torn pita in olive oil and add it just before serving for the best crunch.",
+  "images": {
+    "banner": "images/rec_327_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/SiC2znKv.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/SiC2znKv-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_803",
+      "name": "pitas",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "Black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_481",
+      "name": "sumac",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_804",
+      "name": "Heart of Romaine lettuce",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_789",
+      "name": "English cucumber",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_805",
+      "name": "Roma tomatoes",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_806",
+      "name": "radishes",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_807",
+      "name": "chopped fresh parsley leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_808",
+      "name": "chopped fresh mint leaves",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_480",
+      "name": "pomegranate molasses",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "Black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_481",
+      "name": "sumac",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_407",
+      "name": "ground allspice",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Fry the pita. line",
+      "description": "Fry the pita. Line a plate with a paper towel. Tear the 2 pitas into bite-sized pieces. Heat 3 tablespoons extra virgin olive oil in a large skillet over medium heat. When the oil shimmers, add the pita and fry, tossing frequently, until browned and crisp. Transfer to the lined plate with tongs and season with salt, black pepper, and sumac.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Combine the vegetables and",
+      "description": "Combine the vegetables and herbs. In a large bowl, combine the romaine, cucumber, tomatoes, green onions, radishes, and parsley. Add the mint, if using.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Whisk the dressing. in",
+      "description": "Whisk the dressing. In a small bowl, whisk the juice of 1 lemon (or 1½ limes) with ⅓ cup extra virgin olive oil, 1 teaspoon sumac, ¼ teaspoon ground cinnamon, ⅛ teaspoon ground allspice, and a pinch each of salt and black pepper. Whisk in 1 tablespoon pomegranate molasses, if using.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Finish and serve. pour",
+      "description": "Finish and serve. Pour the dressing over the vegetables and toss lightly. Just before serving, add the crispy pita. Taste, add more sumac if you like, and give the salad one last toss.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 191.2,
+    "protein": 3.6,
+    "carbohydrates": 17.6,
+    "fat": 12.6,
+    "saturated_fat": 1.8,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 120.7,
+    "fiber": 3.0,
+    "sugar": 2.7
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Lebanon dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/fattoush-salad/",
+    "country": "Lebanon",
+    "external_id": "themediterraneandish:fattoush-salad",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

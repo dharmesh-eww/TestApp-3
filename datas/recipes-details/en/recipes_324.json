@@ -1,0 +1,209 @@
+{
+  "recipe_id": "rec_324",
+  "title": "Tabouli Salad Recipe",
+  "description": "Traditional tabouli salad recipe with parsley, mint, bulgur wheat, finely chopped vegetables and a zesty dressing. Recipe with step-by-step photos.",
+  "images": {
+    "banner": "images/rec_324_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/O86Bm8GS.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/O86Bm8GS-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_787",
+      "name": "fine bulgur wheat",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_788",
+      "name": "firm Roma tomatoes",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_789",
+      "name": "English cucumber",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "parsley",
+      "quantity": 2.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_790",
+      "name": "fresh mint leaves",
+      "quantity": 12.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_514",
+      "name": "lime juice",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_791",
+      "name": "Early Harvest extra virgin olive oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_792",
+      "name": "Romaine lettuce leaves to serve",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Wash the bulgur wheat",
+      "description": "Wash the bulgur wheat and soak it in water for 5-7 minute. Drain very well (squeeze the bulgur wheat by hand to get rid of any excess water). Set aside.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Very finely chop the",
+      "description": "Very finely chop the vegetables, herbs and green onions as indicated above. Be sure to place the tomatoes in a colander to drain excess juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place the chopped vegetables",
+      "description": "Place the chopped vegetables, herbs and green onions in a mixing bowl or dish. Add the bulgur and season with salt. Mix gently.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Now add the the",
+      "description": "Now add the the lime juice and olive oil and mix again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "For best results, cover",
+      "description": "For best results, cover the tabouli and refrigerate for 30 minutes. Transfer to a serving platter. If you like, serve the tabouli with a side of pita and romaine lettuce leaves, which act as wraps or \"boats\" for the tabouli.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Other appetizers to serve",
+      "description": "Other appetizers to serve next to tabouli salad:Hummus; Baba Ganoush; or Roasted Red Pepper Hummus",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 132.8,
+    "protein": 3.2,
+    "carbohydrates": 15.6,
+    "fat": 7.6,
+    "saturated_fat": 1.1,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 23.1,
+    "fiber": 4.2,
+    "sugar": 2.5
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Lebanon dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/tabouli-salad/",
+    "country": "Lebanon",
+    "external_id": "themediterraneandish:tabouli-salad-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

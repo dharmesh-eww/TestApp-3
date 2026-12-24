@@ -1,0 +1,293 @@
+{
+  "recipe_id": "rec_315",
+  "title": "Miso Soup with Enoki Mushrooms and Ground Sesame",
+  "description": "Make this comforting, umami-rich miso soup in just 15 minutes with shortcut dashi stock! Tender enoki mushrooms, sweet Japanese long green onion, hand-torn tofu, and fragrant ground sesame add wonderful flavor and texture to every spoonful.",
+  "images": {
+    "banner": "images/rec_315_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_732",
+      "name": "dashi packet )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_733",
+      "name": "Tokyo negi  )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_734",
+      "name": "package enoki mushrooms )",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_735",
+      "name": "inch fresh ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_736",
+      "name": "toasted white sesame seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_738",
+      "name": "miso )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_739",
+      "name": "medium-firm tofu  )",
+      "quantity": 7.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Before you start: for",
+      "description": "Before You Start: For the soup stock, you can use standard Awase Dashi, a dashi packet or powder, or Vegan Dashi. Here, I use a dashi packet.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Gather all the ingredients",
+      "description": "Gather all the ingredients.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "To a medium saucepan",
+      "description": "To a medium saucepan, add 2 cups water and 1 dashi packet. Bring it to a boil, uncovered, over medium heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Once boiling, lower the",
+      "description": "Once boiling, lower the heat to medium-low. Simmer, uncovered, for 2–3 minutes. Pick up and shake the dashi packet to release more flavor, then discard it. Transfer the soup stock to a measuring cup. You should have a bit less than 2 cups or 480 ml of dashi. (A typical miso soup bowl holds 200 ml of liquid.) Set aside the saucepan to cook the miso soup.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Cut 1 tokyo negi",
+      "description": "Cut 1 Tokyo negi (long green onion) to separate the white and green parts. Thinly slice the white part diagonally. Thinly slice the green part on the diagonal and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cut off and discard",
+      "description": "Cut off and discard the root end of ¼ package enoki mushrooms. Then, cut the mushrooms in half crosswise.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Peel and grate 1",
+      "description": "Peel and grate 1 inch fresh ginger using a ceramic grater. Measure ½ tsp grated ginger with juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add 1 tbsp toasted",
+      "description": "Add 1 Tbsp toasted white sesame seeds to a mortar and pestle. Grind roughly, leaving some seeds unground for texture.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Heat the saucepan over",
+      "description": "Heat the saucepan over medium heat. When the pot is hot, add ½ Tbsp toasted sesame oil. Then, add the sliced white part of the Tokyo negi.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Sauté for 2 minutes",
+      "description": "Sauté for 2 minutes. Then, add the grated ginger.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Sauté for 1 minute",
+      "description": "Sauté for 1 minute. Next, add the enoki mushrooms.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Sauté for 1 minute",
+      "description": "Sauté for 1 minute. Now, add the dashi.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Bring it to a",
+      "description": "Bring it to a simmer, then turn off the heat. Dissolve 3 Tbsp miso into the soup pot: Put the miso in a ladle, add hot stock to the ladle, and stir with chopsticks to dissolve completely. Here, I‘m using a fine-mesh miso strainer that dissolves the miso faster. If you see rice koji left in the strainer, you either can add it to the soup or discard it (personal preference). Alternatively, you could use a miso muddler to dissolve the miso.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Hand-tear 7 oz medium-firm",
+      "description": "Hand-tear 7 oz medium-firm tofu (momen dofu) into bite-size pieces directly into the miso pot. Tearing by hand adds texture and creates more surface area so the tofu absorbs more flavor.Let the tofu warm up on medium-low heat. Do not boil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add the sliced green",
+      "description": "Add the sliced green part of the Tokyo negi and the ground sesame seeds to the pot.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Serve the hot miso",
+      "description": "Serve the hot miso soup in individual soup bowls. Place on the right side of the table setting; you can read about this in my post Ichiju Sansai (One Soup Three Dishes). If reheating, warm up the miso soup in a pot over medium-low heat just until hot. Never boil miso soup because it will lose its flavor and aroma.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "It‘s best to consume",
+      "description": "It‘s best to consume all the miso soup right away because it loses aroma and taste over time. To refrigerate, cool the soup to room temperature (no longer than 4 hours) and keep up to 2 days in the refrigerator in an airtight container. To make a big batch for later, refrigerate the soup without adding the miso. When ready to use, add the miso only for the portion you need. You can freeze the soup for up to 2 weeks; remove the tofu before freezing as the texture will change.",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 187.0,
+    "protein": 13.0,
+    "carbohydrates": 11.0,
+    "fat": 11.0,
+    "saturated_fat": 1.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 681.0,
+    "fiber": 3.0,
+    "sugar": 2.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 2,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/miso-soup/",
+    "country": "Japan",
+    "external_id": "justonecookbook:miso-soup-with-enoki-mushrooms-and-ground-sesame",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

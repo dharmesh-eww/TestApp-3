@@ -1,0 +1,444 @@
+{
+  "recipe_id": "rec_329",
+  "title": "Dal Makhani Recipe (Authentic Punjabi Style)",
+  "description": "This Dal Makhani recipe is a restaurant style version with subtle smoky flavors and creaminess of the lentils. Dal Makhani is one of the most popular lentil recipes from the North Indian Punjabi cuisine made with whole urad dal (black gram), kidney beans (rajma) and simmered with butter, cream, fragrant spices, creating a luscious, smoky-flavored delicacy best enjoyed with roti, paratha or rice.",
+  "images": {
+    "banner": "images/rec_329_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/VP02xNI9.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/VP02xNI9-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_826",
+      "name": "or 140 grams whole urad dal  )",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_827",
+      "name": "or 40 grams rajma )",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_162",
+      "name": "cumin seeds",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_828",
+      "name": "2 to 3 cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_829",
+      "name": "green cardamoms",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_830",
+      "name": "black cardamom",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_831",
+      "name": "inch cinnamon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_832",
+      "name": "tej patta )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_833",
+      "name": "or 50 grams onions",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_834",
+      "name": "or 1 to 2 green chilies",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_225",
+      "name": "ginger garlic paste",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_835",
+      "name": "or 2 large tomatoes",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_817",
+      "name": "red chili powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_377",
+      "name": "nutmeg",
+      "quantity": 2.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_836",
+      "name": "to ⅓ cup light cream  or half & half or 2 tablespoons whipping or heavy cream)",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_837",
+      "name": "dry fenugreek leaves",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "optional)",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_838",
+      "name": "piece charcoal",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_839",
+      "name": "to ⅔ teaspoon oil",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_840",
+      "name": "chopped coriander leaves )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_841",
+      "name": "light cream  or few teaspoons of whipping cream - optional)",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Soak both the whole",
+      "description": "Soak both the whole urad dal and rajma overnight in enough water for 8 to 9 hours or overnight. Later drain them well.",
+      "duration_seconds": 32400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Rinse both the lentils",
+      "description": "Rinse both the lentils a couple of times in water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Drain again and then",
+      "description": "Drain again and then add them in a 3 litre pressure cooker. Add water and stir well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pressure cook for 18",
+      "description": "Pressure cook for 18 to 20 whistles on a high flame, till both the urad dal and rajma have cooked thoroughly and softened. If they are undercooked, then add about ½ cup water again and pressure cook for 4 to 5 whistles more.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "The urad dal should",
+      "description": "The urad dal should melt in the mouth and should not give any bite or resistance when eaten. You can also just mash the urad dal with a spoon or with your fingers to check the doneness. The same rule applies for kidney beans too. Keep the cooked lentils and beans aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "In a blender or",
+      "description": "In a blender or mixer jar, take chopped tomatoes and blend to a fine and smooth puree. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "You can also add",
+      "description": "You can also add ready 1 cup tomato puree instead of blending the tomatoes. No need to blanch the tomatoes while pureeing.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "In a pan, now",
+      "description": "In a pan, now heat butter. Keep heat to medium-low.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add the whole spices",
+      "description": "Add the whole spices - cumin seeds, cloves, green cardamoms, black cardamom, cinnamon and tej patta.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Fry for some seconds",
+      "description": "Fry for some seconds till the spices sputter and become aromatic.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add finely chopped onions",
+      "description": "Add finely chopped onions.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Stir and sauté the",
+      "description": "Stir and sauté the onions on a low or medium-low heat often till they become light golden.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Add the ginger garlic",
+      "description": "Add the ginger garlic paste. Stir again and sauté for some seconds till the raw aroma of ginger-garlic goes away.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Add the chopped green",
+      "description": "Add the chopped green chilies and sauté for a minute.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add the prepared tomato",
+      "description": "Add the prepared tomato puree and mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Add red chili powder",
+      "description": "Add red chili powder and 2 to 3 pinches of grated nutmeg or nutmeg powder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Mix very well and",
+      "description": "Mix very well and sauté this mixture on a low to medium flame, till you see fat releasing from the sides.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Add the cooked lentils",
+      "description": "Add the cooked lentils and kidney beans together with the stock. Also add 1 cup water or as needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 308.0,
+    "protein": 13.0,
+    "carbohydrates": 35.0,
+    "fat": 13.0,
+    "saturated_fat": 8.0,
+    "trans_fat": null,
+    "cholesterol": 35.0,
+    "sodium": 433.0,
+    "fiber": 12.0,
+    "sugar": 4.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/dal-makhani-restaurant-style-recipe/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:dal-makhani-recipe-authentic-punjabi-style",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "recipe_id": "rec_303",
+  "title": "Spiced chickpea soup",
+  "description": "This low-fat soup is packed with storecupboard pulses, healthy grains and North African spice- use cumin, ras el hanout, ginger and cinnamon",
+  "images": {
+    "banner": "images/rec_303_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_639",
+      "name": "onion chopped",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_640",
+      "name": "garlic cloves crushed",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_641",
+      "name": "red chilli deseeded and roughly chopped",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_642",
+      "name": "grated fresh ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "cumin",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_486",
+      "name": "ras-el-hanout",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_005",
+      "name": "cinnamon",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_643",
+      "name": "roasted red pepper from a jar",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roasted"
+    },
+    {
+      "ingredient_id": "ing_644",
+      "name": "x 400g cans chopped tomato",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_299",
+      "name": "vegetable stock",
+      "quantity": 400.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_645",
+      "name": "can chickpea drained and rinsed",
+      "quantity": 400.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_646",
+      "name": "preserved lemons rind chopped",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_152",
+      "name": "clear honey",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_647",
+      "name": "wholewheat couscous",
+      "quantity": 50.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Heat the oil in",
+      "description": "Heat the oil in a large lidded pan. Add the onion and garlic, put on the lid and cook for 5 mins, stirring halfway through. Stir the chilli, ginger, cumin, ras el hanout and cinnamon into the pan and cook for 1 min. Add the peppers, tomatoes and stock. Bring to the boil, turn down to a simmer, put on the lid and cook for 10 mins.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Blitz the soup with",
+      "description": "Blitz the soup with a stick blender, or in a food processor until smooth. Return to the pan and add more liquid to thin the soup, if you like. Stir in the chickpeas, preserved lemons, honey and some seasoning. If eating straight away, add the couscous and heat through for 5 mins. (If taking to work, add the couscous just before reheating).",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 211.0,
+    "protein": 9.0,
+    "carbohydrates": 32.0,
+    "fat": 5.0,
+    "saturated_fat": 1.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1.3,
+    "fiber": 6.0,
+    "sugar": 12.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Morocco dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Katy Greenwood",
+    "platform": "bbcgoodfood",
+    "source": "https://www.bbcgoodfood.com/recipes/moroccan-chickpea-soup",
+    "country": "Morocco",
+    "external_id": "bbcgoodfood:spiced-chickpea-soup",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

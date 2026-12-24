@@ -1,0 +1,255 @@
+{
+  "recipe_id": "rec_323",
+  "title": "Spanakopita Recipe (Greek Spinach Pie)",
+  "description": "Foolproof family recipe for Spanakopita! Delicious savory Greek pie made of perfectly crispy layers of phyllo dough and a comforting filling of spinach and feta cheese.",
+  "images": {
+    "banner": "images/rec_323_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/WKwuUzQc.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/WKwuUzQc-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_782",
+      "name": "frozen chopped spinach",
+      "quantity": 16.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_783",
+      "name": "flat-leaf parsley",
+      "quantity": 2.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_784",
+      "name": "quality feta cheese",
+      "quantity": 10.5,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_785",
+      "name": "dried dill weed",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "Freshly-ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_786",
+      "name": "16 ounce package organic #4 phyllo pastry sheets",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_776",
+      "name": "Private Reserve extra virgin olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 325 degrees F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Before you begin mixing",
+      "description": "Before you begin mixing the filling, be sure the spinach is very well drained, and squeeze out any excess liquid by hand.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "To make the filling",
+      "description": "To make the filling: In a mixing bowl, add the spinach and the remaining filling ingredients. Stir until all is well-combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Unroll the phyllo (fillo)",
+      "description": "Unroll the phyllo (fillo) sheets and place them between two slightly damp kitchen cloths.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Prepare a 9 1/2\"",
+      "description": "Prepare a 9 1/2\" X 13\" baking dish like this one. Brush the bottom and sides of the dish with olive oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "To assemble the spanakopita",
+      "description": "To assemble the spanakopita: Line the baking dish with two sheets of phyllo (fillo) letting them cover the sides of the dish. Brush with olive oil. Add two more sheets in the same manner, and brush them with olive oil. Repeat until two-thirds of the phyllo (fillo) is used up.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Now, evenly spread the",
+      "description": "Now, evenly spread the spinach and feta filling over the phyllo (fillo) crust. Top with two more sheets, and brush with olive oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Continue to layer the",
+      "description": "Continue to layer the phyllo (fillo) sheets, two-at-a-time, brushing with olive oil, until you have used up all the sheets. Brush the very top layer with olive oil, and sprinkle with just a few drops of water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Fold the flaps or",
+      "description": "Fold the flaps or excess from the sides, you can crumble them a little. Brush the folded sides well with olive oil. Cut Spanakopita ONLY PART-WAY through into squares, or leave the cutting to later.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Bake in the 325",
+      "description": "Bake in the 325 degrees F heated-oven for 1 hour, or until the phyllo (fillo) crust is crisp and golden brown. Remove from the oven. Finish cutting into squares and serve. Enjoy!",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 382.8,
+    "protein": 11.4,
+    "carbohydrates": 24.5,
+    "fat": 27.3,
+    "saturated_fat": 5.6,
+    "trans_fat": 0.0,
+    "cholesterol": 67.8,
+    "sodium": 454.1,
+    "fiber": 2.0,
+    "sugar": 1.6
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Greece dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/spanakopita-recipe-greek-spinach-pie/",
+    "country": "Greece",
+    "external_id": "themediterraneandish:spanakopita-recipe-greek-spinach-pie",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

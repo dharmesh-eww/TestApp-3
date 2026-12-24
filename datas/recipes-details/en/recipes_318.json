@@ -1,0 +1,272 @@
+{
+  "recipe_id": "rec_318",
+  "title": "Dashimaki Tamago (Japanese Dashi Rolled Omelette)",
+  "description": "Make this Dashimaki Tamago recipe—Osaka's silky Tamagoyaki (rolled omelette) packed with dashi for a tender, custardy texture no other version can match.",
+  "images": {
+    "banner": "images/rec_318_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/qLlLvhbivPs?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/qLlLvhbivPs/hqdefault.jpg",
+    "duration_seconds": 300
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 3.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_742",
+      "name": "dashi",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_740",
+      "name": "Diamond Crystal kosher salt",
+      "quantity": 2.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_747",
+      "name": "neutral oil )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Tamagoyaki with dashi is",
+      "description": "Tamagoyaki with dashi is the most challenging to roll as the egg mixture is watery. If you're a beginner, practice first with my 3-Ingredient Simple Tamagoyaki recipe.Gather all the ingredients.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Crack 3 large eggs",
+      "description": "Crack 3 large eggs (50 g w/o shell) into a bowl. Whisk by \"cutting\" through the eggs with chopsticks in a zig-zag motion, taking care not to overmix.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Combine the seasonings in",
+      "description": "Combine the seasonings in another bowl: 3 Tbsp dashi (Japanese soup stock), 2 tsp sugar, 1 tsp soy sauce, 1 tsp mirin, and 2 pinches Diamond Crystal kosher salt. Mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the seasonings to",
+      "description": "Add the seasonings to the eggs and whisk to combine. Don't overmix. Transfer the mixture to a measuring cup with a spout.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Heat the pan over",
+      "description": "Heat the pan over medium heat. Dip a folded paper towel in 2 Tbsp neutral oil and apply a thin layer to the pan. Add a drop of egg mixture — if it sizzles, the pan is ready.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Pour a thin layer",
+      "description": "Pour a thin layer of egg into the pan and quickly tilt it so the mixture coats the entire cooking surface. Poke any air bubbles with cooking chopsticks.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "When the bottom is",
+      "description": "When the bottom is set but the top is still runny, roll the egg into a log shape using chopsticks or a spatula, starting from the far side of the pan toward the handle. Move the rolled omelette to the far side. Apply more oil to the pan with a paper towel, even under the omelette.Nami's Tip: Don't worry about rolling perfectly at this stage, since the inner layers will be hidden inside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Pour the second thin",
+      "description": "Pour the second thin layer of egg, just enough to cover the bottom of the pan. Lift the rolled omelette and tilt the pan to spread the egg mixture underneath. When the new layer of egg has set and is still soft on top, roll it as before from the far side toward the handle.Nami's Tip: Control the cooking temperature by lifting the frying pan rather than adjusting the stove heat. If the heat is too weak, the egg will stick to the frying pan, so be careful.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Move the rolled omelette",
+      "description": "Move the rolled omelette to the far side. Reapply oil on the pan and under the omelette. Pour the next thin layer of egg and tilt to coat the entire surface—including under the omelette.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Roll again when the",
+      "description": "Roll again when the bottom is set and the top is still soft.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Repeat until all the",
+      "description": "Repeat until all the egg mixture is used.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "On the final round",
+      "description": "On the final round, brown the omelette lightly on each side, if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Remove the omelette from",
+      "description": "Remove the omelette from the pan. While still hot, place it on a bamboo sushi mat and roll tightly to set the shape. Let stand for 5 minutes.Nami's Tip: Rolling in the bamboo mat is optional but recommended for a neat log shape.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Slice the omelette crosswise",
+      "description": "Slice the omelette crosswise into ½-inch (1-cm) pieces. Optionally, serve with a mound of grated daikon and a splash of soy sauce on the side.Nami's Tip: Gently squeeze out any excess water from grated daikon.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Cool and transfer to",
+      "description": "Cool and transfer to an airtight container. Refrigerate for up to 1–2 days or freeze for up to 2 weeks. Thaw overnight in the refrigerator, or reheat directly from frozen in the microwave.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "If you don't have",
+      "description": "If you don't have a rectangular tamagoyaki pan, a round frying pan works too. As you roll, tuck in both rounded edges of the egg layer before each roll to keep the shape straight—or trim the edges with a knife once finished. The roll will be shorter, but just as delicious.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "If you'd like to",
+      "description": "If you'd like to add a filling such as a nori sheet, place it on top of the egg layer when the bottom is set and the top is still slightly runny, then roll as usual.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 199.0,
+    "protein": 10.0,
+    "carbohydrates": 7.0,
+    "fat": 14.0,
+    "saturated_fat": 8.0,
+    "trans_fat": 1.0,
+    "cholesterol": 279.0,
+    "sodium": 347.0,
+    "fiber": 1.0,
+    "sugar": 6.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 2,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/tamagoyaki-japanese-rolled-omelette/",
+    "country": "Japan",
+    "external_id": "justonecookbook:dashimaki-tamago-japanese-dashi-rolled-omelette",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

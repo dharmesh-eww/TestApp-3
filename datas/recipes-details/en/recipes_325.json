@@ -1,0 +1,270 @@
+{
+  "recipe_id": "rec_325",
+  "title": "Turkish Lentil Soup (Mercimek Çorbası)",
+  "description": "Turkish Red Lentil Soup (Kırmızı Mercimek Çorbası) is velvety, comforting, and nutritious! Plus, it’s so easy to make with lentils, a few veggies, and spices like Aleppo pepper! Naturally gluten-free, and with a simple swap for a vegan option, this Turkish lentil soup is ready in about 30 minutes.",
+  "images": {
+    "banner": "images/rec_325_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/2ESyKaDw.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/2ESyKaDw-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 5.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_060",
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_793",
+      "name": "russet potato",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_704",
+      "name": "tomato paste",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_794",
+      "name": "low-sodium vegetable broth",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_795",
+      "name": "Aleppo pepper",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "cumin",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_124",
+      "name": "coriander",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_796",
+      "name": "red lentils",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a large dutch",
+      "description": "In a large Dutch oven or cooking pot, heat 2 tablespoons extra virgin olive oil over medium-high heat until shimmering.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the onions, 2",
+      "description": "Add the onions, 2 minced garlic cloves, carrots, and potatoes. Season with a good dash of kosher salt, and cook, stirring occasionally until the vegetables have softened (about 5 to 7 minutes).",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the tomato paste",
+      "description": "Add the tomato paste and toss to coat the vegetables with the paste, then add the broth 1 teaspoon of Aleppo-style pepper and the rest of the spices.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the lentils and",
+      "description": "Add the lentils and stir.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Allow the soup to",
+      "description": "Allow the soup to come to a rolling boil for 4 to 5 minutes, then lower the heat and cover the Dutch oven with the lid leaving a small opening.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Let the soup simmer",
+      "description": "Let the soup simmer on the lowest heat setting for about 15 to 20 minutes or until the lentils and the vegetables are completely tender. (Check occasionally and give the soup a stir as needed. If it is getting too thick, add a little bit more vegetable broth about ½ to 1 cup more).",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Remove the pot from",
+      "description": "Remove the pot from the heat and carefully blend the soup using an immersion blender until smooth and creamy. (Alternatively, transfer the soup to a standard blender, let some of the steam escape. Blend in batches until all of the soup is smooth.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "To finish, in a",
+      "description": "To finish, in a small skillet, warm about 3 tablespoons extra virgin olive oil over medium heat. Add the remaining Aleppo pepper and minced garlic and cook briefly until the garlic is golden brown and the oil has taken on a red hue from the Aleppo pepper. Remove from the heat and pour the warmed oil all over the soup.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Serve with lemon wedges",
+      "description": "Serve with lemon wedges to the side.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 282.7,
+    "protein": 10.6,
+    "carbohydrates": 34.8,
+    "fat": 12.3,
+    "saturated_fat": 1.7,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 266.6,
+    "fiber": 12.5,
+    "sugar": 4.7
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Turkey dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/turkish-lentil-soup/",
+    "country": "Turkey",
+    "external_id": "themediterraneandish:turkish-lentil-soup-mercimek-orbas",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

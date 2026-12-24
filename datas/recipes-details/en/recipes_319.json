@@ -1,0 +1,282 @@
+{
+  "recipe_id": "rec_319",
+  "title": "Gyudon (Japanese Beef Rice Bowl)",
+  "description": "With thinly sliced beef and tender onions simmered in a savory-sweet sauce and spooned over steamed rice, Gyudon (Japanese Beef Rice Bowl) is synonymous with comfort. It's is a simple, satisfying meal that's ready in 20 minutes!",
+  "images": {
+    "banner": "images/rec_319_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/YgoCC-GTQcA?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/YgoCC-GTQcA/hqdefault.jpg",
+    "duration_seconds": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_760",
+      "name": "thinly sliced beef",
+      "quantity": 0.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion )",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_762",
+      "name": "green onion/scallion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_742",
+      "name": "dashi",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_763",
+      "name": "servings cooked Japanese short-grain rice  per donburi serving))",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_744",
+      "name": "pickled red ginger )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "For the steamed rice",
+      "description": "For the steamed rice, please note that 1½ cups (2 rice cooker cups, 300 g) of uncooked Japanese short-grain rice yield 4⅓ cups (660 g) of cooked rice, enough for 2 donburi servings (3⅓ cups, 500 g). See how to cook short-grain rice with a rice cooker, pot over the stove, Instant Pot, or donabe.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Gather all the ingredients",
+      "description": "Gather all the ingredients. I usually put the thinly sliced beef in the freezer for 10 minutes because it‘s a lot easier to cut semi-frozen meat.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "First, thinly slice ½",
+      "description": "First, thinly slice ½ onion.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Next, cut 1 green",
+      "description": "Next, cut 1 green onion/scallion diagonally into thin slices. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Then, remove ½ lb",
+      "description": "Then, remove ½ lb thinly sliced beef (chuck or ribeye) from the freezer. Cut the semi-frozen meat into pieces 3 inches (7.6 cm) wide.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Start with a large",
+      "description": "Start with a large, cold frying pan. DO NOT turn on the heat yet. Add ½ cup dashi (Japanese soup stock), 2 Tbsp sake, 2 Tbsp mirin, 3 Tbsp soy sauce, and 1 Tbsp sugar and stir to dissolve the sugar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Next, separate the layers",
+      "description": "Next, separate the layers of sliced onion and spread them throughout the cold broth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Finally, separate the thin",
+      "description": "Finally, separate the thin slices of beef and distribute on top of the onions to cover them.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Cover the pan with",
+      "description": "Cover the pan with a lid. Now, TURN ON the heat to medium and start cooking. Once simmering, turn down the heat to simmer and cook, covered, for 3–4 minutes.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "While simmering, open the",
+      "description": "While simmering, open the lid and skim off the scum and fat from the broth once or twice with a fine-mesh skimmer (find it on Amazon and JOC Goods).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Sprinkle the green onions",
+      "description": "Sprinkle the green onions on top and cook covered for another minute. Optional: If you would like to add beaten eggs, you can do it now (refer to my Tanindon recipe for detailed instructions).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Divide 2 servings cooked",
+      "description": "Divide 2 servings cooked Japanese short-grain rice into large donburi bowls. Then, drizzle some of the pan sauce on top of the rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Put the beef and",
+      "description": "Put the beef and onion mixture on top of the rice. If you’d like, drizzle additional remaining sauce on top. Top the gyudon with pickled red ginger (beni shoga or kizami beni shoga). Enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "You can keep any",
+      "description": "You can keep any leftover beef and egg mixture in an airtight container and store in the refrigerator for up to 2–3 days and in the freezer for up to 3–4 weeks.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 657.0,
+    "protein": 31.0,
+    "carbohydrates": 85.0,
+    "fat": 17.0,
+    "saturated_fat": 7.0,
+    "trans_fat": null,
+    "cholesterol": 69.0,
+    "sodium": 65.0,
+    "fiber": 1.0,
+    "sugar": 10.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/gyudon/",
+    "country": "Japan",
+    "external_id": "justonecookbook:gyudon-japanese-beef-rice-bowl",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

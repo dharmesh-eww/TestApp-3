@@ -1,0 +1,350 @@
+{
+  "recipe_id": "rec_316",
+  "title": "Okonomiyaki",
+  "description": "Learn how to make Okonomiyaki, Osaka’s savory cabbage pancake! This fun, customizable Japanese street food is perfect for dinner and parties.",
+  "images": {
+    "banner": "images/rec_316_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/RtqpS9FHEbc?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/RtqpS9FHEbc/hqdefault.jpg",
+    "duration_seconds": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_740",
+      "name": "Diamond Crystal kosher salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_741",
+      "name": "nagaimo/yamaimo  )",
+      "quantity": 5.6,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_742",
+      "name": "dashi",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_743",
+      "name": "head green cabbage )",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_744",
+      "name": "pickled red ginger",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_745",
+      "name": "thinly sliced pork belly",
+      "quantity": 0.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_746",
+      "name": "tenkasu/agedama",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_747",
+      "name": "neutral oil )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_748",
+      "name": "okonomiyaki sauce",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_749",
+      "name": "toppings of your choice",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Before you start: if",
+      "description": "Before You Start: If time allows, let the batter rest for at least one hour (and up to overnight) for a fluffier okonomiyaki. Now, gather all the ingredients.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large bowl",
+      "description": "In a large bowl, combine 1 cup all-purpose flour (plain flour), ¼ tsp Diamond Crystal kosher salt, ¼ tsp sugar, and ¼ tsp baking powder. Mix all together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Peel and grate 5.6",
+      "description": "Peel and grate 5.6 oz nagaimo/yamaimo (mountain yam) in a small bowl (I use a ceramic grater that I love). Note: The nagaimo may irritate your skin and cause itchiness. Work quickly and rinse your hands immediately after touching the nagaimo. It is very slimy and slippery, so make sure you have a good grip on the nagaimo if you wear kitchen gloves.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the grated nagaimo",
+      "description": "Add the grated nagaimo and ¾ cup dashi (Japanese soup stock) to the bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Mix it all together",
+      "description": "Mix it all together until combined and set aside while you prepare the ingredients. If time allows, cover the bowl with plastic wrap, put it in the refrigerator, and let the batter rest for at least one hour (and up to overnight). Tip: Resting the batter relaxes the gluten, improves the flavor, and makes the okonomiyaki fluffier. Some okonomiyaki shops refrigerate the batter overnight.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Discard the core of",
+      "description": "Discard the core of ½ head green cabbage and cut into ½-inch (1.3-cm) slices.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Then, mince the cabbage",
+      "description": "Then, mince the cabbage strips. Wash the cabbage and drain well (I use a salad spinner) to remove excess moisture that could potentially dilute the batter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Chop ¼ cup pickled",
+      "description": "Chop ¼ cup pickled red ginger (beni shoga or kizami beni shoga). Cut ½ lb sliced pork belly into 4-inch (10-cm) pieces and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "If you rested the",
+      "description": "If you rested the base batter for an hour or longer, take it out from the refrigerator. Add 4 large eggs (50 g each w/o shell), ½ cup tenkasu/agedama (tempura scraps), and two-thirds of the pickled red ginger to the bowl. Mix until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Add the minced cabbage",
+      "description": "Add the minced cabbage to the batter, one-third of it at a time. Mix well before each addition.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Check the consistency of",
+      "description": "Check the consistency of the okonomiyaki batter. Make sure the cabbage is coated well in the batter. You do not need to use all the minced cabbage if it is overpowering the batter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Prepare a large griddle",
+      "description": "Prepare a large griddle or two large frying pans with lids to cook two savory pancakes at a time. In the pans, heat a bit of neutral oil on medium heat. When it‘s hot (400ºF or 200ºC), add one portion of the batter to each pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Using spatulas, spread and",
+      "description": "Using spatulas, spread and shape the batter in a circle about 6 inches (15 cm) in diameter. We like thicker okonomiyaki (the final thickness is ¾ inches or 2 cm). If you’re new to making okonomiyaki, make it smaller and thinner so it’s easier to flip.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Place 3 slices of",
+      "description": "Place 3 slices of pork belly on top of each okonomiyaki and cook, covered, on medium-low heat for 5 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "When the bottom side",
+      "description": "When the bottom side is nicely browned, flip them over.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Gently press the okonomiyaki",
+      "description": "Gently press the okonomiyaki to fix their shape and keep them together. Cook, covered, for another 5 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Flip them over one",
+      "description": "Flip them over one last time and fix their shape. Then cook, uncovered, for 2 minutes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Transfer the cooked okonomiyaki",
+      "description": "Transfer the cooked okonomiyaki to individual plates. Continue cooking the rest of the okonomiyaki.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 725.0,
+    "protein": 21.0,
+    "carbohydrates": 62.0,
+    "fat": 44.0,
+    "saturated_fat": 13.0,
+    "trans_fat": 1.0,
+    "cholesterol": 227.0,
+    "sodium": 643.0,
+    "fiber": 9.0,
+    "sugar": 12.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/okonomiyaki/",
+    "country": "Japan",
+    "external_id": "justonecookbook:okonomiyaki",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

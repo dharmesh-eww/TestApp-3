@@ -1,0 +1,169 @@
+{
+  "recipe_id": "rec_342",
+  "title": "Best Ever Guacamole (Fresh, Easy & Authentic)",
+  "description": "A tried and true guacamole recipe that's easy to make, uses fresh ingredients and is loaded with flavor. It's the best guacamole dip hands down. Watch the video below to see how quickly it comes together!",
+  "images": {
+    "banner": "images/rec_342_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/-mHfm9FGmGI?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/-mHfm9FGmGI/hqdefault.jpg",
+    "duration_seconds": 300
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_921",
+      "name": "avocados",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 0.5,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_805",
+      "name": "Roma tomatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_922",
+      "name": "finely chopped fresh cilantro",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_923",
+      "name": "jalapeno pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "lime",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Slice the avocados in",
+      "description": "Slice the avocados in half, remove the pit, and scoop into a mixing bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Mash the avocado with",
+      "description": "Mash the avocado with a fork and make it as chunky or smooth as you'd like.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the remaining ingredients",
+      "description": "Add the remaining ingredients and stir together. Give it a taste test and add a pinch more salt or lime juice if needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Serve the guacamole with",
+      "description": "Serve the guacamole with tortilla chips.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 184.8,
+    "protein": 2.5,
+    "carbohydrates": 12.3,
+    "fat": 15.8,
+    "saturated_fat": 2.2,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 305.5,
+    "fiber": 7.6,
+    "sugar": 1.7
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Mexico dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Lisa Bryan",
+    "platform": "downshiftology",
+    "source": "https://downshiftology.com/recipes/best-ever-guacamole/",
+    "country": "Mexico",
+    "external_id": "downshiftology:best-ever-guacamole-fresh-easy-authentic",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
