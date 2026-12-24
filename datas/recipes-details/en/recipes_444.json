@@ -1,0 +1,284 @@
+{
+  "recipe_id": "rec_444",
+  "title": "Homemade Wor Won Ton Soup",
+  "description": "A flavorful soup filled with vegetables, wontons and shrimp.",
+  "images": {
+    "banner": "images/rec_444_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_059",
+      "name": "ground pork",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_642",
+      "name": "grated fresh ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_203",
+      "name": "egg white",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2511",
+      "name": "½ teaspoons cornstarch",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2512",
+      "name": "wonton wrappers",
+      "quantity": 30.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1063",
+      "name": "chicken broth",
+      "quantity": 8.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_2071",
+      "name": "minced fresh ginger",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_2513",
+      "name": "mixed vegetables",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2514",
+      "name": "thinly sliced fresh basil leaves",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_2515",
+      "name": "sliced green onions",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_953",
+      "name": "shrimp",
+      "quantity": 24.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a large bowl",
+      "description": "In a large bowl, combine pork, green onions, soy sauce, sesame oil, ginger, egg white, and cornstarch. Use your hands to mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Open the wonton wrappers",
+      "description": "Open the wonton wrappers and cover them with plastic wrap so they don't dry out. Working with 2 to 3 wrappers at a time, lay them out on a flat surface.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place 1 teaspoon filling",
+      "description": "Place 1 teaspoon filling in the center of each wonton wrapper. Dip your finger in a little bit of water and lightly moisten the edges of the wonton wrapper. Fold it in half diagonally to create a triangle. Moisten the two longer tips and bring together. Press together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Place the wontons on",
+      "description": "Place the wontons on a parchment lined pan (or dip the bottom side in a little bit of flour to keep it from sticking). Repeat with remaining wontons.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bring broth to a",
+      "description": "Bring broth to a boil. Add soy sauce, sesame oil, ginger, garlic and firmer vegetables like carrots and celery. Simmer for 2 minutes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Add in wontons, bok",
+      "description": "Add in wontons, bok choy, and broccoli and simmer for an additional 5 minutes, adding the shrimp in the last 3 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Remove from heat, stir",
+      "description": "Remove from heat, stir in the remaining ingredients and serve immediately.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 283.0,
+    "protein": 17.0,
+    "carbohydrates": 34.0,
+    "fat": 9.0,
+    "saturated_fat": 3.0,
+    "trans_fat": null,
+    "cholesterol": 68.0,
+    "sodium": 1611.0,
+    "fiber": 6.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_shellfish",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy, shellfish, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "spendwithpennies",
+    "platform": "spendwithpennies",
+    "source": "https://www.spendwithpennies.com/homemade-wor-won-ton-soup/",
+    "country": "United States",
+    "external_id": "spendwithpennies:homemade-wor-won-ton-soup",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

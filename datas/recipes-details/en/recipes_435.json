@@ -1,0 +1,136 @@
+{
+  "recipe_id": "rec_435",
+  "title": "Apple Milkshake | Apple Shake",
+  "description": "Apple Milkshake, also called Apple Shake, is a creamy drink made by blending sweet apples with almond milk. You can also use light coconut milk, soy milk, cashew milk or another plant-based milk. Sugar and cinnamon add sweetness and flavor but can be adjusted or omitted. Serve it fresh for breakfast, brunch or a quick snack.",
+  "images": {
+    "banner": "images/rec_435_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1942",
+      "name": "sized or 1 cup tightly packed apples",
+      "quantity": 2.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1943",
+      "name": "Almond Milk",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "optional)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Peel, core and chop",
+      "description": "Peel, core and chop the apples. Add them in the blender jar along ¼ teaspoon cinnamon powder and 2 to 3 tablespoons of sugar. The amount of sugar to be added depends on the sweetness of the apples. So add as required.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add ½ cup of",
+      "description": "Add ½ cup of the almond milk or lite coconut milk. Blend all the ingredients till smooth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the remaining almond",
+      "description": "Add the remaining almond milk or coconut milk and blend again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour the apple milkshake",
+      "description": "Pour the apple milkshake in glasses sprinkled with ground cinnamon powder. You can also add some chopped apple cubes while serving.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 310.0,
+    "protein": 1.0,
+    "carbohydrates": 44.0,
+    "fat": 14.0,
+    "saturated_fat": 13.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 169.0,
+    "fiber": 5.0,
+    "sugar": 31.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/apple-milkshake-recipe/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:apple-milkshake-apple-shake",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

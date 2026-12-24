@@ -1,0 +1,218 @@
+{
+  "recipe_id": "rec_448",
+  "title": "Bombay potatoes",
+  "description": "Enjoy Bombay potatoes as a brilliant side dish to an epic feast. These Indian-style potatoes made with nuggets of juicy tomato are super-easy to make, spicy and moreish",
+  "images": {
+    "banner": "images/rec_448_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2536",
+      "name": "thumb-sized piece ginger grated",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2537",
+      "name": "vine tomatoes halved",
+      "quantity": 6.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "deseeded and chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_2538",
+      "name": "new potatoes halved",
+      "quantity": 800.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_113",
+      "name": "sunflower oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2539",
+      "name": "onion thinly sliced",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_2540",
+      "name": "green chillies halved",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "deseeded and thinly sliced",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_1536",
+      "name": "black mustard seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_305",
+      "name": "ground coriander",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_157",
+      "name": "turmeric",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_234",
+      "name": "garam masala",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2541",
+      "name": "small bunch coriander chopped",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Put the ginger, garlic",
+      "description": "Put the ginger, garlic and four tomatoes into a food processor and blitz until smooth. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Put the potatoes in",
+      "description": "Put the potatoes in a large saucepan. Cover with cold water and bring to a simmer over a medium heat. Cook for 8-10 mins, or until just tender. Drain and leave to steam dry.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Meanwhile, heat the oil",
+      "description": "Meanwhile, heat the oil in a large non-stick frying pan over a medium heat. Add the onions and a large pinch of salt and fry for 15 mins, or until the onions are golden and sticky. Add the chillies, mustard seeds, ground coriander, turmeric, cumin and garam masala to the pan and fry for another 2 mins. Tip in the tomato mixture and bring to a gentle simmer, then carefully stir in the potatoes and remaining tomatoes. Season to taste. Gently simmer the Bombay potatoes for a few mins until everything is warmed through, then serve topped with the coriander.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 268.0,
+    "protein": 6.0,
+    "carbohydrates": 37.0,
+    "fat": 9.0,
+    "saturated_fat": 1.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 0.1,
+    "fiber": 6.0,
+    "sugar": 9.0
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Esther Clark",
+    "platform": "bbcgoodfood",
+    "source": "https://www.bbcgoodfood.com/recipes/bombay-potatoes",
+    "country": "India",
+    "external_id": "bbcgoodfood:bombay-potatoes",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

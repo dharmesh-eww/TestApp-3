@@ -1,0 +1,274 @@
+{
+  "recipe_id": "rec_415",
+  "title": "Speculoos Cookies",
+  "description": "These homemade speculoos cookies are thin, crisp, and warmly spiced. Dark brown sugar gives them that deep, caramelized flavor you know and love from store-bought speculoos. Roll the dough with an embossed rolling pin for a beautiful pattern, or cut simple shapes with your favorite cookie cutters.",
+  "images": {
+    "banner": "images/rec_415_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/Ub4rf8zf.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/Ub4rf8zf-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1302",
+      "name": "table salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_216",
+      "name": "ground ginger",
+      "quantity": 0.75,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1506",
+      "name": "ground cardamom",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_304",
+      "name": "ground nutmeg",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_774",
+      "name": "ground cloves",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 10.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "softened to room temperature",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1303",
+      "name": "packed dark brown sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1422",
+      "name": "egg yolk*",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_905",
+      "name": "pure vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "as needed",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a medium bowl",
+      "description": "In a medium bowl, whisk together the flour, baking soda, salt, cinnamon, ginger, cardamom, nutmeg, and cloves. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large bowl",
+      "description": "In a large bowl using a handheld or stand mixer fitted with a paddle attachment, beat the butter and brown sugar together on medium-high speed until the mixture is light and creamy, about 3 minutes. Add the egg yolk and vanilla and beat on high speed until combined, about 1 minute. Scrape down the sides and bottom of the bowl and beat again as needed to combine.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the dry ingredients",
+      "description": "Add the dry ingredients to the wet ingredients and mix on low speed until combined. The dough may look a little crumbly at first. If it’s too dry to hold together when pressed, add 1 teaspoon of water and continue mixing until the dough comes together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Turn the dough out",
+      "description": "Turn the dough out onto a piece of lightly floured parchment paper or silicone baking mat. With a lightly floured rolling pin, roll the dough to about 1/8–1/4-inch thickness. Use a bit more flour if the dough seems too sticky. The rolled-out dough can be any shape, as long as it is evenly thick.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Lightly dust the rolled-out",
+      "description": "Lightly dust the rolled-out dough with flour. Using firm pressure, roll over the dough again with an embossed rolling pin.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cover the dough tightly",
+      "description": "Cover the dough tightly and refrigerate it for at least 2 hours and up to 2 days.",
+      "duration_seconds": 7200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 350°F (177°C). Line large baking sheets with parchment paper or silicone baking mats.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Using a cookie cutter",
+      "description": "Using a cookie cutter, cut the dough into shapes. Gather the scraps, reroll, and continue cutting until all the dough is used. (You’ll get quite a few cookies from this dough, especially as you reroll the scraps!) Arrange the cookies on the prepared baking sheets. If the dough softened while you were cutting and rerolling, refrigerate the cut-out cookies on the baking sheets for 20 minutes before baking.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Bake for 14–15 minutes",
+      "description": "Bake for 14–15 minutes or until the edges of the cookies are browned and set. If your cookies are larger or smaller, the bake time may need to be adjusted. If your oven has hot spots, rotate the baking sheets halfway through bake time. Allow the cookies to cool on the baking sheet for 5 minutes, then transfer to a cooling rack to cool completely. The cookies become crispier as they cool.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Cover and store leftover",
+      "description": "Cover and store leftover cookies at room temperature for up to 3 days.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Sally McKenney",
+    "platform": "sallysbakingaddiction",
+    "source": "https://sallysbakingaddiction.com/speculoos-cookies/",
+    "country": "United States",
+    "external_id": "sallysbakingaddiction:speculoos-cookies",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

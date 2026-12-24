@@ -1,0 +1,219 @@
+{
+  "recipe_id": "rec_428",
+  "title": "Roasted Poblano and Sweet Potato Salad",
+  "description": "This Roasted Poblano and Sweet Potato Salad is hearty and flavorful. Flavor, texture, and color make this salad as beautiful as it is delicious!",
+  "images": {
+    "banner": "images/rec_428_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_441",
+      "name": "sweet potatoes",
+      "quantity": 2.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1791",
+      "name": "poblano peppers",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1106",
+      "name": "15oz. can black beans",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1118",
+      "name": "frozen corn kernels",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1072",
+      "name": "diced red onion",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "lime",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_942",
+      "name": "fresh cilantro",
+      "quantity": 1.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat your oven to",
+      "description": "Preheat your oven to 400 degrees on the broiler setting. Line a baking sheet with foil and spray your poblanos with non-stick spray. Place the baking sheet with the peppers about 4 inches below the broiler coils(this is the second rack level on my oven). Roast the peppers under the broiler for 15 minutes on one side, flip them over then broil for another 5 minutes on the other side. You want the skin on the peppers to be all blistered and blackened. This will give them a nice smokey flavor. Don’t worry, you will be peeling away the charred skin.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "While the peppers are",
+      "description": "While the peppers are roasting, peel the sweet potatoes and cut them into even chunks about one inch square. Place the chunks in a bowl and toss them together with 3 Tbsp of olive oil, 2 tsp of cumin, 1/2 tsp of salt and about half a bunch of chopped cilantro leaves. Mix it all up until the sweet potato chunks are well coated. The peppers should be done roasting at this point.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "When the peppers come",
+      "description": "When the peppers come out of the oven, put them into a resealable freezer bag and let them cool. The peppers will steam themselves in the bag as they cool allowing you to easily peel away the skin.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Turn the oven from",
+      "description": "Turn the oven from broil to bake (still on 400 degrees), pour out the bowl of sweet potato chunks onto the baking sheet that was used for the peppers, and roast the sweet potatoes for 30 minutes. Stir the chunks half way through.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Drain and rinse the",
+      "description": "Drain and rinse the can of black beans. Thaw one cup of frozen corn kernels. Finely chop 1/4 of a red onion (if desired). Put the beans, corn and onion together in a bowl. When the poblanos have cooled, peel off their skin, open them up to remove the seeds, seed pod and stem then cut the flesh into chunks. Put the chopped poblanos in the bowl with the other vegetables.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "When the sweet potatoes",
+      "description": "When the sweet potatoes are done, let them cool for about 10 minutes. In the mean time, chop the other half of the cilantro, and juice the lime. Mix the sweet potatoes, cilantro and lime together with the rest of the ingredients and serve. This dish can be eaten warm or cold!",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 300.7,
+    "protein": 7.8,
+    "carbohydrates": 44.0,
+    "fat": 11.7,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 606.3,
+    "fiber": 10.2,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/roasted-poblano-and-sweet-potato-salad/",
+    "country": "United States",
+    "external_id": "budgetbytes:roasted-poblano-and-sweet-potato-salad",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

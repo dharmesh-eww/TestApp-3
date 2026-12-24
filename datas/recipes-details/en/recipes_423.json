@@ -1,0 +1,233 @@
+{
+  "recipe_id": "rec_423",
+  "title": "Gluten-Free Nutter Butters (Vegan)",
+  "description": "Vegan, gluten-free, naturally sweetened NUTTER BUTTERS! Just 8 ingredients required to make this classic, peanut buttery treat!",
+  "images": {
+    "banner": "images/rec_423_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/Wzehk_wfg-A?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/Wzehk_wfg-A/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1664",
+      "name": "drippy peanut butter )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1193",
+      "name": "melted coconut oil",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1191",
+      "name": "almond flour )",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1190",
+      "name": "oat flour )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1665",
+      "name": "arrowroot flour )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1664",
+      "name": "drippy peanut butter )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat your oven to",
+      "description": "Preheat your oven to 350 degrees F (176 C) and line two baking sheets with parchment paper. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cookies: to a medium",
+      "description": "COOKIES: To a medium bowl, add peanut butter, maple syrup, melted coconut oil, baking soda, and sea salt. Whisk well to combine. Next, add in the almond flour, oat flour, and arrowroot flour. Stir well with a wooden spoon or spatula until all of the flour is incorporated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "To make the classic",
+      "description": "To make the classic Nutter Butter shape, scoop 1/2 tsp of the dough, roll it into a ball, and place it on the baking sheet. Scoop out another 1/2 tsp, roll it into a ball, and place it so it’s touching the other piece of dough. Use a fork to press into the dough horizontally then vertically to create the classic Nutter Butter hatch marks. Repeat with the remaining dough, placing the individual cookies 1 inch apart. Alternatively, scoop out 1 tsp of dough, roll it into a ball, and press it down with the prongs of the fork horizontally then vertically. They will just be little circle shapes instead of being shaped like peanuts (still equally delicious)!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Bake the cookies on",
+      "description": "Bake the cookies on the center rack for 9-11 minutes — the edges should be golden and feel set but still slightly soft. Let cool on the pan for 5 minutes before transferring to a wire rack to cool completely, about 10-15 minutes.",
+      "duration_seconds": 540,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Filling: to a small",
+      "description": "FILLING: To a small mixing bowl, add the peanut butter, maple syrup, and sea salt. Use a spoon or spatula to mix into a slightly thickened mixture, then set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Once the cookies are",
+      "description": "Once the cookies are cooled, place a heaping 1/2 tsp of peanut butter filling onto the flat side of one cookie and sandwich it with another (hatch-marked sides out). Repeat with the remaining cookies.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Store any leftover cookies",
+      "description": "Store any leftover cookies in an airtight container at room temperature for up to 3-5 days or in the freezer for up to 1 month.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 159.0,
+    "protein": 4.3,
+    "carbohydrates": 11.9,
+    "fat": 11.3,
+    "saturated_fat": 3.4,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 54.0,
+    "fiber": 1.8,
+    "sugar": 4.6
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_peanuts",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, peanuts, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/gluten-free-nutter-butters-vegan/",
+    "country": "Global",
+    "external_id": "minimalistbaker:gluten-free-nutter-butters-vegan",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

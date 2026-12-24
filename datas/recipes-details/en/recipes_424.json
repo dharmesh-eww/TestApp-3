@@ -1,0 +1,282 @@
+{
+  "recipe_id": "rec_424",
+  "title": "Blobbs",
+  "description": "Made famous by Ina Pinkney, Blobbs are mounded cookies/brownies packed with pecans, walnuts, and two kinds of chocolate.",
+  "images": {
+    "banner": "images/rec_424_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1682",
+      "name": "semi-sweet chocolate",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1683",
+      "name": "unsweetened chocolate",
+      "quantity": 3.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "spooned into measuring cup and leveled-off",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 3.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1684",
+      "name": "chocolate chips",
+      "quantity": 12.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1308",
+      "name": "pecans",
+      "quantity": 1.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1685",
+      "name": "heaping cup walnuts",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Line two baking sheets",
+      "description": "Line two baking sheets with parchment paper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Place the butter in",
+      "description": "Place the butter in a medium microwave-safe bowl and heat in the microwave until melted, about 1 minute. Add the chopped chocolate and stir to combine. Heat the melted butter and chocolate in the microwave for 20-second intervals, stirring between each bout of heat, until almost melted. Stir, allowing the residual heat in the bowl to melt the chocolate completely. (Alternatively, the butter and chocolate can be melted together slowly in a double boiler on the stovetop.) Set aside and cool to room temperature.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a small bowl",
+      "description": "In a small bowl, whisk together the flour, baking powder, and salt. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In the bowl of",
+      "description": "In the bowl of a stand mixer fitted with the whisk attachment (or a hand mixer), beat the eggs on medium speed until light, creamy, and foamy, about 90 seconds.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add the sugar and",
+      "description": "Add the sugar and continue whipping on medium speed until very light and creamy, about 90 seconds more. Add the vanilla and beat again quickly to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Change the whisk attachment",
+      "description": "Change the whisk attachment to the paddle attachment on the mixer (if using a hand mixer, leave the beaters). Gradually add the melted chocolate mixture, mixing on medium speed to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Add the flour mixture",
+      "description": "Add the flour mixture and mix on low speed until incorporated, scraping the sides and bottom of the bowl as necessary.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add the chocolate chips",
+      "description": "Add the chocolate chips and nuts and mix in on low speed. Finish by hand to be sure it's all evenly combined, especially at the bottom.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Use a 2-inch (5-cm)",
+      "description": "Use a 2-inch (5-cm) ice cream scoop to scoop the batter, packing the mixture in and scraping off any excess. Place the mounds of batter onto the prepared baking sheets about 2 inches (5 cm) apart. Refrigerate for at least 30 minutes. (Leave the remaining batter at room temperature on the countertop or scoop and chill on a separate lined baking sheet.)",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Position the racks in",
+      "description": "Position the racks in the upper and lower thirds of the oven, and preheat the oven to 350°F (175°C).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Bake the chilled blobbs",
+      "description": "Bake the chilled blobbs for 15 to 17 minutes, rotating the pans from top to bottom and front to back half through the baking time. Let cool on the baking sheet for a few minutes, then use a spatula to transfer to a cooling rack. Repeat with the remaining batter, or freeze the unbaked blobbs and bake them frozen another time.",
+      "duration_seconds": 1020,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 288.0,
+    "protein": 4.0,
+    "carbohydrates": 30.0,
+    "fat": 19.0,
+    "saturated_fat": 8.0,
+    "trans_fat": null,
+    "cholesterol": 33.0,
+    "sodium": 49.0,
+    "fiber": 2.0,
+    "sugar": 24.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/blobbs.html",
+    "country": "Global",
+    "external_id": "onceuponachef:blobbs",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

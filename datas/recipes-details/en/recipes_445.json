@@ -1,0 +1,226 @@
+{
+  "recipe_id": "rec_445",
+  "title": "Honey Lemon Garlic Chicken",
+  "description": "Juicy Honey Lemon Garlic Chicken with a crispy skin and a sweet, sticky sauce with ingredients you have in your kitchen cupboard! Pan fried first to get that crispy skin, then baked to cook them all the way through. This is one of those chicken dinners you'll be forgiven if you make it once a week. Plus, the optional bonus of making more sauce on the stove top, until it thickens and caramelises in its special honey way, for extra drizzling to serve.",
+  "images": {
+    "banner": "images/rec_445_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2527",
+      "name": "bone in skin on chicken thighs",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_127",
+      "name": "honey",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_730",
+      "name": "rice wine vinegar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 6.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_2528",
+      "name": "lemon slices",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 1.0,
+      "unit_id": "unit_handful",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 360°f",
+      "description": "Preheat oven to 360°F | 180°C.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Place chicken thighs in",
+      "description": "Place chicken thighs in a large shallow dish and season with salt; set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a large mixing",
+      "description": "In a large mixing jug, whisk together the honey, lemon juice, soy sauce, vinegar and minced garlic. Pour about 1/4 cup of the sauce over the chicken (or just enough to lightly coat each thigh) and rotate each thigh to coat evenly in the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat an oven-proof skillet",
+      "description": "Heat an oven-proof skillet over medium high heat; sear the chicken skin side down first until golden for about 5 minutes. Turn and repeat on the other side. Drain most of the excess oil from the pan, leaving about 1 tablespoon for added flavour.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Arrange chicken skin-side up",
+      "description": "Arrange chicken skin-side up in the pan; add the whole garlic cloves between the chicken; pour half of the remaining sauce over each thigh (about 1-2 tablespoons per thigh) and bake for 40-45 minutes until the chicken is cooked through and the juices run clear. The skin should be crispy and sticky.",
+      "duration_seconds": 2400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "While the chicken is",
+      "description": "While the chicken is baking, pour the remaining sauce into a small pot (or saucepan), and bring to a boil over medium-high heat. Reduce heat down to low and allow to simmer while occasionally stirring; lifting the pot off of the heat when the sauce bubbles up to the rim of your pot, and repeat the process until the sauce has sightly reduced and thickened (about 6 minutes).",
+      "duration_seconds": 360,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Serve with the remaining",
+      "description": "Serve with the remaining sauce, lemon zest and slices, and sliced green onions (optional).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 457.0,
+    "protein": 25.0,
+    "carbohydrates": 39.0,
+    "fat": 24.0,
+    "saturated_fat": 7.0,
+    "trans_fat": 0.1,
+    "cholesterol": 142.0,
+    "sodium": 324.0,
+    "fiber": 3.0,
+    "sugar": 30.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/honey-lemon-garlic-chicken/",
+    "country": "Global",
+    "external_id": "cafedelites:honey-lemon-garlic-chicken",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

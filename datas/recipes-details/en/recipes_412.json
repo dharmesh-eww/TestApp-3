@@ -1,0 +1,155 @@
+{
+  "recipe_id": "rec_412",
+  "title": "Vegan Caesar Dressing",
+  "description": "This tahini-based Caesar dressing is deliciously smooth and tangy. If you need an egg-free or dairy-free Caesar dressing recipe, this is the one! Serve it over chopped romaine and/or massaged kale, with homemade croutons and a sprinkle of vegan Parmesan cheese on top, if you'd like. Recipe yields a generous 1/2 cup, enough for 4 to 6 side salads made from 5 ounces of romaine and 1 medium bunch of kale.",
+  "images": {
+    "banner": "images/rec_412_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_307",
+      "name": "tahini",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra-virgin olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "pressed or minced",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1197",
+      "name": "fine salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "Freshly ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a small bowl",
+      "description": "In a small bowl, combine the tahini, lemon juice, olive oil, garlic, mustard, and salt. Whisk until blended, then add the water and whisk until you have a smooth, blended tahini sauce. Season generously with black pepper (about 10 twists).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "The dressing should be",
+      "description": "The dressing should be tangy, like classic Caesar dressing. If it’s overwhelmingly tart or too thick to pour, whisk in an additional tablespoon of water. Use as desired, or refrigerate it, covered, for up to 5 days (if it thickens as it cools, thin it with water as needed).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 2.0,
+    "serving_unit_id": "unit_g",
+    "calories": 100.0,
+    "protein": 2.2,
+    "carbohydrates": 3.6,
+    "fat": 9.2,
+    "saturated_fat": 1.3,
+    "trans_fat": 0.0,
+    "cholesterol": 0.0,
+    "sodium": 147.0,
+    "fiber": 0.6,
+    "sugar": 0.2
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Kathryne Taylor",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/vegan-caesar-dressing/?adt_ei=*|EMAIL|*",
+    "country": "Global",
+    "external_id": "cookieandkate:vegan-caesar-dressing",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

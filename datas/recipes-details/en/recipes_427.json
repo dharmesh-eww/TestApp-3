@@ -1,0 +1,188 @@
+{
+  "recipe_id": "rec_427",
+  "title": "Southwest Shredded Beef",
+  "description": "Use your slow cooker to slowly tenderize beef with a flavorful mixture of herbs, spices, tomato, and broth. Perfect for tacos, burritos, and more.",
+  "images": {
+    "banner": "images/rec_427_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_704",
+      "name": "tomato paste",
+      "quantity": 3.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "minced",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_193",
+      "name": "chili powder*",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "cumin",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_034",
+      "name": "oregano",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_042",
+      "name": "cayenne pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "brown sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1145",
+      "name": "beef broth",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1749",
+      "name": "boneless beef rump or shoulder roast",
+      "quantity": 3.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a medium bowl",
+      "description": "In a medium bowl, whisk together the tomato paste, garlic, chili powder, cumin, oregano, cayenne pepper, brown sugar, cornstarch, and beef broth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Remove any large pieces",
+      "description": "Remove any large pieces of fat from the beef roast, then cut the meat into 2-inch chunks. Place the beef in the slow cooker, then pour the sauce over the meat. Put the lid on the slow cooker, turn the heat onto high, and let cook for 4-5 hours (or 8 hours on low).",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "After cooking for four",
+      "description": "After cooking for four hours on high, use tongs to stir and shred the meat in the sauce (if the meat is not yet tender, let it cook longer. It can go longer than four hours, if needed, and will only get more tender the longer it cooks). Keep the heat set on high as you shred the meat to continue to cook down and thicken the sauce. Taste the meat and sauce and add salt if needed. Serve hot over a bed of rice, in tacos, or stuffed into a burrito.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 157.2,
+    "protein": 24.9,
+    "carbohydrates": 3.5,
+    "fat": 5.1,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 272.9,
+    "fiber": 0.7,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/saucy-southwest-shredded-beef/",
+    "country": "United States",
+    "external_id": "budgetbytes:southwest-shredded-beef",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

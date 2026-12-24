@@ -1,0 +1,211 @@
+{
+  "recipe_id": "rec_440",
+  "title": "Pineapple Fried Rice",
+  "description": "Here's an easy and yummy lunch idea: pineapple fried rice. It is a great way to put some sparkle in your leftover rice. I'm a big fan of fried rice. Cooking over higher heat seals in all the natural flavors of the pineapple and leaves your rice with a subtle crispness. This stir-fry is a great meatless choice and everyone in my family loved it! Once your food hits the stove, it's done in under 10 minutes. Quick and easy!",
+  "images": {
+    "banner": "images/rec_440_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2129",
+      "name": "fresh pineapple",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2130",
+      "name": "sweet red bell pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_080",
+      "name": "garlic clove",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_681",
+      "name": "cooked white rice )",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_682",
+      "name": "sesame seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Rinse rice thoroughly and",
+      "description": "Rinse rice thoroughly and cook according to package instructions. We used a rice maker and added 1 Tbsp butter and 1/4 tsp salt then let it cool completely. This works best with cooled, leftover rice. Don't use warm or hot rice or it will get sticky.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Prep your vegetables before",
+      "description": "Prep your vegetables before firing up the stove. You won't have time to chop between steps.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Heat a heavy-bottomed skillet",
+      "description": "Heat a heavy-bottomed skillet or wok over medium heat, then swirl in 2 Tbsp oil. Add diced onion and cook about 1 minute or until softened. Next toss in pressed garlic and grated ginger and saute another minute, stirring constantly.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Increase heat to med/high",
+      "description": "Increase heat to med/high and add diced bell pepper with pineapple and continue to saute everything for 3-5 minutes or until golden, stirring frequently.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add 2 cups cooked",
+      "description": "Add 2 cups cooked rice and 2 Tbsp of soy sauce, or to taste. Continue to stir over the heat another minute or until soy sauce is well blended in. Turn off the heat stir in 1 tsp sesame oil, or to taste. I love how sesame oil. It gives Asian-inspired meals authentic flavor. Plate the rice and sprinkle each bowl with some chopped green onions and sesame seeds if desired and serve warm.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "natashaskitchen",
+    "platform": "natashaskitchen",
+    "source": "https://natashaskitchen.com/pineapple-fried-rice-recipe/",
+    "country": "Global",
+    "external_id": "natashaskitchen:pineapple-fried-rice",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

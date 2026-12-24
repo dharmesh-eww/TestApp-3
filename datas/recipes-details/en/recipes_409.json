@@ -1,0 +1,162 @@
+{
+  "recipe_id": "rec_409",
+  "title": "Whipped Brie",
+  "description": "This creamy whipped Brie is topped with hot honey, fresh thyme, lemon zest and black pepper. Serve with crostini, crackers or sliced apples for an easy appetizer.",
+  "images": {
+    "banner": "images/rec_409_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1391",
+      "name": "wheels brie cheese",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1236",
+      "name": "fine sea salt",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1354",
+      "name": "hot honey",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1392",
+      "name": "fresh thyme leaves",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1393",
+      "name": "freshly-grated lemon zest",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "Freshly ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_1394",
+      "name": "Crostini",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "crackers or sliced apples",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prep the brie. while",
+      "description": "Prep the Brie. While the Brie is cold, use a serrated knife to trim off and discard all of the rind. Cut the cheese into small cubes and let soften at room temperature until easily mashed with a fork, about 30–60 minutes. (Note: Brie will not whip well if it’s still cold!)",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Blend. add the brie",
+      "description": "Blend. Add the Brie and salt to a food processor. Process until smooth and creamy, stopping frequently to scrape down the sides and bottom. Aim for a smooth, soft spread; the amount of airiness will depend on the Brie. Avoid continuing to blend once smooth, especially if the mixture feels warm.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Season. taste and add",
+      "description": "Season. Taste and add more salt if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Finish and serve. spread",
+      "description": "Finish and serve. Spread the Brie in a shallow serving bowl, swirling the top with a spoon. Drizzle with hot honey, sprinkle evenly with thyme, lemon zest and a few generous twists of black pepper, and serve immediately with your favorite dippers.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "gimmesomeoven",
+    "platform": "gimmesomeoven",
+    "source": "https://www.gimmesomeoven.com/whipped-brie/",
+    "country": "Global",
+    "external_id": "gimmesomeoven:whipped-brie",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

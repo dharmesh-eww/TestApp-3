@@ -1,0 +1,312 @@
+{
+  "recipe_id": "rec_450",
+  "title": "Korean Beef Bulgogi Rice Bowls - the easy way",
+  "description": "Recipe video above. This has gone straight to the top of my favourite quick way to use beef mince! An easy version of Korean Beef Bulgogi, one of Korea's most famous food exports, made with ground beef rather than pricey steaks but using an authentic Bulgogi marinade so it takes a fraction of the effort and cost. I’ve made rice bowls, there's many ways to serve this - noodles, rice wraps, burritos or tacos (so trendy!). See in post for list!PS Don't skip the apple and grated onion. This is what sets bulgogi apart from generic soy + sugar + garlic \"Asian\" sauces!",
+  "images": {
+    "banner": "images/rec_450_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2548",
+      "name": "/ 1 lb beef mince",
+      "quantity": 500.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "any fat % you like)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_424",
+      "name": "canola oil )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion  )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_2549",
+      "name": "red apple  )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "brown sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "brown sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_063",
+      "name": "rice vinegar )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1000",
+      "name": "white rice )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2550",
+      "name": "handfuls baby spinach )",
+      "quantity": 4.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_438",
+      "name": "carrot )",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_046",
+      "name": "avocado",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Mashed"
+    },
+    {
+      "ingredient_id": "ing_2551",
+      "name": "pickled ginger",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2552",
+      "name": "baby cos / romaine lettuce",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1209",
+      "name": "white sesame seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1136",
+      "name": "green onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Sauces - mix the",
+      "description": "Sauces - Mix the Bulgogi sauce in a bowl, and the rice bowl drizzle sauce in a separate bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Wilt spinach - heat",
+      "description": "Wilt spinach - Heat the 2 teaspoons of oil in a large non-stick pan over high heat. Add half the spinach, toss with tongs until semi wilted (~30 sec), then add the rest. Toss until wilted (~ 1 minute) then remove into a bowl.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Cook bulgogi beef -",
+      "description": "Cook Bulgogi beef - Add 1 tablespoon oil to the pan. Still on high heat, add the beef and cook, breaking it up as you go, until you no longer see raw beef. Add the Bulgogi sauce, then let it simmer rapidly, stirring every now and then, until the sauce is mostly evaporated. Then stir regularly until the beef gets a bit of lovely caramelisation on it, but is still moist from the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Assemble - spoon beef",
+      "description": "Assemble - Spoon beef over rice, place spinach and carrot. Top with pickled ginger and a dollop of mashed avocado. Tuck lettuce down the side. Sprinkle with sesame seeds and green onion. Serve with sauce for drizzling all over everything before jumbling it all up and digging in!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 543.0,
+    "protein": 27.0,
+    "carbohydrates": 59.0,
+    "fat": 22.0,
+    "saturated_fat": 6.0,
+    "trans_fat": 1.0,
+    "cholesterol": 65.0,
+    "sodium": 1032.0,
+    "fiber": 4.0,
+    "sugar": 7.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this South Korea dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "recipetineats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/korean-beef-bulgogi/",
+    "country": "South Korea",
+    "external_id": "recipetineats:korean-beef-bulgogi-rice-bowls-the-easy-way",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

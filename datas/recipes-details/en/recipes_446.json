@@ -1,0 +1,280 @@
+{
+  "recipe_id": "rec_446",
+  "title": "Kaiserschmarrn",
+  "description": "A cross between a fluffy pancake and a soufflé, dotted with rum-soaked raisins and caramelized, Kaiserschmarrn is a classic Austrian treat—delicious whether served for dessert, a midday snack, or even breakfast.",
+  "images": {
+    "banner": "images/rec_446_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_355",
+      "name": "raisins",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_007",
+      "name": "dark rum",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 3.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1972",
+      "name": "Heaping ¼ teaspoon salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2529",
+      "name": "Macerated strawberries or other fresh fruit",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1961",
+      "name": "Confectioners' sugar",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 425°F (220°C) and set an oven rack in the middle position.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Prepare the skillet: spread",
+      "description": "Prepare the skillet: Spread the softened butter over the inside of a 10-in (25-cm) ovenproof skillet. Sprinkle with the sugar, shaking to evenly coat the pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a small microwave-safe",
+      "description": "In a small microwave-safe bowl, combine the raisins and rum. Microwave for 30 seconds, then set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In the bowl of",
+      "description": "In the bowl of an electric mixer fitted with the whisk attachment or beaters, combine the egg whites, salt, and sugar. Beat on medium-high speed until soft peaks form, a few minutes (peaks should droop softly when lifting the whisk).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Meanwhile, in a large",
+      "description": "Meanwhile, in a large bowl, whisk the egg yolks, milk, vanilla, and 1 tablespoon of the rum from the rum-steeped raisins. Add the flour and butter and whisk until evenly combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Lighten the yolk mixture",
+      "description": "Lighten the yolk mixture by whisking in one-quarter of the beaten egg whites. Using a rubber spatula, gently fold in the remaining egg whites until evenly combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Pour the batter into",
+      "description": "Pour the batter into the prepared skillet. Cook over medium heat for 2 minutes. Evenly distribute the rum-steeped raisins on top (discard the remaining rum in the bowl), then transfer the skillet to the oven and bake for 14 to 16 minutes, until puffed and lightly golden. Remove from the oven and immediately place an oven mitt or dishtowel over the handle of the skillet to remind yourself that it's hot (it's easy to forget and burn yourself).",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "For immediate serving: spoon",
+      "description": "For immediate serving: Spoon the Kaiserschmarrn into bowls, dust with confectioners' sugar, and serve with fruit, if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "For caramelized kaiserschmarrn (recommended)",
+      "description": "For caramelized Kaiserschmarrn (recommended): Melt the butter in a large skillet over medium heat. Using a spatula, cut the baked Kaiserschmarrn into 2-in (5-cm) pieces in its skillet, then transfer to the hot skillet. Sprinkle with the granulated sugar and cook, stirring occasionally, until the pieces are golden and caramelized. Dust with confectioners' sugar and serve with fruit, if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 327.0,
+    "protein": 8.0,
+    "carbohydrates": 38.0,
+    "fat": 14.0,
+    "saturated_fat": 7.0,
+    "trans_fat": null,
+    "cholesterol": 167.0,
+    "sodium": 223.0,
+    "fiber": 1.0,
+    "sugar": 28.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/kaiserschmarrn.html",
+    "country": "Austria",
+    "external_id": "onceuponachef:kaiserschmarrn",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

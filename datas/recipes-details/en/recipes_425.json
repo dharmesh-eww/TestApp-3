@@ -1,0 +1,192 @@
+{
+  "recipe_id": "rec_425",
+  "title": "Vegan Protein Waffles (Gluten-Free)",
+  "description": "Crispy, FLUFFY, vegan protein waffles that are gluten-free and naturally sweetened. Just 1 bowl and 15 minutes required!",
+  "images": {
+    "banner": "images/rec_425_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/6w4tkVOptpI?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/6w4tkVOptpI/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1713",
+      "name": "dairy-free milk",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1714",
+      "name": "avocado oil )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_1715",
+      "name": "¼ cup Minimalist Baker Pancake + Waffle Mix )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1716",
+      "name": "plain or vanilla protein powder",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1717",
+      "name": "Nut butter",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1718",
+      "name": "Fresh fruit )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1719",
+      "name": "Fruit compote",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "Maple syrup",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To a medium mixing",
+      "description": "To a medium mixing bowl, add the dairy-free milk, vanilla extract, and oil or melted vegan butter. Whisk well to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Next add the minimalist",
+      "description": "Next add the Minimalist Baker Pancake + Waffle Mix (see notes for measurements!) and protein powder of choice. Whisk again until there are no lumps remaining.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Preheat your waffle iron",
+      "description": "Preheat your waffle iron and cook the waffles according to the manufacturer’s instructions.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Serve warm with desired",
+      "description": "Serve warm with desired toppings, such as vegan butter, maple syrup, peanut butter, or fruit. We like a combination of bananas, maple syrup, and peanut butter!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Store leftovers in the",
+      "description": "Store leftovers in the refrigerator for up to 3-4 days or in the freezer for up to 1 month. Waffles reheat well under a low-medium broil or in the toaster until hot and crispy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 465.0,
+    "protein": 17.5,
+    "carbohydrates": 55.5,
+    "fat": 17.9,
+    "saturated_fat": 1.6,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 530.0,
+    "fiber": 8.4,
+    "sugar": 13.4
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/vegan-protein-waffles-gluten-free/",
+    "country": "Global",
+    "external_id": "minimalistbaker:vegan-protein-waffles-gluten-free",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

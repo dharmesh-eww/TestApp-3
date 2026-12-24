@@ -1,0 +1,212 @@
+{
+  "recipe_id": "rec_422",
+  "title": "Enfrijoladas - Tortillas in Black Bean Sauce",
+  "description": "Enfrijoladas are an easy, flavorful, and customizable recipe based on corn tortillas drenched in a spicy black bean sauce.",
+  "images": {
+    "banner": "images/rec_422_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1660",
+      "name": "15oz. cans black beans",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "drained",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1661",
+      "name": "chipotle peppers in adobo sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1662",
+      "name": "sweet onion",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "divided",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "garlic powder",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1663",
+      "name": "chicken or vegetable broth*",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_330",
+      "name": "corn tortillas",
+      "quantity": 12.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_219",
+      "name": "cilantro",
+      "quantity": 0.25,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_487",
+      "name": "cheese**",
+      "quantity": 4.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To make the black",
+      "description": "To make the black bean sauce, combine the drained black beans, chipotle peppers plus about 1 Tbsp of the adobo sauce, 1/4 of the sweet onion (diced), cumin, and garlic in a blender or food processor. Starting with one cup, add the broth as you blend until a smooth, thick sauce forms. Taste and adjust the salt as needed (this will depend on the salt content of the broth you use).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 350ºF. Heat the tortillas by either microwaving the stack for 30 seconds, toasting them in a skillet, or directly on a gas burner until lightly browned. Cover the stacked warmed tortillas with foil to retain the heat and steam.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Finely dice the rest",
+      "description": "Finely dice the rest of the sweet onion. Roughly chop the cilantro leaves, add them to the diced onion along with a pinch of salt, and stir to combine. Set the onion and cilantro mixture aside to marinate.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour a small amount",
+      "description": "Pour a small amount of the black bean sauce into a casserole dish and spread it around to cover the bottom. Pour more sauce into a wide shallow bowl or dish for dipping the tortillas.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "One by one, dip",
+      "description": "One by one, dip the tortillas in the black bean sauce until both sides are coated in the thick sauce. Sprinkle a little cheese and a little of the onion cilantro mixture over half of the tortilla, fold it closed, then fold in half once more to make a triangle. Place the dipped, filled, and folded tortillas in the prepared casserole dish. Be careful to only place a very small amount of filling in the tortillas to make them easier to fold. More filling will be placed on top after baking.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Once all the tortillas",
+      "description": "Once all the tortillas are dipped, filled, folded, and placed in the casserole dish, pour any remaining black bean sauce over top. Bake the tortillas in the preheated oven for about 15 minutes, or just until heated through. Top with the remaining cheese and onion cilantro mixture after baking, then serve.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 481.3,
+    "protein": 29.6,
+    "carbohydrates": 75.0,
+    "fat": 10.5,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1023.3,
+    "fiber": 18.6,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/enfrijoladas-tortillas-in-black-bean-sauce/",
+    "country": "United States",
+    "external_id": "budgetbytes:enfrijoladas-tortillas-in-black-bean-sauce",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

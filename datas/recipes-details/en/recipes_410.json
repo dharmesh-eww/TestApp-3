@@ -1,0 +1,266 @@
+{
+  "recipe_id": "rec_410",
+  "title": "Lal Math Bhaji (Tambdi Bhaji)",
+  "description": "Lal Math Bhaji is a simple dry preparation of red amaranth leaves, also called red spinach or tambdi bhaji, cooked with onion, garlic, green chilies and fresh coconut. It is an everyday side dish in many Goan homes. The leaves cook gently in their own moisture till tender. Vegan and gluten-free, it pairs well with roti, chapati or dal-rice.",
+  "images": {
+    "banner": "images/rec_410_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1398",
+      "name": "/4½ to 5 cups red amaranth leaves",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1399",
+      "name": "sized garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1400",
+      "name": "/50 grams or 1 medium-sized onion",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_371",
+      "name": "coconut",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1401",
+      "name": "or 2 green chilies )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_607",
+      "name": "turmeric powder",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1402",
+      "name": "to ⅓ cup water",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Pluck the amaranth leaves",
+      "description": "Pluck the amaranth leaves with the tender stems. Rinse them very well in water 4 to 5 times to remove any grit, then drain.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Chop the leaves finely",
+      "description": "Chop the leaves finely and keep aside. Also finely chop the onions, garlic and green chilies.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a pan or",
+      "description": "In a pan or kadai, heat the oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the chopped onions",
+      "description": "Add the chopped onions, green chilies and garlic.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Stir well and sauté",
+      "description": "Stir well and sauté till the onions have softened and become translucent.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Add the turmeric powder",
+      "description": "Add the turmeric powder and stir.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Then add the chopped",
+      "description": "Then add the chopped amaranth leaves.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Mix very well. add",
+      "description": "Mix very well. Add salt and stir again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Cover the pan or",
+      "description": "Cover the pan or kadai with a lid and let the amaranth leaves cook on a low heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Check at intervals. if",
+      "description": "Check at intervals. If the moisture has dried up or the leaves are sticking to the pan, add some water. Stir, cover the pan and continue to cook.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "When the amaranth leaves",
+      "description": "When the amaranth leaves are softened and cooked, add the grated coconut. It takes about 10 to 12 minutes on a low heat for the leaves to cook completely.",
+      "duration_seconds": 720,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Stir very well. cover",
+      "description": "Stir very well. Cover again and simmer on a low heat for 2 to 3 minutes.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Switch off the heat",
+      "description": "Switch off the heat. There should be no water in the dish. If there is any, simmer without the lid till it evaporates. Check the taste and add more salt if required.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Serve lal math bhaji",
+      "description": "Serve Lal Math Bhaji hot or warm as a side dish with dal-rice, chapatis or bread.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 138.0,
+    "protein": 1.0,
+    "carbohydrates": 7.0,
+    "fat": 12.0,
+    "saturated_fat": 4.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 541.0,
+    "fiber": 3.0,
+    "sugar": 3.0
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/tambdi-bhaji-recipe-red-amaranth-sabzi/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:lal-math-bhaji-tambdi-bhaji",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "recipe_id": "rec_404",
+  "title": "Charleston Chewies",
+  "description": "Charleston chewies are easy Southern bar cookies with a rich, buttery brown sugar flavor, crunchy pecans, and an irresistibly chewy texture.",
+  "images": {
+    "banner": "images/rec_404_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1308",
+      "name": "pecans",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "coarsely chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "melted and cooled slightly",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_1186",
+      "name": "light brown sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "spooned into measuring cup and leveled off",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1309",
+      "name": "Confectioners' sugar or flaky sea salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "for finishing )",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 350°F (175°C) and set an oven rack in the middle position. Line a 9-in (23-cm) square baking pan with a piece of parchment paper, leaving a 2-in (5-cm) overhang on two sides. You’ll have to create seams in the corners and along the edges of the pan to get it to stay put (you can always add a few dots of butter underneath if necessary). Spray the parchment with nonstick cooking spray.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Spread the pecans on",
+      "description": "Spread the pecans on a rimmed baking sheet and toast for 6 to 8 minutes, until fragrant and lightly browned. Transfer to a plate to cool so they don’t continue cooking.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In the bowl of",
+      "description": "In the bowl of an electric mixer fitted with the paddle attachment (or use a hand mixer with beaters), beat the melted butter, brown sugar, vanilla, and salt on medium speed until well combined, about 1 minute.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the eggs, one",
+      "description": "Add the eggs, one at a time, mixing well after each addition. Add the baking powder and mix until smooth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add the flour and",
+      "description": "Add the flour and mix on low speed until just combined. Stir in the toasted pecans.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Scrape the batter into",
+      "description": "Scrape the batter into the prepared pan and spread it evenly. Bake for about 35 minutes, until the top is set and lightly browned.",
+      "duration_seconds": 2100,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Transfer the pan to",
+      "description": "Transfer the pan to a wire rack and let cool completely. Using the parchment sling, lift the bars out of the pan and transfer to a cutting board.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Dust with confectioners’ sugar",
+      "description": "Dust with confectioners’ sugar or sprinkle lightly with flaky sea salt, if desired, and cut into squares.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 244.0,
+    "protein": 3.0,
+    "carbohydrates": 26.0,
+    "fat": 15.0,
+    "saturated_fat": 6.0,
+    "trans_fat": null,
+    "cholesterol": 43.0,
+    "sodium": 121.0,
+    "fiber": 1.0,
+    "sugar": 15.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/charleston-chewies.html",
+    "country": "Global",
+    "external_id": "onceuponachef:charleston-chewies",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

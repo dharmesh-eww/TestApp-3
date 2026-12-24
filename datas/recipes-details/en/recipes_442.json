@@ -1,0 +1,289 @@
+{
+  "recipe_id": "rec_442",
+  "title": "Balsamic Butternut, Kale and Cranberry Panzanella",
+  "description": "This winter panzanella salad features roasted butternut squash, kale, toasted croutons, cranberries and shallots tossed in homemade balsamic vinaigrette. Recipe yields 3 to 4 meal-sized salads.",
+  "images": {
+    "banner": "images/rec_442_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_129",
+      "name": "butternut squash",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "peeled and sliced into ¾-inch cubes",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2196",
+      "name": "Salt and freshly ground pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_2197",
+      "name": "loaf  crusty whole grain bread",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "sliced into 1-inch cubes",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_2198",
+      "name": "seeds",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "such as pepitas , sesame seeds and/or sunflower seeds",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2199",
+      "name": "plus 1 teaspoon balsamic vinegar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2200",
+      "name": "maple syrup or honey",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1081",
+      "name": "Freshly ground pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "to taste",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_2201",
+      "name": "bunch of Tuscan kale or regular curly kale",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "ribs removed and chopped into small, bite-sized pieces",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_2202",
+      "name": "grated Pecorino Romano or Parmesan cheese",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1195",
+      "name": "dried cranberries",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2203",
+      "name": "shallot",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "sliced super thin",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 420",
+      "description": "Preheat oven to 420 degrees Fahrenheit with racks in the upper third and lower third of the oven. Line two rimmed baking sheets with parchment paper for easier cleanup (I used one large half-sheet for the butternut and a smaller quarter-sheet for the croutons).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Roast the squash: on",
+      "description": "Roast the squash: On one of your lined baking sheets, toss the cubed butternut in enough olive oil to lightly coat all sides. Sprinkle with salt and pepper and arrange the butternut in a single layer. Roast on the lower third rack until the butternut is tender throughout and caramelized on the edges, about 35 to 40 minutes, tossing at the 20 minute mark when you add the croutons during step 4.",
+      "duration_seconds": 2400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Prepare the croutons: on",
+      "description": "Prepare the croutons: On your other baking sheet, combine the cubed bread with the seeds and salt. Drizzle on 2 tablespoons olive oil and toss to lightly coat the bread. Don’t worry about trying to get the seeds to stick to the bread, just try to make sure they’re lightly coated in oil. Arrange the mixture in a single layer so no croutons are on top of one another.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Once you have tossed",
+      "description": "Once you have tossed the butternut and placed it back on the lower rack, place the sheet of croutons on the upper rack. Toast the bread for 10 to 13 minutes, until the edges are golden. Remove the croutons from the oven and check the squash—it will probably need 5 to 10 more minutes before the edges are caramelized. Once the butternut is done, remove the pan from the oven and set it aside to cool.",
+      "duration_seconds": 780,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "To prepare the vinaigrette",
+      "description": "To prepare the vinaigrette: Whisk together all of the ingredients until emulsified.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "To prepare the kale",
+      "description": "To prepare the kale: Transfer the chopped kale to a big salad bowl. Sprinkle a small pinch of sea salt over the kale and massage the leaves with your hands by lightly scrunching big handfuls at a time, until the leaves are darker in color and fragrant, about 30 seconds.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Final assembly: add the",
+      "description": "Final assembly: Add the grated cheese, cranberries and shallot to the bowl. Drizzle enough dressing into the bowl to lightly coat the leaves (you might not need all of it), then toss to coat. Add the roasted butternut and croutons and gently toss to combine. Drizzle in extra dressing if the salad seems like it needs it. For best flavor, let the salad rest for 10 minutes before serving.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 511.0,
+    "protein": 11.8,
+    "carbohydrates": 43.6,
+    "fat": 35.3,
+    "saturated_fat": 7.6,
+    "trans_fat": 0.0,
+    "cholesterol": 14.5,
+    "sodium": 562.7,
+    "fiber": 5.8,
+    "sugar": 21.1
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/balsamic-butternut-kale-cranberry-panzanella/",
+    "country": "Global",
+    "external_id": "cookieandkate:balsamic-butternut-kale-and-cranberry-panzanella",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

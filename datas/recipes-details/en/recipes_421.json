@@ -1,0 +1,218 @@
+{
+  "recipe_id": "rec_421",
+  "title": "Cheese and Bacon Muffin Tin Hash Browns",
+  "description": "A great way to make hash browns for a crowd!",
+  "images": {
+    "banner": "images/rec_421_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1648",
+      "name": "/ 2 lb starchy potatoes )",
+      "quantity": 1.0,
+      "unit_id": "unit_kg",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1649",
+      "name": "grated cheese )",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1650",
+      "name": "bacon rashers",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.75,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name": "Pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "parsley )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 180c/350f",
+      "description": "Preheat oven to 180C/350F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat 1/2 tbsp of",
+      "description": "Heat 1/2 tbsp of olive oil in a pan over high heat. Add the bacon and sauté until crispy. Remove and drain on a paper towel.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Peel and grate the",
+      "description": "Peel and grate the potatoes and place in a colander. Rinse under cold water for a few seconds (to remove starch which helps make them fluffy inside and also stops the potatoes from browning).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Working a handful at",
+      "description": "Working a handful at a time, squeeze out the excess water and place into the bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add most of the",
+      "description": "Add most of the bacon (reserve some to garnish), 2 tbsp olive oil, salt, pepper and cheese. Mix well to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Spray a 12 hole",
+      "description": "Spray a 12 hole muffin tray with oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Place 1/3 cup (packed)",
+      "description": "Place 1/3 cup (packed) of the mixture into each hole. Pat down lightly with the back of a spoon.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Bake for 30 minutes",
+      "description": "Bake for 30 minutes until dark golden brown on top.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Let stand for a",
+      "description": "Let stand for a few minutes before turning out from the muffin tray.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Garnish with parsley and",
+      "description": "Garnish with parsley and remaining bacon, and serve immediately.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 104.0,
+    "serving_unit_id": "unit_g",
+    "calories": 167.0,
+    "protein": 6.2,
+    "carbohydrates": 13.3,
+    "fat": 10.1,
+    "saturated_fat": 3.5,
+    "trans_fat": null,
+    "cholesterol": 17.0,
+    "sodium": 365.0,
+    "fiber": 2.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/cheese-bacon-hash-brown-muffins/",
+    "country": "Global",
+    "external_id": "recipetineats:cheese-and-bacon-muffin-tin-hash-browns",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

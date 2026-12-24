@@ -1,0 +1,184 @@
+{
+  "recipe_id": "rec_437",
+  "title": "Rack of Lamb with Dijon & Panko Crust",
+  "description": "Who says elegance can't be easy? Rack of lamb is a dish worthy of special occasions, yet so quick and effortless, it's doable any night of the week!",
+  "images": {
+    "banner": "images/rec_437_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2048",
+      "name": "Two  \"frenched\" lamb rib racks  each",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "trimmed of fat and silver skin )",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "Freshly ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_2049",
+      "name": "+ 1 teaspoon olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2050",
+      "name": "panko",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_869",
+      "name": "dried thyme",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": ")",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 400°F (205°C) and set an oven rack in the middle position.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Sprinkle the lamb racks",
+      "description": "Sprinkle the lamb racks all over with 1 teaspoon salt and 1 teaspoon of pepper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Heat 2 tablespoons of",
+      "description": "Heat 2 tablespoons of the oil in a heavy ovenproof skillet (cast-iron or stainless-steel; see note) over high heat. With your exhaust fan on, sear the lamb for 4 minutes on each side, or until nicely browned. Don’t worry about searing the ends; they’ll brown in the oven. (The bones of the racks will hang over the edges of the skillet; that’s okay.)",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Meanwhile, in a small",
+      "description": "Meanwhile, in a small bowl, combine the panko with the remaining teaspoon of oil, the thyme, ¼ teaspoon salt, and a few grinds of black pepper. Toss until the panko is well coated with the oil and seasonings.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Using a spoon or",
+      "description": "Using a spoon or brush, spread the mustard all over the meat – you can do this right in the pan (after you’ve removed it from the heat), using tongs to maneuver the racks – then arrange the racks fat/meatier-side up in the skillet. Sprinkle the panko mixture over the mustard coating on the top and sides of the racks (don’t worry about the bottom sides), pressing with your hands to adhere.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Slide the pan into",
+      "description": "Slide the pan into the oven and roast for 15 to 18 minutes, or until a thermometer inserted into the center of one of the roasts registers between 135°F/57°C (medium) and 140°F/60°C (medium-well). Keep in mind that these temperatures account for the fact that the temperature will continue to rise several degrees while the meat rests. Transfer the racks to a cutting board, cover with foil to keep warm, and let rest for 10 minutes. Cut into single or double chops.",
+      "duration_seconds": 1080,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 1577.0,
+    "protein": 59.0,
+    "carbohydrates": 6.0,
+    "fat": 145.0,
+    "saturated_fat": 61.0,
+    "trans_fat": null,
+    "cholesterol": 302.0,
+    "sodium": 977.0,
+    "fiber": 1.0,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/rack-of-lamb-with-dijon-panko-crust.html",
+    "country": "Global",
+    "external_id": "onceuponachef:rack-of-lamb-with-dijon-panko-crust",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "recipe_id": "rec_443",
+  "title": "Arugula and Cremini Quiche with Gluten-Free Almond Meal Crust",
+  "description": "Arugula, Cremini mushrooms and goat cheese quiche in a gluten-free thyme and almond meal crust. A simple, gourmet recipe for breakfast, brunch or dinner!",
+  "images": {
+    "banner": "images/rec_443_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2325",
+      "name": "packed almond meal or almond flour",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "pressed or minced",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_2326",
+      "name": "minced fresh thyme or 1 teaspoon dried thyme",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1081",
+      "name": "freshly ground pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2327",
+      "name": "and 1 teaspoon water",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_779",
+      "name": "baby arugula",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "roughly chopped",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_2328",
+      "name": "½ cups cleaned and sliced Cremini mushrooms",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_2329",
+      "name": "Drizzle olive oil",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 6.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_019",
+      "name": "red pepper flakes",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2330",
+      "name": "goat cheese",
+      "quantity": 5.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "crumbled",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 400",
+      "description": "Preheat oven to 400 degrees Fahrenheit. Grease a 10-inch cast iron skillet or 9″ pie pan with olive oil or cooking spray. In a mixing bowl, stir together the almond meal, garlic, thyme, salt and pepper. Pour in the olive oil and water and stir until the mixture is thoroughly combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Press the dough into",
+      "description": "Press the dough into your prepared skillet/pan until it is evenly dispersed across the bottom and at least 1 ¼ inch up the sides. Bake until the crust is lightly golden and firm to the touch, about 15 to 20 minutes.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a large skillet",
+      "description": "In a large skillet over medium heat, warm enough olive oil to lightly coat the pan. Cook the mushrooms with a dash of salt, stirring often, until tender. Toss in the arugula and let it wilt, while stirring, about 30 seconds. Transfer the mixture to a plate to cool.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In a mixing bowl",
+      "description": "In a mixing bowl, whisk together the eggs, milk, salt and red pepper. Stir in the goat cheese and the slightly cooled mushroom and arugula mixture.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Once the crust is",
+      "description": "Once the crust is done baking, pour in the egg mixture and bake for 30 minutes, or until the center is firm to the touch and cooked through. Let the quiche cool for 5 to 10 minutes before slicing with a sharp knife. Serve immediately.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 458.0,
+    "protein": 19.8,
+    "carbohydrates": 10.7,
+    "fat": 37.6,
+    "saturated_fat": 8.2,
+    "trans_fat": 0.0,
+    "cholesterol": 196.9,
+    "sodium": 584.5,
+    "fiber": 4.6,
+    "sugar": 2.3
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/arugula-and-cremini-quiche-with-gluten-free-almond-meal-crust/",
+    "country": "Global",
+    "external_id": "cookieandkate:arugula-and-cremini-quiche-with-gluten-free-almond-meal-crust",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

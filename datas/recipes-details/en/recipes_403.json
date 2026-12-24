@@ -1,0 +1,220 @@
+{
+  "recipe_id": "rec_403",
+  "title": "1-Bowl Honey Almond Snack Cake (GF/DF)",
+  "description": "Light, fluffy honey almond cake that’s undetectably gluten-free, dairy-free, and naturally sweetened. Perfect for snacking and made in 1 bowl with just 10 ingredients!",
+  "images": {
+    "banner": "images/rec_403_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1291",
+      "name": "softened dairy-free butter",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_127",
+      "name": "honey",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs )",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1292",
+      "name": "dairy-free yogurt )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_390",
+      "name": "almond extract )",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1293",
+      "name": "½ cup MB 1:1 Gluten-Free Flour Blend",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1191",
+      "name": "almond flour )",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1294",
+      "name": "sliced almonds",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat your oven to",
+      "description": "Preheat your oven to 350 degrees F (176 C) and line an 8 x 4-inch loaf pan with parchment paper. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "To a medium mixing",
+      "description": "To a medium mixing bowl, add softened vegan butter and honey. Use a whisk to whip together fully. The mixture should look light and well combined. Next, add eggs and whisk again. Add dairy-free yogurt and almond extract and whisk thoroughly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add gluten-free flour blend",
+      "description": "Add gluten-free flour blend, almond flour, baking powder, and sea salt. Whisk together until just combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour the batter into",
+      "description": "Pour the batter into your prepared loaf pan and top with sliced almonds. Bake for 45-50 minutes or until a toothpick can be removed from the cake with just a few crumbs left behind.",
+      "duration_seconds": 2700,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Let cool for 10",
+      "description": "Let cool for 10 minutes, then gently remove from the pan and place on a wire rack to cool completely before slicing and serving. Serve at room temperature plain or with a drizzle of honey!",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Store leftovers lightly covered",
+      "description": "Store leftovers lightly covered at room temperature for up to 3-4 days. After cooling, it can also be sliced and frozen with parchment paper between slices to prevent sticking. Defrost from frozen by placing in the refrigerator overnight or at room temperature for a few hours.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 245.0,
+    "protein": 3.7,
+    "carbohydrates": 33.7,
+    "fat": 11.8,
+    "saturated_fat": 5.7,
+    "trans_fat": null,
+    "cholesterol": 31.0,
+    "sodium": 180.0,
+    "fiber": 1.7,
+    "sugar": 17.9
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/honey-almond-snack-cake/",
+    "country": "Global",
+    "external_id": "minimalistbaker:1-bowl-honey-almond-snack-cake-gf-df",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

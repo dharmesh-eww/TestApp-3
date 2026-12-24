@@ -1,0 +1,437 @@
+{
+  "recipe_id": "rec_420",
+  "title": "Eggless Christmas Cake (Fruit Cake)",
+  "description": "This Eggless Christmas Cake is a festive fruit cake made with rum-soaked dried fruits, nuts, candied orange peel and warm spices. It is made without eggs, using oil, plant-based milk and vinegar for a moist, tender crumb. You can easily make it alcohol-free by soaking the fruits in orange juice or apple juice.",
+  "images": {
+    "banner": "images/rec_420_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1605",
+      "name": "golden raisins",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1210",
+      "name": "black raisins",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_860",
+      "name": "cashews",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1606",
+      "name": "chopped candied orange peels",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_121",
+      "name": "dried apricots",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1212",
+      "name": "dates",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1215",
+      "name": "tutti frutti",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1607",
+      "name": "dried cherries",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1608",
+      "name": "rum",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1609",
+      "name": "/187 grams all-purpose flour",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1610",
+      "name": "/120 grams whole wheat flour",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1611",
+      "name": "/250 grams demerara sugar",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_1612",
+      "name": "plant-based milk",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "apple cider vinegar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_856",
+      "name": "inches cinnamon",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_829",
+      "name": "green cardamoms",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_030",
+      "name": "allspice",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1613",
+      "name": "grated nutmeg",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1614",
+      "name": "2 cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1024",
+      "name": "ginger powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Rinse the nuts and",
+      "description": "Rinse the nuts and dry fruits well and drain thoroughly. Finely chop them and take them in a bowl or a jar. Pour rum in the bowl or jar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cover and let the",
+      "description": "Cover and let the dry fruits soak for 12 or 24 hours or for 3 days. If you have used apple juice or orange juice to soak the dry fruits, then cover the bowl with an air-tight lid or cover tightly with cling film and keep in the refrigerator.If using any of these juices, adjust the sugar as needed or the fruit cake will become overly sweet.",
+      "duration_seconds": 86400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "After some hours or",
+      "description": "After some hours or every day stir or shake the bowl or jar, so that all the nuts and dry fruits get soaked properly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In a spice grinder",
+      "description": "In a spice grinder or dry grinder, grind the spices listed above under the heading \"For Ground Spice Mix\", except for ginger powder. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Grease an 8.5 to",
+      "description": "Grease an 8.5 to 9 inches round cake pan very well with oil. You can also line the cake pan with butter paper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 180 degrees Celsius (356 degrees Fahrenheit) for 20 minutes.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Sieve the flours, baking",
+      "description": "Sieve the flours, baking powder and the ground powdered spice mix. You can also add ginger powder at this step. Note that ginger powder is optional.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add the soaked dry",
+      "description": "Add the soaked dry fruits together with the leftover rum or apple juice/orange juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add the oil and",
+      "description": "Add the oil and demerara sugar or your choice of brown sugar or regular white sugar. Also add vanilla extract. Gently mix together the ingredients until just combined, making sure to not over-mix.If you have used orange juice or apple juice, add about ¾ to 1 cup of sugar or according to taste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "In a bowl or",
+      "description": "In a bowl or mug add the plant-based milk. Now add apple cider vinegar and stir gently.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add baking soda and",
+      "description": "Add baking soda and stir thoroughly. Add this frothing mixture to the cake batter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Stir and mix quickly",
+      "description": "Stir and mix quickly but evenly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Pour the batter in",
+      "description": "Pour the batter in the cake pan. Do not fill it to the top. If you have extra batter, bake it in a second small pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Shake the pan lightly",
+      "description": "Shake the pan lightly so that the cake batter is spread evenly throughout the whole pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Use a spatula to",
+      "description": "Use a spatula to even the top of the cake.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Bake the cake in",
+      "description": "Bake the cake in the preheated oven at 180 degrees Celsius (356 degrees Fahrenheit) for 50 to 60 minutes, or more or less depending on your type of oven.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "The eggless fruit cake",
+      "description": "The eggless fruit cake will have a lovely golden brown color. Test the doneness by inserting a toothpick into the center and it should come out clean.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Let the cake pan",
+      "description": "Let the cake pan cool completely on a wired rack or stand before flipping the cake out onto a plate.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 360.0,
+    "protein": 5.0,
+    "carbohydrates": 66.0,
+    "fat": 4.0,
+    "saturated_fat": 1.0,
+    "trans_fat": null,
+    "cholesterol": 2.0,
+    "sodium": 110.0,
+    "fiber": 3.0,
+    "sugar": 40.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/eggless-christmas-fruit-cake/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:eggless-christmas-cake-fruit-cake",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

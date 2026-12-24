@@ -1,0 +1,220 @@
+{
+  "recipe_id": "rec_419",
+  "title": "Jamie Oliver's Chicken in Milk {Seriously Delish}",
+  "description": "Though the ingredients list might seem odd, this is actually one of the best chicken dishes I have ever had. Possibly the best roast chicken I've ever had. It's incredibly easy to make and produces a very tender chicken with crispy skin on top. The braising liquid reduces to a fabulous sauce that has a hint of freshness from the lemon and muskiness from the sage and cinnamon. The whole cloves of garlic cook in the skin so they are soft and mushy (mild garlic flavour, much more sweet), perfect for popping out of the skin and eating with the chicken, or spread it on toast! The milk dissolves into bits of curd which remind me of bocconcini and taste like little bursts of creaminess.",
+  "images": {
+    "banner": "images/rec_419_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1602",
+      "name": "/ 1.5 - 1.8 kg whole chicken",
+      "quantity": 3.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "Black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_005",
+      "name": "cinnamon",
+      "quantity": 0.5,
+      "unit_id": "unit_stick",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1603",
+      "name": "loosely packed fresh sage leaves",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_006",
+      "name": "lemons )",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1604",
+      "name": "of garlic",
+      "quantity": 10.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk )",
+      "quantity": 2.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 190c/375f",
+      "description": "Preheat oven to 190C/375F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Wash the chicken under",
+      "description": "Wash the chicken under water and pat dry with paper towels.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Sprinkle over the salt",
+      "description": "Sprinkle over the salt and 5 grinds of black pepper and pat all over the chicken, concentrating on the top and sides.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat oil in a",
+      "description": "Heat oil in a heavy based pot over high heat. (Note 1)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Brown the chicken all",
+      "description": "Brown the chicken all over as best you can. I find the easiest way to do this (and minimising skin tearing) is with tongs stuck in the rear of the chicken and a wooden spoon to lift and leverage the chicken. Tilt the chicken as required to brown as much of the skin as you can. (Note 2)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "If you can manage",
+      "description": "If you can manage it (or if you have a helper), pour the excess fat out of the pot with the chicken still in it. If you can't, remove the chicken onto a plate, then drain the fat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Add the remaining ingredients",
+      "description": "Add the remaining ingredients into the pot (return the chicken to the pot if you removed it).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Bake covered for 40",
+      "description": "Bake covered for 40 minutes, then bake uncovered for 50 minutes (1.5 hrs in total).",
+      "duration_seconds": 18000,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Let stand for 5",
+      "description": "Let stand for 5 minutes or so before removing the chicken from the pot onto a serving plate. Serve the sauce on the side. I prefer not to strain it because I want the bits of curd and garlic on my chicken, as well as bits of sage.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 303.0,
+    "serving_unit_id": "unit_g",
+    "calories": 466.0,
+    "protein": 61.3,
+    "carbohydrates": 6.2,
+    "fat": 20.4,
+    "saturated_fat": 5.3,
+    "trans_fat": null,
+    "cholesterol": 183.0,
+    "sodium": 794.0,
+    "fiber": null,
+    "sugar": 4.8
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/jamie-olivers-chicken-milk-seriously-delish/",
+    "country": "Global",
+    "external_id": "recipetineats:jamie-oliver-s-chicken-in-milk-seriously-delish",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

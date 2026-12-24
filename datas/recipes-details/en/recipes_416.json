@@ -1,0 +1,484 @@
+{
+  "recipe_id": "rec_416",
+  "title": "Shukto Recipe",
+  "description": "Shukto is a traditional Bengali mixed vegetable dish with a creamy gravy, mild bitterness and a little sweetness. Made with bitter gourd, raw plantain, potatoes, brinjal, drumsticks and Bengali urad dal bori, it is flavored with mustard-poppy seed paste, panch phoron and roasted ground spices. Serve shukto with steamed rice at the beginning of a traditional Bengali meal.",
+  "images": {
+    "banner": "images/rec_416_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1525",
+      "name": "or 2 to 3 small-sized bitter gourds",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1526",
+      "name": "or 3 small-sized raw unripe plantains",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1527",
+      "name": "or 1 medium to large potato",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1528",
+      "name": "or 1 small-sized sweet potato",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1529",
+      "name": "sized brinjals",
+      "quantity": 3.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1530",
+      "name": "or 8 to 10 French beans",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1531",
+      "name": "or 2 drumsticks",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1532",
+      "name": "Bengali urad dal bori",
+      "quantity": 10.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_416",
+      "name": "poppy seeds",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1533",
+      "name": "yellow mustard seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1534",
+      "name": "or 2 inches ginger",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 2.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1535",
+      "name": "radhuni )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_162",
+      "name": "cumin seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_850",
+      "name": "fennel seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1536",
+      "name": "black mustard seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1275",
+      "name": "mustard oil",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1537",
+      "name": "Panch Phoron",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1538",
+      "name": "dried red chilies",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_1539",
+      "name": "tejpatta )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_854",
+      "name": "asafoetida",
+      "quantity": 2.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_809",
+      "name": "green chilies",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_459",
+      "name": "whole milk",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_226",
+      "name": "ghee",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Rinse all the vegetables",
+      "description": "Rinse all the vegetables. Lightly peel the plantains, drumsticks and the bitter gourd. Peel the potatoes and sweet potatoes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Chop the raw plantains",
+      "description": "Chop the raw plantains and bitter gourds into thick batons lengthwise, potatoes into wedges, French beans into 2 to 2½-inch pieces and drumsticks into 2½ to 3-inch pieces.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Cut the sweet potato",
+      "description": "Cut the sweet potato into thick batons or wedges. Cut each of the 3 small brinjals lengthwise into 4 pieces.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Keep the cut plantains",
+      "description": "Keep the cut plantains, brinjals, potato and sweet potato separately in water to prevent discoloration. Rub a little salt over the bitter gourd and rinse.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Grind the poppy seeds",
+      "description": "Grind the poppy seeds, yellow mustard seeds, ginger, salt and water to a fine paste. Keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Drain the brinjal, raw",
+      "description": "Drain the brinjal, raw plantain and rinsed bitter gourd well. Pat them dry with a clean kitchen towel before frying to prevent oil from spluttering.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Heat mustard oil in",
+      "description": "Heat mustard oil in a kadai or heavy-bottomed pan. Fry the brinjal until cooked and lightly golden. Sprinkle one to two pinches of salt while frying. Remove and keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Fry the raw plantain",
+      "description": "Fry the raw plantain pieces until cooked and lightly golden. Add one to two pinches of salt while frying. Remove and keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Fry the bengali bori",
+      "description": "Fry the Bengali bori until golden and crisp. Remove and keep aside. Add more oil if needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Fry the bitter gourd",
+      "description": "Fry the bitter gourd separately until cooked and lightly golden. Remove and keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add the potato and",
+      "description": "Add the potato and sweet potato to the remaining oil and sauté for 6 to 7 minutes.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Add the french beans",
+      "description": "Add the French beans and drumsticks and continue sautéing for 4 to 5 minutes. Remove and keep aside.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Meanwhile, dry roast the",
+      "description": "Meanwhile, dry roast the radhuni, cumin, fennel and black mustard seeds on low heat for about 3 to 4 minutes or until aromatic.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Coarsely crush the roasted",
+      "description": "Coarsely crush the roasted spices using a mortar and pestle or spice grinder. Keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add 1 tablespoon mustard",
+      "description": "Add 1 tablespoon mustard oil to the same pan if needed. Add the panch phoron and let it splutter. Add the dried red chilies, tej patta and asafoetida.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Fry for a few",
+      "description": "Fry for a few seconds on low heat until the red chilies change color. Ensure not to burn the spices.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Add the mustard-poppy seed",
+      "description": "Add the mustard-poppy seed paste and mix well. Add 3 to 4 tablespoons water to prevent sticking and cook for 1 to 2 minutes or until small specks of oil appear on the surface.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Add the sautéed potatoes",
+      "description": "Add the sautéed potatoes, sweet potatoes, drumsticks and French beans. Mix well. Pour in the water, add the green chilies and season carefully with salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 360.0,
+    "protein": 11.0,
+    "carbohydrates": 47.0,
+    "fat": 17.0,
+    "saturated_fat": 3.0,
+    "trans_fat": null,
+    "cholesterol": 5.0,
+    "sodium": 487.0,
+    "fiber": 13.0,
+    "sugar": 15.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/shukto/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:shukto-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

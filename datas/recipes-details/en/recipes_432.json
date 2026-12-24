@@ -1,0 +1,273 @@
+{
+  "recipe_id": "rec_432",
+  "title": "Garlic Butter Cauliflower Pasta with Pangritata",
+  "description": "A handful of humble ingredients transforms into an incredible easy midweek meal. The key step is emulsifying the pasta (step 7) which is when the oils in the pan react with the starch in the pasta to form a sticky, luscious sauce that coats every single strand of pasta. It's how proper Italian restaurants can make the most simple of pastas so incredible!",
+  "images": {
+    "banner": "images/rec_432_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_312",
+      "name": "bread )",
+      "quantity": 1.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1865",
+      "name": "Oil spray )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves )",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Mashed"
+    },
+    {
+      "ingredient_id": "ing_1866",
+      "name": "head of cauliflower  )",
+      "quantity": 0.5,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1867",
+      "name": "/ 250 g fettuccine )",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_926",
+      "name": "red onion",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_1868",
+      "name": "to 1 tsp red chili flakes",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1869",
+      "name": "Salt & pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_023",
+      "name": "Parmesan cheese",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "Fresh parsley )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Dice the bread into",
+      "description": "Dice the bread into small pieces - you want (at least!) 1/2 cup. Spray generously with oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat a large skillet",
+      "description": "Heat a large skillet over medium high heat. Add the bread crumbs and saute for about 2 minutes until golden brown. Remove from the skillet into a bowl and sprinkle with salt.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Return the skillet to",
+      "description": "Return the skillet to the stove. Melt the butter then add the oil. When hot, add the smashed garlic cloves and cook for 1 minute until fragrant.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the cauliflower. cook",
+      "description": "Add the cauliflower. Cook, stirring occasionally, for around 3 minutes, then add the red onion and sprinkle with salt and pepper. Continue cooking for another 5 minutes, until the cauliflower is beautiful golden brown but still a bit firm.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Remove the smashed garlic",
+      "description": "Remove the smashed garlic cloves.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Meanwhile, cook the pasta",
+      "description": "Meanwhile, cook the pasta in salted boiling water - 1 minute less than the recommended cooking time on the packet!",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Reserve 1/2 cup of",
+      "description": "RESERVE 1/2 cup of the pasta cooking water. Then drain the pasta or use tongs to transfer it directly to the skillet.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Pour the reserved pasta",
+      "description": "Pour the reserved pasta cooking water into the skillet along with the red chili flakes, a good pinch of salt and pepper. Gently toss the pasta for 1 to 2 minutes, until the water evaporates - you will be left with a luscious coating of sauce on each strand of pasta (this is called emulsification) and the cauliflower will finish cooking.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Remove from the stove",
+      "description": "Remove from the stove. Grate over zest of 1/2 the lemon and drizzle over about 2 tbsp of lemon juice. Toss quickly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Serve, sprinkled with pangrattato",
+      "description": "Serve, sprinkled with Pangrattato with freshly grated parmesan and parsley, if using.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 288.0,
+    "serving_unit_id": "unit_g",
+    "calories": 408.0,
+    "protein": 13.4,
+    "carbohydrates": 58.3,
+    "fat": 14.6,
+    "saturated_fat": 5.8,
+    "trans_fat": null,
+    "cholesterol": 81.0,
+    "sodium": 148.0,
+    "fiber": 4.7,
+    "sugar": 4.9
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/garlic-butter-cauliflower-pasta-with-pangritata/",
+    "country": "Global",
+    "external_id": "recipetineats:garlic-butter-cauliflower-pasta-with-pangritata",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

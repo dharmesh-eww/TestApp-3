@@ -1,0 +1,330 @@
+{
+  "recipe_id": "rec_408",
+  "title": "Red Wine Braised Short Ribs",
+  "description": "Deeply browned bone-in short ribs braised low and slow in reduced red wine, tomato paste, Worcestershire and herbs until fork-tender, with a glossy sauce finished with a splash of balsamic.",
+  "images": {
+    "banner": "images/rec_408_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1355",
+      "name": "bone-in beef short ribs",
+      "quantity": 4.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1236",
+      "name": "fine sea salt",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1028",
+      "name": "yellow onions",
+      "quantity": 2.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_060",
+      "name": "carrots",
+      "quantity": 3.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_1356",
+      "name": "celery ribs",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Mashed"
+    },
+    {
+      "ingredient_id": "ing_704",
+      "name": "tomato paste",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1357",
+      "name": "bottle dry red wine",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1358",
+      "name": "low-sodium beef stock",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_179",
+      "name": "Worcestershire sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1359",
+      "name": "fresh thyme sprigs",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1360",
+      "name": "fresh rosemary sprigs",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_033",
+      "name": "bay leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_036",
+      "name": "balsamic vinegar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1361",
+      "name": "cold unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1362",
+      "name": "chopped fresh parsley",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prep the ribs and",
+      "description": "Prep the ribs and oven. Heat the oven to 325°F with a rack in the lower third. Pat the short ribs very dry with paper towels. Season all sides evenly with 1½ teaspoons fine sea salt and the black pepper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Sear the ribs. heat",
+      "description": "Sear the ribs. Heat the olive oil in a large Dutch oven (6 to 8 quarts) over medium-high heat until shimmering. Working in 2 or 3 batches without crowding the pot, sear the ribs for approximately 3 to 4 minutes per meaty side, until deeply browned, allowing 20 to 30 minutes total. Reduce the heat if the browned bits begin to burn. Transfer the ribs to a plate. Pour off all but approximately 2 tablespoons of fat.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Sauté the vegetables. reduce",
+      "description": "Sauté the vegetables. Reduce the heat to medium. Add the onions, carrots, celery and remaining ½ teaspoon fine sea salt. Cook for 12 to 15 minutes, stirring occasionally, until softened and lightly golden. Add the garlic and cook for 1 minute more.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Toast the tomato paste",
+      "description": "Toast the tomato paste. Stir in the tomato paste and cook for 2 to 3 minutes, stirring frequently, until it darkens to a brick-red color.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Reduce the wine. pour",
+      "description": "Reduce the wine. Pour in the wine and scrape the bottom of the pot thoroughly to release the browned bits. Bring to a lively simmer and cook, uncovered, until reduced by approximately half, about 15 to 20 minutes.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Assemble the braise. stir",
+      "description": "Assemble the braise. Stir in 2 cups of beef stock and the Worcestershire sauce. Add the thyme, rosemary and bay leaves. Return the ribs and any accumulated juices to the pot, arranging them snugly in a single layer as much as possible. The liquid should reach halfway to three-quarters up the ribs; add a little more stock only if needed to reach this level, without fully submerging the ribs. Bring to a gentle simmer, then cover with a tight-fitting lid.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Braise in the oven",
+      "description": "Braise in the oven. Transfer to the oven and braise for about 3 hours, carefully turning the ribs about halfway through. Check the liquid level when turning and add a splash of stock if the pot is getting dry. The ribs are ready when a fork slides into the meat with very little resistance and the meat is pulling away from the bone. If they still feel firm at 3 hours, continue cooking and check every 20 to 30 minutes.",
+      "duration_seconds": 10800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Strain and remove the",
+      "description": "Strain and remove the fat. Carefully transfer the ribs to a baking dish and cover loosely with foil. Strain the braising liquid through a fine-mesh strainer into a heatproof bowl, pressing lightly on the vegetables to extract their juices, then discard the solids. Let the liquid settle for 5 to 10 minutes, then thoroughly skim the fat from the surface, or use a fat separator.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Finish the sauce. measure",
+      "description": "Finish the sauce. Measure the defatted braising liquid and add enough beef stock, if needed, to make about 2⅔ cups. Return the liquid to the pot and bring to a gentle simmer. Mix equal parts cornstarch and cold water until smooth, then stir the slurry into the sauce 1 teaspoon at a time. Allow the sauce to simmer briefly and thicken after each addition before adding more, stirring the slurry again before each addition. Stop when the sauce lightly coats the back of a spoon. Remove from the heat and stir in the balsamic vinegar. Taste and add more vinegar a few drops at a time if it needs brightness, along with additional fine sea salt and pepper if needed. Swirl in the cold butter until incorporated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Serve. return the ribs",
+      "description": "Serve. Return the ribs to the sauce and gently warm through over low heat. Sprinkle with the parsley and serve over creamy mashed potatoes, polenta or buttered egg noodles, generously spooned with sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "gimmesomeoven",
+    "platform": "gimmesomeoven",
+    "source": "https://www.gimmesomeoven.com/red-wine-braised-short-ribs/",
+    "country": "Global",
+    "external_id": "gimmesomeoven:red-wine-braised-short-ribs",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

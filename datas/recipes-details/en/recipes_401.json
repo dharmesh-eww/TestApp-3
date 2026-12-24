@@ -1,0 +1,240 @@
+{
+  "recipe_id": "rec_401",
+  "title": "Ham and Cheese Croissant Casserole",
+  "description": "This savory croissant breakfast casserole is made with buttery croissants, ham, sharp white cheddar, a Dijon egg custard and everything bagel seasoning, and can be assembled ahead for an easy brunch.",
+  "images": {
+    "banner": "images/rec_401_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1254",
+      "name": "day-old croissants )",
+      "quantity": 20.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1255",
+      "name": "ham",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1256",
+      "name": "sharp white cheddar cheese",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1161",
+      "name": "finely chopped fresh chives",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_1257",
+      "name": "everything bagel seasoning",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs",
+      "quantity": 8.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_459",
+      "name": "whole milk",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_022",
+      "name": "heavy cream",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1236",
+      "name": "fine sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prep the baking dish",
+      "description": "Prep the baking dish. Lightly grease a 9×13-inch baking dish with butter. If the croissants are fresh and soft, spread the torn pieces on a baking sheet and bake at 300°F for approximately 10 to 15 minutes, until lightly dried. Let cool.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Layer the casserole. arrange",
+      "description": "Layer the casserole. Arrange half of the croissant pieces in the baking dish. Scatter evenly with half of the ham and cheddar, then sprinkle on 2 tablespoons of the chives and 1 tablespoon everything bagel seasoning. Add the remaining croissants and ham, leaving some croissant edges exposed on top.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Mix the custard. in",
+      "description": "Mix the custard. In a large bowl, whisk together the eggs, milk, cream, Dijon, salt, pepper and the remaining chives until evenly combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Soak. slowly pour the",
+      "description": "Soak. Slowly pour the custard evenly over the casserole. Gently press the croissants down slightly to help them absorb the liquid. Cover and let the casserole rest for 30 minutes.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Prep the oven. heat",
+      "description": "Prep the oven. Heat oven to 350°F. Uncover the casserole and sprinkle the remaining cheddar evenly over the top, followed by the remaining everything bagel seasoning.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Bake. cover loosely with",
+      "description": "Bake. Cover loosely with foil and bake for 35 minutes. Uncover and continue baking for approximately 20 to 30 minutes, until the top is golden and the center is set with no liquid custard remaining. If the croissants or seasoning begin to brown too quickly, loosely cover again with foil.",
+      "duration_seconds": 2100,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Rest and serve. let",
+      "description": "Rest and serve. Let rest for 10 minutes. Sprinkle with additional fresh chives, slice and serve warm.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "gimmesomeoven",
+    "platform": "gimmesomeoven",
+    "source": "https://www.gimmesomeoven.com/ham-and-cheese-croissant-casserole/",
+    "country": "Global",
+    "external_id": "gimmesomeoven:ham-and-cheese-croissant-casserole",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

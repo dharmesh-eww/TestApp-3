@@ -1,0 +1,266 @@
+{
+  "recipe_id": "rec_433",
+  "title": "Teriyaki Meatballs Recipe",
+  "description": "My Turkey Teriyaki Meatballs are a crowd-favorite entree spooned over cooked rice or appetizer with toothpicks to serve. We swap ground turkey for a leaner meatball with all the same flavor and texture. The meatballs are moist and savory with an irresistibly sweet-savory, easy homemade Teriyaki sauce. This 30-minute meal will quickly become your family's go-to weeknight dinner and potluck dish.",
+  "images": {
+    "banner": "images/rec_433_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1882",
+      "name": "lean ground turkey",
+      "quantity": 16.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1883",
+      "name": "panko bread crumbs",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1136",
+      "name": "green onion",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_153",
+      "name": "egg",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1884",
+      "name": "freshly grated ginger or 1/4 tsp ground ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_080",
+      "name": "garlic clove",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_1236",
+      "name": "fine sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_591",
+      "name": "ground black pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1186",
+      "name": "light brown sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1885",
+      "name": "hoisin sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_080",
+      "name": "garlic clove",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_1886",
+      "name": "fresh ginger or 1/8 tsp ground ginger",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1887",
+      "name": "Sesame seeds and green onion for garnish",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat: line a 17x12",
+      "description": "Preheat: Line a 17x12 rimmed baking sheet with parchment or foil. Preheat oven to 400°F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Combine the meatball ingredients",
+      "description": "Combine the Meatball Ingredients: In a large bowl: ground turkey, bread crumbs, green onion, egg, fresh ginger, pressed garlic clove, sesame oil, salt and pepper. Use your hands or a spoon to mix just until combined. The mixture should feel moist. If it seems dry, add milk or water, 1 Tbsp at a time.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Roll and bake the",
+      "description": "Roll and Bake the Meatballs: Roll into 1 1/4\" to 1 1/2\" balls and bake at 400°F for 13-18 mins or until juices run clear or a meat thermometer reads 165°F. Meanwhile, make the sauce.",
+      "duration_seconds": 780,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Make the teriyaki sauce",
+      "description": "Make the Teriyaki Sauce: Simmer the sauce ingredients together in a small saucepan for 3-5 minutes, stirring frequently or until slightly thickened.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Toss with the sauce",
+      "description": "Toss with the Sauce: Transfer warm meatballs to a mixing bowl, drizzle with warm sauce, and toss to combine. Serve over rice, garnished with chives and sesame seeds if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 182.0,
+    "protein": 20.0,
+    "carbohydrates": 15.0,
+    "fat": 5.0,
+    "saturated_fat": 1.0,
+    "trans_fat": 0.0,
+    "cholesterol": 69.0,
+    "sodium": 428.0,
+    "fiber": 0.5,
+    "sugar": 11.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "natashaskitchen",
+    "platform": "natashaskitchen",
+    "source": "https://natashaskitchen.com/teriyaki-meatballs-recipe/",
+    "country": "Global",
+    "external_id": "natashaskitchen:teriyaki-meatballs-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "recipe_id": "rec_402",
+  "title": "Christmas Salad",
+  "description": "Recipe video above. The most festive Christmas Salad I've ever seen! Sweet juicy mango slices, pickled red onion, baby spinach, kale, goat cheese and toffee-crusted macadamia nuts. Just - WOW! Incredible flavour and textural combination, this one takes pride of place in the coveted Show-Off Salads collection.SERVES: 3 - 4 as a lunch, 8-10 as a side salad, and more as part of a larger banquet",
+  "images": {
+    "banner": "images/rec_402_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1258",
+      "name": "mangoes",
+      "quantity": 2.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_497",
+      "name": "pomegranate",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1259",
+      "name": "lightly packed cups  baby spinach )",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1260",
+      "name": "/3.5 oz goats cheese )",
+      "quantity": 100.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1261",
+      "name": "kale stems",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1262",
+      "name": "Pinch of salt and pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1263",
+      "name": "macadamia nuts",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_689",
+      "name": "white sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1264",
+      "name": "cooking salt / kosher salt",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "apple cider vinegar )",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "dijon mustard )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_127",
+      "name": "honey",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1264",
+      "name": "cooking salt / kosher salt )",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_926",
+      "name": "red onion",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "apple cider vinegar )",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1264",
+      "name": "cooking salt / kosher salt )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_689",
+      "name": "white sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Pickled onion: put everything",
+      "description": "Pickled onion: Put everything in bowl, leave 1 hr+. Marinated kale: Scrunch kale with oil, salt & pepper, set aside 30 min+. Toffee nuts: Stir over medium / medium high 5 - 7 min until candied, cool. Dressing: Shake in jar. Assemble layered, per directions below.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Quick pickled red onion",
+      "description": "Quick pickled red onion - Dissolve sugar and salt in the vinegar. Place ingredients in a bowl and mix. Set aside for 1 hour+ or until onion is softened (if in a rush, heat vinegar + make sure the onion is finely sliced = faster pickle ~30 min). Drain.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Marinated kale - place",
+      "description": "Marinated kale - Place kale in a bowl, drizzle with the olive oil, sprinkle with the salt and pepper. Use your hands to scrunch firmly for 20 seconds, then leave for 30 minutes. This will soften the kale leaves - much tastier than plain raw!",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Candied macadamia nuts -",
+      "description": "Candied macadamia nuts - Put the macadamia nuts (including all the dust / crumbs from chopping), butter, sugar and salt in a medium saucepan over medium high heat. Stir to combine, then leave for 5 to 7 minutes, stirring every now and then, until the sugar melts and coats the nuts (lower heat if you see sugar turning golden). Spread onto a piece of baking paper to cool, they will crisp up.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Dressing - shake ingredients",
+      "description": "Dressing - Shake ingredients well in a jar, ensuring there is no honey left on the bottom of the jar. (I find shaking effective, but you can whisk in a jug if you prefer).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Remove pomegranate seeds -",
+      "description": "Remove pomegranate seeds - Cut pomegranate in half. Over a bowl, turn cut face downwards in your hand, then use a wooden spoon to (very!) firmly smack the back of the pomegranate. The seeds will fly out through your fingers into the bowl. It's very satisfying!!! Keep smacking until all seeds are out. Pick out any white pith that fell out, then use seeds per recipe. (We only need 1/2 a pomegranate, use the other half for Christmas Baked Salmon or Pavlova!)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Slice mango (video helpful!)",
+      "description": "Slice mango (video helpful!) - Cut the cheeks off the mango. Stand it upright, pointy side up, then slice down either side of the large, flat seed, cutting as close to the seed as possible to remove the two fleshy cheeks. Using a large (preferably thin-edged) spoon to scoop the flesh out, then slice thinly (~3 - 5mm / 1/8 - 1/5\").",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Dress greens lightly -",
+      "description": "Dress greens lightly - Place kale, spinach leaves, 1 sliced mango cheek and 1/2 the red onion in a giant bowl. Drizzle with about 2/3 of the Dressing then toss very well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Layer half - pour",
+      "description": "Layer half - Pour half kale/spinach into a large serving bowl. Sprinkle/scatter with 1/3 EACH of macadamia, goats cheese (crumbled) and pomegranates.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Presentation layer - top",
+      "description": "Presentation layer - Top with remaining kale & spinach. Fan remaining mango out across surface, sprinkle with remaining goats cheese, macadamia nuts and pomegranate seeds. Drizzle over remaining dressing just before serving.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Serving - best served",
+      "description": "Serving - Best served freshly assembled but this salad will hold up much better than most because kale doesn't go as soggy once dressed, it's even good the next day!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 317.0,
+    "protein": 5.0,
+    "carbohydrates": 15.0,
+    "fat": 28.0,
+    "saturated_fat": 7.0,
+    "trans_fat": 0.1,
+    "cholesterol": 11.0,
+    "sodium": 545.0,
+    "fiber": 3.0,
+    "sugar": 12.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "recipetineats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/christmas-salad-mango-salad/",
+    "country": "Global",
+    "external_id": "recipetineats:christmas-salad",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

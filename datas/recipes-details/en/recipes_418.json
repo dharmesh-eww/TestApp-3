@@ -1,0 +1,304 @@
+{
+  "recipe_id": "rec_418",
+  "title": "Crispy Tofu & Eggplant Lettuce Wraps",
+  "description": "Crispy tofu and eggplant lettuce wraps with fresh veggies, herbs, and a savory sesame sauce. The ULTIMATE flavorful appetizer or light summer meal with just 10 ingredients required!",
+  "images": {
+    "banner": "images/rec_418_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1129",
+      "name": "extra-firm tofu*",
+      "quantity": 7.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "drained, pressed, crumbled into 1/2-inch or smaller pieces",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1584",
+      "name": "½ Tbsp low sodium tamari",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1585",
+      "name": "½ Tbsp avocado  oil",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1586",
+      "name": "sriracha",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_514",
+      "name": "lime juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1587",
+      "name": "eggplant",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "cut into 1/2-3/4-inch cubes )",
+      "preparation": "Cubed"
+    },
+    {
+      "ingredient_id": "ing_1588",
+      "name": "reserved marinade )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1589",
+      "name": "½ Tbsp tahini",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_514",
+      "name": "lime juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1590",
+      "name": "Large lettuce leaves )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1591",
+      "name": "sliced veggies",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": true,
+      "notes": "cut into matchsticks )",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_1592",
+      "name": "Fresh cilantro and/or Thai basil",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "finely chopped )",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "Green onions",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "thinly sliced )",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Begin by pressing tofu",
+      "description": "Begin by pressing tofu: Either wrap in a clean towel and set something heavy on top, or use a tofu press. Press for a total of ~20 minutes.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 425 degrees F (218 C) and line a large baking sheet with parchment paper (use more baking sheets if increasing the default number of servings).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a small bowl",
+      "description": "In a small bowl, whisk together the tamari, avocado (or olive) oil, toasted sesame oil, maple syrup, sriracha (or chili garlic sauce), and lime juice. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Cut the eggplant into",
+      "description": "Cut the eggplant into 1/2-3/4-inch cubes and add to one side of the baking sheet. If it fills more than two-thirds of the baking sheet, use less eggplant or more baking sheets to avoid overcrowding the pan (space allows for crispiness/caramelization!). We found ~4 cups (330 g) cubed eggplant fit well on 2/3 of a standard-size baking sheet.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Crumble the tofu into",
+      "description": "Crumble the tofu into pieces less than 1/2-inch in size and arrange them on the other side of the baking sheet. Give the sauce another stir and pour 1/4 cup of sauce (60 ml // adjust if altering the default number of servings) over the tofu and eggplant and toss to evenly coat. Set aside. Reserve the remaining sauce for later (there should be ~3 tablespoons, unless adjusting the default number of servings).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Place the eggplant and",
+      "description": "Place the eggplant and tofu into the preheated oven and bake for 25-35 minutes, tossing halfway through, until crispy on the edges.",
+      "duration_seconds": 1500,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Meanwhile, prepare the dipping",
+      "description": "Meanwhile, prepare the dipping sauce by adding tahini, lime juice, and maple syrup to the reserved sauce from above. It should be thick but pourable. Taste and adjust as needed, adding more lime juice for brightness, maple syrup for sweetness, tahini for a thicker sauce, or a little water to thin.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Wash and dry lettuce",
+      "description": "Wash and dry lettuce leaves and chop any desired veggies and herbs (all optional) — we like carrots, cucumber, cilantro, and green onion.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "To serve, add tofu",
+      "description": "To serve, add tofu and eggplant to lettuce leaves. Top with veggies and herbs of choice and serve with tahini sauce on the top.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Leftovers keep stored separately",
+      "description": "Leftovers keep stored separately in the refrigerator for up to 2-3 days. Reheat tofu and eggplant in the microwave or in a skillet over medium heat. Not freezer friendly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 229.0,
+    "protein": 9.2,
+    "carbohydrates": 17.1,
+    "fat": 14.7,
+    "saturated_fat": 2.1,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 562.0,
+    "fiber": 5.9,
+    "sugar": 10.4
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/crispy-baked-tofu-eggplant-lettuce-wraps/",
+    "country": "Global",
+    "external_id": "minimalistbaker:crispy-tofu-eggplant-lettuce-wraps",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

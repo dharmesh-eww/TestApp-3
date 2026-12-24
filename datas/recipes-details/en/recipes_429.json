@@ -1,0 +1,163 @@
+{
+  "recipe_id": "rec_429",
+  "title": "Chipotle Hummus Sandwich with Smoky Tempeh Bacon",
+  "description": "A quick and easy sandwich with spicy chipotle hummus, smoky tempeh bacon, and fresh veggies. Plant-based, fiber- and protein-packed, and just 7 ingredients and 15 minutes required!",
+  "images": {
+    "banner": "images/rec_429_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/af9m3gP7Sy4?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/af9m3gP7Sy4/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1792",
+      "name": "chipotle hummus )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1793",
+      "name": "tempeh bacon",
+      "quantity": 3.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1794",
+      "name": "sandwich bread of choice",
+      "quantity": 2.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1795",
+      "name": "fresh cucumber",
+      "quantity": 6.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1796",
+      "name": "fresh tomato",
+      "quantity": 1.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1797",
+      "name": "ripe avocado",
+      "quantity": 3.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1798",
+      "name": "alfalfa sprouts )",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "If using homemade chipotle",
+      "description": "If using homemade chipotle hummus and tempeh bacon, prepare them first. They can be made up to 3-4 days in advance. Otherwise, use store-bought tempeh bacon and cook according to package instructions.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Toast bread (if desired)",
+      "description": "Toast bread (if desired) and slice the sandwich toppings (cucumber, tomato, avocado).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Assemble sandwich by spreading",
+      "description": "Assemble sandwich by spreading chipotle hummus on one slice of bread, then layer (in this order) cucumber, tempeh bacon, sprouts, tomato, avocado, and remaining slice of bread. Enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Best when fresh, but",
+      "description": "Best when fresh, but the hummus and tempeh bacon will keep stored separately for 3-4 days if you want to prep them ahead and assemble sandwiches when ready for quick weekday lunches!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 560.0,
+    "protein": 25.5,
+    "carbohydrates": 69.2,
+    "fat": 24.9,
+    "saturated_fat": 3.2,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1185.0,
+    "fiber": 19.7,
+    "sugar": 18.2
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/chipotle-hummus-sandwich-with-smoky-tempeh-bacon/",
+    "country": "Global",
+    "external_id": "minimalistbaker:chipotle-hummus-sandwich-with-smoky-tempeh-bacon",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

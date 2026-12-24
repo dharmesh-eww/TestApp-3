@@ -3928,6 +3928,1309 @@
       "total_minutes": 45,
       "servings": 6,
       "details_file": "recipes-details/en/recipes_400.json"
+    },
+    {
+      "id": "rec_401",
+      "slug": "ham-and-cheese-croissant-casserole",
+      "title": "Ham and Cheese Croissant Casserole",
+      "short_description": "This savory croissant breakfast casserole is made with buttery croissants, ham, sharp white cheddar, a Dijon egg custard and everything bagel seasoning, and...",
+      "image": "images/rec_401_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 65,
+      "total_minutes": 125,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_401.json"
+    },
+    {
+      "id": "rec_402",
+      "slug": "christmas-salad",
+      "title": "Christmas Salad",
+      "short_description": "Recipe video above. The most festive Christmas Salad I've ever seen! Sweet juicy mango slices, pickled red onion, baby spinach, kale, goat cheese and toffee-...",
+      "image": "images/rec_402_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 7,
+      "total_minutes": 87,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_402.json"
+    },
+    {
+      "id": "rec_403",
+      "slug": "1-bowl-honey-almond-snack-cake-gf-df",
+      "title": "1-Bowl Honey Almond Snack Cake (GF/DF)",
+      "short_description": "Light, fluffy honey almond cake that’s undetectably gluten-free, dairy-free, and naturally sweetened. Perfect for snacking and made in 1 bowl with just 10 in...",
+      "image": "images/rec_403_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 45,
+      "total_minutes": 55,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_403.json"
+    },
+    {
+      "id": "rec_404",
+      "slug": "charleston-chewies",
+      "title": "Charleston Chewies",
+      "short_description": "Charleston chewies are easy Southern bar cookies with a rich, buttery brown sugar flavor, crunchy pecans, and an irresistibly chewy texture.",
+      "image": "images/rec_404_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 55,
+      "servings": 16,
+      "details_file": "recipes-details/en/recipes_404.json"
+    },
+    {
+      "id": "rec_405",
+      "slug": "chewy-snickerdoodles",
+      "title": "Chewy Snickerdoodles",
+      "short_description": "These chewy snickerdoodles are buttery and soft in the center, with a generous cinnamon-sugar coating.",
+      "image": "images/rec_405_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 115,
+      "servings": 30,
+      "details_file": "recipes-details/en/recipes_405.json"
+    },
+    {
+      "id": "rec_406",
+      "slug": "jb-s-crispy-cheese-balls",
+      "title": "JB's Crispy Cheese Balls",
+      "short_description": "Recipe video above. These are crispy fried cheese balls that JB served at a party we recently hosted which were incredibly popular! They taste like cheesy ar...",
+      "image": "images/rec_406_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 4,
+      "total_minutes": 44,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_406.json"
+    },
+    {
+      "id": "rec_407",
+      "slug": "cheese-scones",
+      "title": "Cheese Scones",
+      "short_description": "This cheese scone recipe features cheddar cheese and optional green onions for an extra-savory note. They're delicious, easy to make and taste even better th...",
+      "image": "images/rec_407_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_407.json"
+    },
+    {
+      "id": "rec_408",
+      "slug": "red-wine-braised-short-ribs",
+      "title": "Red Wine Braised Short Ribs",
+      "short_description": "Deeply browned bone-in short ribs braised low and slow in reduced red wine, tomato paste, Worcestershire and herbs until fork-tender, with a glossy sauce fin...",
+      "image": "images/rec_408_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 25,
+      "cook_minutes": 240,
+      "total_minutes": 275,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_408.json"
+    },
+    {
+      "id": "rec_409",
+      "slug": "whipped-brie",
+      "title": "Whipped Brie",
+      "short_description": "This creamy whipped Brie is topped with hot honey, fresh thyme, lemon zest and black pepper. Serve with crostini, crackers or sliced apples for an easy appet...",
+      "image": "images/rec_409_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_409.json"
+    },
+    {
+      "id": "rec_410",
+      "slug": "lal-math-bhaji-tambdi-bhaji",
+      "title": "Lal Math Bhaji (Tambdi Bhaji)",
+      "short_description": "Lal Math Bhaji is a simple dry preparation of red amaranth leaves, also called red spinach or tambdi bhaji, cooked with onion, garlic, green chilies and fres...",
+      "image": "images/rec_410_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 3,
+      "details_file": "recipes-details/en/recipes_410.json"
+    },
+    {
+      "id": "rec_411",
+      "slug": "crustless-quiche",
+      "title": "Crustless Quiche",
+      "short_description": "This crustless quiche recipe offers the tender texture that you love in a regular quiche. It's an easy, healthy, high-protein egg dish! This spinach, onion a...",
+      "image": "images/rec_411_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_breakfast",
+        "tag_healthy",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_411.json"
+    },
+    {
+      "id": "rec_412",
+      "slug": "vegan-caesar-dressing",
+      "title": "Vegan Caesar Dressing",
+      "short_description": "This tahini-based Caesar dressing is deliciously smooth and tangy. If you need an egg-free or dairy-free Caesar dressing recipe, this is the one! Serve it ov...",
+      "image": "images/rec_412_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_healthy",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 0,
+      "total_minutes": 5,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_412.json"
+    },
+    {
+      "id": "rec_413",
+      "slug": "perfect-roasted-red-potatoes",
+      "title": "Perfect Roasted Red Potatoes",
+      "short_description": "These roasted red potatoes might be the perfect side dish. They're wonderfully golden and tender, and perfectly seasoned. Recipe yields 4 generous side servi...",
+      "image": "images/rec_413_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_413.json"
+    },
+    {
+      "id": "rec_414",
+      "slug": "king-ranch-casserole",
+      "title": "King Ranch Casserole",
+      "short_description": "King Ranch Chicken Casserole layers tender chicken, corn tortillas, and peppers with a creamy taco-seasoned sauce and melted cheese. This easy oven-baked din...",
+      "image": "images/rec_414_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 5,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_414.json"
+    },
+    {
+      "id": "rec_415",
+      "slug": "speculoos-cookies",
+      "title": "Speculoos Cookies",
+      "short_description": "These homemade speculoos cookies are thin, crisp, and warmly spiced. Dark brown sugar gives them that deep, caramelized flavor you know and love from store-b...",
+      "image": "images/rec_415_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 150,
+      "cook_minutes": 15,
+      "total_minutes": 165,
+      "servings": 40,
+      "details_file": "recipes-details/en/recipes_415.json"
+    },
+    {
+      "id": "rec_416",
+      "slug": "shukto-recipe",
+      "title": "Shukto Recipe",
+      "short_description": "Shukto is a traditional Bengali mixed vegetable dish with a creamy gravy, mild bitterness and a little sweetness. Made with bitter gourd, raw plantain, potat...",
+      "image": "images/rec_416_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 65,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_416.json"
+    },
+    {
+      "id": "rec_417",
+      "slug": "apple-cranberry-oat-crumble",
+      "title": "Apple Cranberry Oat Crumble",
+      "short_description": "This rustic apple cranberry crumble boasts a buttery, crunchy crumb topping.",
+      "image": "images/rec_417_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 60,
+      "total_minutes": 90,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_417.json"
+    },
+    {
+      "id": "rec_418",
+      "slug": "crispy-tofu-eggplant-lettuce-wraps",
+      "title": "Crispy Tofu & Eggplant Lettuce Wraps",
+      "short_description": "Crispy tofu and eggplant lettuce wraps with fresh veggies, herbs, and a savory sesame sauce. The ULTIMATE flavorful appetizer or light summer meal with just...",
+      "image": "images/rec_418_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 35,
+      "cook_minutes": 30,
+      "total_minutes": 65,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_418.json"
+    },
+    {
+      "id": "rec_419",
+      "slug": "jamie-oliver-s-chicken-in-milk-seriously-delish",
+      "title": "Jamie Oliver's Chicken in Milk {Seriously Delish}",
+      "short_description": "Though the ingredients list might seem odd, this is actually one of the best chicken dishes I have ever had. Possibly the best roast chicken I've ever had. I...",
+      "image": "images/rec_419_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 5,
+      "cook_minutes": 100,
+      "total_minutes": 105,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_419.json"
+    },
+    {
+      "id": "rec_420",
+      "slug": "eggless-christmas-cake-fruit-cake",
+      "title": "Eggless Christmas Cake (Fruit Cake)",
+      "short_description": "This Eggless Christmas Cake is a festive fruit cake made with rum-soaked dried fruits, nuts, candied orange peel and warm spices. It is made without eggs, us...",
+      "image": "images/rec_420_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 1455,
+      "cook_minutes": 50,
+      "total_minutes": 1505,
+      "servings": 1,
+      "details_file": "recipes-details/en/recipes_420.json"
+    },
+    {
+      "id": "rec_421",
+      "slug": "cheese-and-bacon-muffin-tin-hash-browns",
+      "title": "Cheese and Bacon Muffin Tin Hash Browns",
+      "short_description": "A great way to make hash browns for a crowd!",
+      "image": "images/rec_421_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_421.json"
+    },
+    {
+      "id": "rec_422",
+      "slug": "enfrijoladas-tortillas-in-black-bean-sauce",
+      "title": "Enfrijoladas - Tortillas in Black Bean Sauce",
+      "short_description": "Enfrijoladas are an easy, flavorful, and customizable recipe based on corn tortillas drenched in a spicy black bean sauce.",
+      "image": "images/rec_422_banner.jpg",
+      "category_ids": [
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_beans",
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_422.json"
+    },
+    {
+      "id": "rec_423",
+      "slug": "gluten-free-nutter-butters-vegan",
+      "title": "Gluten-Free Nutter Butters (Vegan)",
+      "short_description": "Vegan, gluten-free, naturally sweetened NUTTER BUTTERS! Just 8 ingredients required to make this classic, peanut buttery treat!",
+      "image": "images/rec_423_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 30,
+      "cook_minutes": 10,
+      "total_minutes": 40,
+      "servings": 20,
+      "details_file": "recipes-details/en/recipes_423.json"
+    },
+    {
+      "id": "rec_424",
+      "slug": "blobbs",
+      "title": "Blobbs",
+      "short_description": "Made famous by Ina Pinkney, Blobbs are mounded cookies/brownies packed with pecans, walnuts, and two kinds of chocolate.",
+      "image": "images/rec_424_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "servings": 26,
+      "details_file": "recipes-details/en/recipes_424.json"
+    },
+    {
+      "id": "rec_425",
+      "slug": "vegan-protein-waffles-gluten-free",
+      "title": "Vegan Protein Waffles (Gluten-Free)",
+      "short_description": "Crispy, FLUFFY, vegan protein waffles that are gluten-free and naturally sweetened. Just 1 bowl and 15 minutes required!",
+      "image": "images/rec_425_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "total_minutes": 15,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_425.json"
+    },
+    {
+      "id": "rec_426",
+      "slug": "honey-sriracha-chicken-skewers",
+      "title": "Honey Sriracha Chicken Skewers",
+      "short_description": "Spice Level: MediumJust 5 ingredients is all you need to make a marinade that doubles as a fantastic glaze for these skewers! Just 20 minutes of marinating t...",
+      "image": "images/rec_426_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_426.json"
+    },
+    {
+      "id": "rec_427",
+      "slug": "southwest-shredded-beef",
+      "title": "Southwest Shredded Beef",
+      "short_description": "Use your slow cooker to slowly tenderize beef with a flavorful mixture of herbs, spices, tomato, and broth. Perfect for tacos, burritos, and more.",
+      "image": "images/rec_427_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 240,
+      "total_minutes": 255,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_427.json"
+    },
+    {
+      "id": "rec_428",
+      "slug": "roasted-poblano-and-sweet-potato-salad",
+      "title": "Roasted Poblano and Sweet Potato Salad",
+      "short_description": "This Roasted Poblano and Sweet Potato Salad is hearty and flavorful. Flavor, texture, and color make this salad as beautiful as it is delicious!",
+      "image": "images/rec_428_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_desserts",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 5,
+      "cook_minutes": 45,
+      "total_minutes": 50,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_428.json"
+    },
+    {
+      "id": "rec_429",
+      "slug": "chipotle-hummus-sandwich-with-smoky-tempeh-bacon",
+      "title": "Chipotle Hummus Sandwich with Smoky Tempeh Bacon",
+      "short_description": "A quick and easy sandwich with spicy chipotle hummus, smoky tempeh bacon, and fresh veggies. Plant-based, fiber- and protein-packed, and just 7 ingredients a...",
+      "image": "images/rec_429_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 5,
+      "total_minutes": 15,
+      "servings": 1,
+      "details_file": "recipes-details/en/recipes_429.json"
+    },
+    {
+      "id": "rec_430",
+      "slug": "russian-carrot-salad-with-coriander",
+      "title": "Russian Carrot Salad with Coriander",
+      "short_description": "Authentic Global dish made with med/large carrots, white vinegar, garlic clove, coriander seeds.",
+      "image": "images/rec_430_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 5,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_430.json"
+    },
+    {
+      "id": "rec_431",
+      "slug": "grilled-chimichurri-chicken-avocado-salad",
+      "title": "Grilled Chimichurri Chicken Avocado Salad",
+      "short_description": "Grilled Chimichurri Chicken Avocado Salad is another meal in a salad! Using authentic chimichurri as a dressing that doubles as a marinade keeps all of the i...",
+      "image": "images/rec_431_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_431.json"
+    },
+    {
+      "id": "rec_432",
+      "slug": "garlic-butter-cauliflower-pasta-with-pangritata",
+      "title": "Garlic Butter Cauliflower Pasta with Pangritata",
+      "short_description": "A handful of humble ingredients transforms into an incredible easy midweek meal. The key step is emulsifying the pasta (step 7) which is when the oils in the...",
+      "image": "images/rec_432_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 3,
+      "details_file": "recipes-details/en/recipes_432.json"
+    },
+    {
+      "id": "rec_433",
+      "slug": "teriyaki-meatballs-recipe",
+      "title": "Teriyaki Meatballs Recipe",
+      "short_description": "My Turkey Teriyaki Meatballs are a crowd-favorite entree spooned over cooked rice or appetizer with toothpicks to serve. We swap ground turkey for a leaner m...",
+      "image": "images/rec_433_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_433.json"
+    },
+    {
+      "id": "rec_434",
+      "slug": "teriyaki-glazed-chicken-salad",
+      "title": "Teriyaki Glazed Chicken Salad",
+      "short_description": "Teriyaki Glazed Chicken Salad complete with avocado, cucumbers, carrots and thin strips of seaweed for real sushi lovers! Drizzled with an easy teriyaki dres...",
+      "image": "images/rec_434_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_434.json"
+    },
+    {
+      "id": "rec_435",
+      "slug": "apple-milkshake-apple-shake",
+      "title": "Apple Milkshake | Apple Shake",
+      "short_description": "Apple Milkshake, also called Apple Shake, is a creamy drink made by blending sweet apples with almond milk. You can also use light coconut milk, soy milk, ca...",
+      "image": "images/rec_435_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 0,
+      "total_minutes": 15,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_435.json"
+    },
+    {
+      "id": "rec_436",
+      "slug": "tomato-spinach-one-pot-pasta",
+      "title": "Tomato Spinach One Pot Pasta",
+      "short_description": "All the ingredients for this Tomato Spinach One Pot Pasta cook together to make an incredibly fast, flavorful, and easy weeknight meal.",
+      "image": "images/rec_436_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_436.json"
+    },
+    {
+      "id": "rec_437",
+      "slug": "rack-of-lamb-with-dijon-panko-crust",
+      "title": "Rack of Lamb with Dijon & Panko Crust",
+      "short_description": "Who says elegance can't be easy? Rack of lamb is a dish worthy of special occasions, yet so quick and effortless, it's doable any night of the week!",
+      "image": "images/rec_437_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_437.json"
+    },
+    {
+      "id": "rec_438",
+      "slug": "hoisin-tofu-lettuce-cups",
+      "title": "Hoisin Tofu Lettuce Cups",
+      "short_description": "Skip the meat and make these light and fresh Hoisin Tofu Lettuce Cups for a fast and easy vegetarian weeknight dinner.",
+      "image": "images/rec_438_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_dinner",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 45,
+      "cook_minutes": 10,
+      "total_minutes": 55,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_438.json"
+    },
+    {
+      "id": "rec_439",
+      "slug": "spinach-white-bean-enchiladas",
+      "title": "Spinach White Bean Enchiladas",
+      "short_description": "White beans make an inexpensive and fiber filled alternative to chicken in these creamy Spinach White Spinach White Bean Enchiladas.",
+      "image": "images/rec_439_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 65,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_439.json"
+    },
+    {
+      "id": "rec_440",
+      "slug": "pineapple-fried-rice",
+      "title": "Pineapple Fried Rice",
+      "short_description": "Here's an easy and yummy lunch idea: pineapple fried rice. It is a great way to put some sparkle in your leftover rice. I'm a big fan of fried rice. Cooking...",
+      "image": "images/rec_440_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 12,
+      "cook_minutes": 8,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_440.json"
+    },
+    {
+      "id": "rec_441",
+      "slug": "cinnamon-maple-whiskey-sour",
+      "title": "Cinnamon Maple Whiskey Sour",
+      "short_description": "Meet the best whiskey sour recipe—it's full of bourbon and fresh lemon, sweetened with maple syrup and includes a hint of cinnamon (spice is optional). Feel...",
+      "image": "images/rec_441_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 0,
+      "total_minutes": 5,
+      "servings": 1,
+      "details_file": "recipes-details/en/recipes_441.json"
+    },
+    {
+      "id": "rec_442",
+      "slug": "balsamic-butternut-kale-and-cranberry-panzanella",
+      "title": "Balsamic Butternut, Kale and Cranberry Panzanella",
+      "short_description": "This winter panzanella salad features roasted butternut squash, kale, toasted croutons, cranberries and shallots tossed in homemade balsamic vinaigrette. Rec...",
+      "image": "images/rec_442_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_442.json"
+    },
+    {
+      "id": "rec_443",
+      "slug": "arugula-and-cremini-quiche-with-gluten-free-almond-meal-crust",
+      "title": "Arugula and Cremini Quiche with Gluten-Free Almond Meal Crust",
+      "short_description": "Arugula, Cremini mushrooms and goat cheese quiche in a gluten-free thyme and almond meal crust. A simple, gourmet recipe for breakfast, brunch or dinner!",
+      "image": "images/rec_443_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 55,
+      "total_minutes": 75,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_443.json"
+    },
+    {
+      "id": "rec_444",
+      "slug": "homemade-wor-won-ton-soup",
+      "title": "Homemade Wor Won Ton Soup",
+      "short_description": "A flavorful soup filled with vegetables, wontons and shrimp.",
+      "image": "images/rec_444_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 45,
+      "cook_minutes": 15,
+      "total_minutes": 60,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_444.json"
+    },
+    {
+      "id": "rec_445",
+      "slug": "honey-lemon-garlic-chicken",
+      "title": "Honey Lemon Garlic Chicken",
+      "short_description": "Juicy Honey Lemon Garlic Chicken with a crispy skin and a sweet, sticky sauce with ingredients you have in your kitchen cupboard! Pan fried first to get that...",
+      "image": "images/rec_445_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 50,
+      "total_minutes": 60,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_445.json"
+    },
+    {
+      "id": "rec_446",
+      "slug": "kaiserschmarrn",
+      "title": "Kaiserschmarrn",
+      "short_description": "A cross between a fluffy pancake and a soufflé, dotted with rum-soaked raisins and caramelized, Kaiserschmarrn is a classic Austrian treat—delicious whether...",
+      "image": "images/rec_446_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_desserts",
+        "cat_breads_flatbreads"
+      ],
+      "cuisine_ids": [
+        "cui_austrian"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_446.json"
+    },
+    {
+      "id": "rec_447",
+      "slug": "mahi-shekam-por-persian-stuffed-fish",
+      "title": "Mahi Shekam Por (Persian Stuffed Fish)",
+      "short_description": "This perfectly roasted whole fish is inspired by an Iranian dish eaten during Persian New Year called Mahi Shekam Por. An impressive dinner that is ready to...",
+      "image": "images/rec_447_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_iranian"
+      ],
+      "tag_ids": [
+        "tag_mediterranean",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_447.json"
+    },
+    {
+      "id": "rec_448",
+      "slug": "bombay-potatoes",
+      "title": "Bombay potatoes",
+      "short_description": "Enjoy Bombay potatoes as a brilliant side dish to an epic feast. These Indian-style potatoes made with nuggets of juicy tomato are super-easy to make, spicy...",
+      "image": "images/rec_448_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_asian",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_448.json"
+    },
+    {
+      "id": "rec_449",
+      "slug": "spaghetti-puttanesca",
+      "title": "Spaghetti puttanesca",
+      "short_description": "Cook up this classic sauce in one pan, then toss with spaghetti for a simple midweek meal. It's budget-friendly too, making it a great meal for the family",
+      "image": "images/rec_449_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_low_calorie",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_449.json"
+    },
+    {
+      "id": "rec_450",
+      "slug": "korean-beef-bulgogi-rice-bowls-the-easy-way",
+      "title": "Korean Beef Bulgogi Rice Bowls - the easy way",
+      "short_description": "Recipe video above. This has gone straight to the top of my favourite quick way to use beef mince! An easy version of Korean Beef Bulgogi, one of Korea's mos...",
+      "image": "images/rec_450_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_korean"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_450.json"
     }
   ]
 }

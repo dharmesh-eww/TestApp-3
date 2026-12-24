@@ -1,0 +1,207 @@
+{
+  "recipe_id": "rec_407",
+  "title": "Cheese Scones",
+  "description": "This cheese scone recipe features cheddar cheese and optional green onions for an extra-savory note. They're delicious, easy to make and taste even better the next day, so feel free to make them ahead of time. Recipe yields 8 scones.",
+  "images": {
+    "banner": "images/rec_407_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/axP3YcLn.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/axP3YcLn-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1338",
+      "name": "½ cups almond flour",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1197",
+      "name": "fine salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 5.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "just melted",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_1339",
+      "name": "plain whole-milk Greek yogurt",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_153",
+      "name": "egg",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1340",
+      "name": "shredded sharp cheddar cheese",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_1341",
+      "name": "chopped green onion or chives",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "optional",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 375 degrees Fahrenheit and line a large, rimmed baking sheet with parchment paper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a mixing bowl",
+      "description": "In a mixing bowl, combine the almond flour, baking powder, sugar and salt. Whisk gently until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a smaller bowl",
+      "description": "In a smaller bowl, combine the butter, yogurt and egg, and whisk until evenly combined. Pour the wet mixture into the dry mixture, and stir to combine. Gently fold in the cheese and green onions.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Dump the dough onto",
+      "description": "Dump the dough onto a clean work surface, fold it over onto itself a couple of times, then shape it into a circle about one inch deep all around.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Use a sharp chef’s",
+      "description": "Use a sharp chef’s knife to slice the round into 8 even wedges. Separate the slices and place them on the prepared baking sheet (I like to use a pie server for transferring them), leaving several inches around each scone. If a scone falls apart, gently shape it back together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Bake for 15 to",
+      "description": "Bake for 15 to 18 minutes, until the scones are turning golden brown on top. Enjoy them warm, or let them rest to allow the flavors to develop. Leftover scones keep well for up to 3 days at room temperature or up to 6 months in the freezer.",
+      "duration_seconds": 1080,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 285.0,
+    "protein": 7.7,
+    "carbohydrates": 7.1,
+    "fat": 16.6,
+    "saturated_fat": 6.8,
+    "trans_fat": 0.1,
+    "cholesterol": 53.4,
+    "sodium": 155.4,
+    "fiber": 1.1,
+    "sugar": 1.9
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Kathryne Taylor",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/cheese-scones/?adt_ei=*|EMAIL|*",
+    "country": "Global",
+    "external_id": "cookieandkate:cheese-scones",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
