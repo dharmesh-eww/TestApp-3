@@ -1,0 +1,246 @@
+{
+  "recipe_id": "rec_236",
+  "title": "Belgian Stoemp",
+  "description": "Authentic International pork dish made with Sausages, Potatoes, Savoy Cabbage, Garlic.",
+  "images": {
+    "banner": "images/rec_236_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_448",
+      "name": "Sausages",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_089",
+      "name": "Potatoes",
+      "quantity": 450.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_551",
+      "name": "Savoy Cabbage",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "Garlic",
+      "quantity": 3.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "Parsley",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "handfull",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "Onion",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "finely diced",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "Unsalted Butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_552",
+      "name": "Beer",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_459",
+      "name": "Whole Milk",
+      "quantity": 60.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_377",
+      "name": "Nutmeg",
+      "quantity": null,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name": "Pepper",
+      "quantity": null,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": null,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Add the chopped potatoes",
+      "description": "Add the chopped potatoes and garlic to a high pan and fill it with tap water until the potatoes are fully submerged.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add some salt. then",
+      "description": "Add some salt. Then place the pan over high heat and bring the potatoes to a boil. Cook them until tender. In the meantime rinse and drain the savoy cabbage. Slice it up finely.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add a tablespoon of",
+      "description": "Add a tablespoon of butter to a large non-stick pan. Place it over medium-high heat. Once melted, add the savoy cabbage. Season with a pinch of pepper and salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Stir fry the cabbage",
+      "description": "Stir fry the cabbage for 15 to 20 minutes or until the cabbage is soft and tender. Then turn the heat off and take the cabbage off the heat. In the meantime, pan fry the sausages (or sliced bacon if you are using both) in a non-stick pan in a tablespoon of butter or oil until golden brown and cooked through.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Transfer the sausages (and",
+      "description": "Transfer the sausages (and bacon) to a plate and cover with a lid or tinfoil to keep the meat warm. In the same greasy pan, add the sliced onion and extra butter and cook it gently over medium heat for 10 minutes until softened. (I often add diced bacon as well, if I only serve the stoemp with sausages.)",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Then add the beer",
+      "description": "Then add the beer and turn the heat up. Let the beer reduce until you get a nice beer and onion sauce (you can add a little flour or sauce thickener if you like). Add the pan fried meat back to the pan and cover to keep warm.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Drain the cooked potatoes",
+      "description": "Drain the cooked potatoes and garlic, add them back to the pan you cooked them in together with the pan fried cabbage and chopped parsley. Sprinkle with some pepper, salt and nutmeg. Also add the milk and the rest of the unsalted butter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Mash the potatoes, parsley",
+      "description": "Mash the potatoes, parsley and cabbage up. Add extra butter or milk if necessary. Also check the seasoning and add extra pepper, nutmeg or salt to taste if necessary. Scoop the cabbage mash onto plates and top with the pan fried sausages (and bacon). Drizzle with the beer and onion sauce. Serve hot.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://junedarville.com/stoemp.html#wprm-recipe-container-131911",
+    "country": "Belgium",
+    "external_id": "themealdb:53468",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

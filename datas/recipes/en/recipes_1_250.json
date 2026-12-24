@@ -5257,6 +5257,1325 @@
       "total_minutes": 40,
       "servings": 4,
       "details_file": "recipes-details/en/recipes_200.json"
+    },
+    {
+      "id": "rec_201",
+      "slug": "baked-brie-with-sorrel-jam",
+      "title": "Baked brie with sorrel jam",
+      "short_description": "Authentic International starter dish made with Dried Sorrel, Brown Sugar, Ground Ginger, Cinnamon.",
+      "image": "images/rec_201_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_starter",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_201.json"
+    },
+    {
+      "id": "rec_202",
+      "slug": "black-bean-soup",
+      "title": "Black Bean soup",
+      "short_description": "Authentic International starter dish made with Extra Virgin Olive Oil, Red Onions, Jalapeno, Garlic.",
+      "image": "images/rec_202_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_45_min",
+        "tag_starter",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_202.json"
+    },
+    {
+      "id": "rec_203",
+      "slug": "amok-trey-cambodian-fish-curry",
+      "title": "Amok Trey – Cambodian Fish Curry",
+      "short_description": "Authentic International seafood dish made with Fish fillet, Coconut Milk, Red Curry Paste, Fish Sauce.",
+      "image": "images/rec_203_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 23,
+      "total_minutes": 43,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_203.json"
+    },
+    {
+      "id": "rec_204",
+      "slug": "bengali-chicken-curry-with-potatoes",
+      "title": "Bengali Chicken Curry with Potatoes",
+      "short_description": "Authentic International chicken dish made with Olive Oil, Onion, Ginger Garlic Paste, Tomato.",
+      "image": "images/rec_204_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 65,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_204.json"
+    },
+    {
+      "id": "rec_205",
+      "slug": "arepa",
+      "title": "Arepa",
+      "short_description": "Authentic International side dish made with Salt, Corn Flour, Warm Water.",
+      "image": "images/rec_205_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_205.json"
+    },
+    {
+      "id": "rec_206",
+      "slug": "barbados-pepperpot",
+      "title": "Barbados Pepperpot",
+      "short_description": "Authentic International beef dish made with Pigs Trotters, Oxtail, Lime juice, Garlic.",
+      "image": "images/rec_206_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_206.json"
+    },
+    {
+      "id": "rec_207",
+      "slug": "bryndzov-halu-ky",
+      "title": "Bryndzové Halušky",
+      "short_description": "Authentic Slovakia pork dish made with Potatoes, Plain Flour, Egg, Salt.",
+      "image": "images/rec_207_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_slovak"
+      ],
+      "tag_ids": [
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_207.json"
+    },
+    {
+      "id": "rec_208",
+      "slug": "camaro-grelhado-com-molho-cru-grilled-prawns-with-green-onion-sauce",
+      "title": "Camaro Grelhado Com Molho Cru (Grilled Prawns with Green Onion Sauce)",
+      "short_description": "Authentic International seafood dish made with Prawns, Garlic, Spring Onions, Ground Cumin.",
+      "image": "images/rec_208_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_208.json"
+    },
+    {
+      "id": "rec_209",
+      "slug": "leg-of-lamb-armenian-style",
+      "title": "Leg of Lamb Armenian-Style",
+      "short_description": "Authentic International lamb dish made with Lamb Leg, Garlic, Garlic, Parsley.",
+      "image": "images/rec_209_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 60,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_209.json"
+    },
+    {
+      "id": "rec_210",
+      "slug": "fasoliyyeh-bi-z-zayt-syrian-green-beans-with-olive-oil",
+      "title": "Fasoliyyeh Bi Z-Zayt (Syrian Green Beans with Olive Oil)",
+      "short_description": "Authentic Syrian vegan dish made with Green Beans, Olive Oil, Salt, Garlic.",
+      "image": "images/rec_210_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_syrian"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_210.json"
+    },
+    {
+      "id": "rec_211",
+      "slug": "algerian-bouzgene-berber-bread-with-roasted-pepper-sauce",
+      "title": "Algerian Bouzgene Berber Bread with Roasted Pepper Sauce",
+      "short_description": "Authentic Algerian side dish made with Red Pepper, Tomato, Olive Oil, Garlic.",
+      "image": "images/rec_211_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_algerian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_211.json"
+    },
+    {
+      "id": "rec_212",
+      "slug": "acaraje-black-eyed-pea-fritters-with-shrimp-filling",
+      "title": "Acaraje black-eyed pea fritters with shrimp filling",
+      "short_description": "Authentic International seafood dish made with Black Eyed Peas, Garlic, Green Chilli, Red Onions.",
+      "image": "images/rec_212_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_under_20_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_212.json"
+    },
+    {
+      "id": "rec_213",
+      "slug": "chilli-prawn-linguine",
+      "title": "Chilli prawn linguine",
+      "short_description": "Authentic Italian pasta dish made with Linguine Pasta, Sugar Snap Peas, Olive Oil, Garlic Clove.",
+      "image": "images/rec_213_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_pasta",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_213.json"
+    },
+    {
+      "id": "rec_214",
+      "slug": "chilli-ginger-lamb-chops",
+      "title": "Chilli ginger lamb chops",
+      "short_description": "Authentic Turkish lamb dish made with Garlic, Ginger, Lemon Juice, Olive Oil.",
+      "image": "images/rec_214_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_214.json"
+    },
+    {
+      "id": "rec_215",
+      "slug": "15-minute-chicken-halloumi-burgers",
+      "title": "15-minute chicken & halloumi burgers",
+      "short_description": "Authentic United States chicken dish made with Chicken Breasts, Oil, Hotsauce, Lemon Juice.",
+      "image": "images/rec_215_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_215.json"
+    },
+    {
+      "id": "rec_216",
+      "slug": "algerian-kefta-meatballs",
+      "title": "Algerian Kefta (Meatballs)",
+      "short_description": "Authentic Algerian beef dish made with Ground Beef, Garlic, Onion, Salt.",
+      "image": "images/rec_216_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_algerian"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_216.json"
+    },
+    {
+      "id": "rec_217",
+      "slug": "arroz-al-horno-baked-rice",
+      "title": "Arroz al horno (baked rice)",
+      "short_description": "Authentic Spanish pork dish made with Extra Virgin Olive Oil, Pork belly slices, Black Pudding, Bacon lardon.",
+      "image": "images/rec_217_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_217.json"
+    },
+    {
+      "id": "rec_218",
+      "slug": "bleskiver",
+      "title": "Æbleskiver",
+      "short_description": "Authentic Norway dessert dish made with Flour, Salt, Granulated Sugar, Baking Powder.",
+      "image": "images/rec_218_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_norwegian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_218.json"
+    },
+    {
+      "id": "rec_219",
+      "slug": "fettuccine-alfredo",
+      "title": "Fettuccine Alfredo",
+      "short_description": "Authentic Italian pasta dish made with Fettuccine, Heavy Cream, Butter, Parmesan.",
+      "image": "images/rec_219_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_pasta",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_219.json"
+    },
+    {
+      "id": "rec_220",
+      "slug": "belgian-waterzooi-chicken",
+      "title": "Belgian Waterzooi Chicken",
+      "short_description": "Authentic International chicken dish made with Chicken Legs, Chicken Breast, Water, Carrots.",
+      "image": "images/rec_220_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 38,
+      "total_minutes": 58,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_220.json"
+    },
+    {
+      "id": "rec_221",
+      "slug": "arepa-pabell-n",
+      "title": "Arepa Pabellón",
+      "short_description": "Authentic Venezuela beef dish made with Corn Arepa Filled With Mozarella Cheese, Fried Ripe Bananas, Black Beans, Pico De Gallo Sauce.",
+      "image": "images/rec_221_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_venezuelan"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_221.json"
+    },
+    {
+      "id": "rec_222",
+      "slug": "bai-sach-chrouk-grilled-pork-with-rice",
+      "title": "Bai Sach Chrouk – Grilled Pork with Rice",
+      "short_description": "Authentic International pork dish made with Pork Shoulder, Coconut Milk, Soy Sauce, Oyster Sauce.",
+      "image": "images/rec_222_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 58,
+      "total_minutes": 78,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_222.json"
+    },
+    {
+      "id": "rec_223",
+      "slug": "alfajores",
+      "title": "Alfajores",
+      "short_description": "Authentic Argentina dessert dish made with All purpose flour, Cornstarch, Butter, Sugar.",
+      "image": "images/rec_223_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_argentine"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 72,
+      "total_minutes": 87,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_223.json"
+    },
+    {
+      "id": "rec_224",
+      "slug": "red-onion-pickle",
+      "title": "Red onion pickle",
+      "short_description": "Authentic Norway vegan dish made with Red Onions, Sea Salt, Cider Vinegar, Granulated Sugar.",
+      "image": "images/rec_224_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_norwegian"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_224.json"
+    },
+    {
+      "id": "rec_225",
+      "slug": "broccoli-stilton-soup",
+      "title": "Broccoli & Stilton soup",
+      "short_description": "Authentic British starter dish made with Rapeseed Oil, Onion, Celery, Leek.",
+      "image": "images/rec_225_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_starter",
+        "tag_soup",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_225.json"
+    },
+    {
+      "id": "rec_226",
+      "slug": "almoj-banas-colombian-cheese-bread",
+      "title": "Almojábanas (Colombian Cheese Bread)",
+      "short_description": "Authentic International side dish made with Cornmeal, Queso Fresco, Mozzarella, Butter.",
+      "image": "images/rec_226_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_226.json"
+    },
+    {
+      "id": "rec_227",
+      "slug": "arroz-con-gambas-y-calamar",
+      "title": "Arroz con gambas y calamar",
+      "short_description": "Authentic Spanish seafood dish made with Raw King Prawns, Olive Oil, Onion, Bay Leaf.",
+      "image": "images/rec_227_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_30_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 11,
+      "total_minutes": 21,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_227.json"
+    },
+    {
+      "id": "rec_228",
+      "slug": "arepa-pelua",
+      "title": "Arepa pelua",
+      "short_description": "Authentic Venezuela beef dish made with Beef, Onion, Red Pepper, Garlic.",
+      "image": "images/rec_228_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_venezuelan"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 128,
+      "total_minutes": 143,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_228.json"
+    },
+    {
+      "id": "rec_229",
+      "slug": "bbq-pork-sloppy-joes",
+      "title": "BBQ Pork Sloppy Joes",
+      "short_description": "Authentic United States pork dish made with Potatoes, Red Onions, Garlic, Lime.",
+      "image": "images/rec_229_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 29,
+      "total_minutes": 44,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_229.json"
+    },
+    {
+      "id": "rec_230",
+      "slug": "anzac-biscuits",
+      "title": "Anzac biscuits",
+      "short_description": "Authentic Australian dessert dish made with Porridge oats, Desiccated Coconut, Plain Flour, Caster Sugar.",
+      "image": "images/rec_230_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_australian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_230.json"
+    },
+    {
+      "id": "rec_231",
+      "slug": "vegan-banh-mi",
+      "title": "Vegan banh mi",
+      "short_description": "Authentic Vietnamese vegan dish made with Raw Vegetables, Vegan White Wine Vinegar, Golden Caster Sugar, Baguette.",
+      "image": "images/rec_231_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_vietnamese"
+      ],
+      "tag_ids": [
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_231.json"
+    },
+    {
+      "id": "rec_232",
+      "slug": "apple-potato-mash-hete-bliksem",
+      "title": "Apple Potato Mash (Hete bliksem)",
+      "short_description": "Authentic Netherlands side dish made with Apples, Potatoes, Cinnamon Stick, Maple Syrup.",
+      "image": "images/rec_232_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_dutch"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_232.json"
+    },
+    {
+      "id": "rec_233",
+      "slug": "bahia-style-moqueca-prawn-stew",
+      "title": "Bahia-style Moqueca prawn stew",
+      "short_description": "Authentic International seafood dish made with Raw King Prawns, Lime juice, Garlic, Coconut Oil.",
+      "image": "images/rec_233_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 75,
+      "total_minutes": 85,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_233.json"
+    },
+    {
+      "id": "rec_234",
+      "slug": "hot-cumin-lamb-wrap-with-crunchy-slaw-spicy-mayo",
+      "title": "Hot cumin lamb wrap with crunchy slaw & spicy mayo",
+      "short_description": "Authentic Turkish lamb dish made with Lamb Leg, Olive Oil, Ground Cumin, Sugar.",
+      "image": "images/rec_234_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_234.json"
+    },
+    {
+      "id": "rec_235",
+      "slug": "asado",
+      "title": "Asado",
+      "short_description": "Authentic Argentina beef dish made with Mixed Beef Cuts, Chorizo, Morcilla, Salt.",
+      "image": "images/rec_235_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_argentine"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 130,
+      "total_minutes": 150,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_235.json"
+    },
+    {
+      "id": "rec_236",
+      "slug": "belgian-stoemp",
+      "title": "Belgian Stoemp",
+      "short_description": "Authentic International pork dish made with Sausages, Potatoes, Savoy Cabbage, Garlic.",
+      "image": "images/rec_236_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_236.json"
+    },
+    {
+      "id": "rec_237",
+      "slug": "apple-frangipan-tart",
+      "title": "Apple Frangipan Tart",
+      "short_description": "Authentic British dessert dish made with digestive biscuits, butter, Bramley apples, Salted Butter.",
+      "image": "images/rec_237_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 37,
+      "total_minutes": 52,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_237.json"
+    },
+    {
+      "id": "rec_238",
+      "slug": "colombian-style-stuffed-potatoes",
+      "title": "Colombian Style Stuffed Potatoes",
+      "short_description": "Authentic International starter dish made with Vegetable Oil, Potatoes, Salt, Olive Oil.",
+      "image": "images/rec_238_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_starter",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 29,
+      "total_minutes": 49,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_238.json"
+    },
+    {
+      "id": "rec_239",
+      "slug": "apple-pie-pops",
+      "title": "Apple pie pops",
+      "short_description": "Authentic International dessert dish made with Sugar, All purpose flour, Salt, Unsalted Butter.",
+      "image": "images/rec_239_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_239.json"
+    },
+    {
+      "id": "rec_240",
+      "slug": "baba-ghanoush",
+      "title": "Baba Ghanoush",
+      "short_description": "Authentic Syrian side dish made with Egg Plants, Garlic, Kosher Salt, Lemon.",
+      "image": "images/rec_240_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_syrian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_240.json"
+    },
+    {
+      "id": "rec_241",
+      "slug": "balchi-di-pisca",
+      "title": "Balchi di Pisca",
+      "short_description": "Authentic International seafood dish made with Salt Cod, Potatoes, Tomato, Green Pepper.",
+      "image": "images/rec_241_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_241.json"
+    },
+    {
+      "id": "rec_242",
+      "slug": "macaroni-pie",
+      "title": "Macaroni Pie",
+      "short_description": "Authentic International pasta dish made with Macaroni, Butter, Cheddar Cheese, Egg.",
+      "image": "images/rec_242_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_pasta",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 38,
+      "total_minutes": 53,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_242.json"
+    },
+    {
+      "id": "rec_243",
+      "slug": "kapsalon",
+      "title": "Kapsalon",
+      "short_description": "Authentic Netherlands lamb dish made with Fries, Doner Meat, Garlic sauce, Hotsauce.",
+      "image": "images/rec_243_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_dutch"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_lamb",
+        "tag_snack",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_243.json"
+    },
+    {
+      "id": "rec_244",
+      "slug": "bangladeshi-fish-curry-with-daikon",
+      "title": "Bangladeshi fish curry with daikon",
+      "short_description": "Authentic International seafood dish made with White Fish, Daikon Radish, Vegetable Oil, Garlic.",
+      "image": "images/rec_244_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_pescatarian",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 78,
+      "total_minutes": 98,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_244.json"
+    },
+    {
+      "id": "rec_245",
+      "slug": "macaroni-pudding",
+      "title": "Macaroni Pudding",
+      "short_description": "Authentic International pasta dish made with Macaroni, Evaporated Milk, Water, Sugar.",
+      "image": "images/rec_245_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_pasta",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 85,
+      "total_minutes": 100,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_245.json"
+    },
+    {
+      "id": "rec_246",
+      "slug": "kelem-dolmasi",
+      "title": "Kelem dolmasi",
+      "short_description": "Authentic International lamb dish made with Lamb Mince, Cabbage, Onion, Salt.",
+      "image": "images/rec_246_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_246.json"
+    },
+    {
+      "id": "rec_247",
+      "slug": "arra-t-mbushura-me-fik-walnut-stuffed-figs-with-fig-syrup",
+      "title": "Arra të Mbushura me Fik Walnut Stuffed Figs (with Fig Syrup)",
+      "short_description": "Authentic International dessert dish made with Figs, Walnuts, Water, Sugar.",
+      "image": "images/rec_247_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_247.json"
+    },
+    {
+      "id": "rec_248",
+      "slug": "dominican-bakes",
+      "title": "Dominican Bakes",
+      "short_description": "Authentic International starter dish made with All purpose flour, Baking Powder, Salt, Sugar.",
+      "image": "images/rec_248_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_starter",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_248.json"
+    },
+    {
+      "id": "rec_249",
+      "slug": "barramundi-with-moroccan-spices",
+      "title": "Barramundi with Moroccan spices",
+      "short_description": "Authentic Australian seafood dish made with barramundi, Ground Cumin, Coriander, Paprika.",
+      "image": "images/rec_249_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_australian"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 50,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_249.json"
+    },
+    {
+      "id": "rec_250",
+      "slug": "keleya-zaara",
+      "title": "Keleya Zaara",
+      "short_description": "Authentic Tunisian lamb dish made with Olive Oil, Lamb, Saffron, Onion.",
+      "image": "images/rec_250_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_tunisian"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_250.json"
     }
   ]
 }
