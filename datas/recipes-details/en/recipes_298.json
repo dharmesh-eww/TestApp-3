@@ -1,0 +1,189 @@
+{
+  "recipe_id": "rec_298",
+  "title": "Bulgarian Green Salad",
+  "description": "Authentic International side dish made with Lettuce, Radish, Cucumber, Scallions.",
+  "images": {
+    "banner": "images/rec_298_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_309",
+      "name": "Lettuce",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_612",
+      "name": "Radish",
+      "quantity": 7.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_148",
+      "name": "Cucumber",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "sliced",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_061",
+      "name": "Scallions",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": null,
+      "unit_id": "unit_to_taste",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "Apple Cider Vinegar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "Olive Oil",
+      "quantity": 0.12,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_380",
+      "name": "Dill",
+      "quantity": null,
+      "unit_id": "unit_for_garnish",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "Parsley",
+      "quantity": null,
+      "unit_id": "unit_for_garnish",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Place sliced lettuce in",
+      "description": "Place sliced lettuce in a large bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add radishes, cucumber, and",
+      "description": "Add radishes, cucumber, and scallions.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Drizzle with vinegar and",
+      "description": "Drizzle with vinegar and olive oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Season with salt and",
+      "description": "Season with salt and gently toss to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Top with sliced hard-boiled",
+      "description": "Top with sliced hard-boiled eggs, olives, dill and (or) parsley if using and serve immediately.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 0,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://cookinglsl.com/bulgarian-green-salad-recipe/#wprm-recipe-container-24454",
+    "country": "Bulgaria",
+    "external_id": "themealdb:53492",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

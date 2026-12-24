@@ -1,0 +1,299 @@
+{
+  "recipe_id": "rec_295",
+  "title": "Lamb tomato and sweet spices",
+  "description": "Authentic Moroccan lamb dish made with olive oil, ginger, garlic, tomatoes.",
+  "images": {
+    "banner": "images/rec_295_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=vaZb1MnFBgA",
+    "thumbnail": "https://img.youtube.com/vi/vaZb1MnFBgA/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "ginger",
+      "quantity": 4.0,
+      "unit_id": "unit_cm",
+      "is_optional": false,
+      "notes": "piece finely chopped",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "peeled and chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_131",
+      "name": "tomatoes",
+      "quantity": 800.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "peeled and chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_140",
+      "name": "caster sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_610",
+      "name": "vine leaves",
+      "quantity": 50.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_587",
+      "name": "fennel bulb",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_110",
+      "name": "lamb mince",
+      "quantity": 400.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_089",
+      "name": "potatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "peeled and coarsely grated",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_227",
+      "name": "basmati rice",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_485",
+      "name": "chopped parsley",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_124",
+      "name": "coriander",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_611",
+      "name": "clove",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "ground",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_005",
+      "name": "cinnamon",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "ground",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_131",
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Use pickled vine leaves",
+      "description": "Use pickled vine leaves here, preserved in brine. Small delicate leaves are better than the large bristly ones but, if only large leaves are to hand, then trim them to roughly 12 by 12 cms so that you don't get too many layers of leaves around the filling. And remove any stalks. Drain the preserved leaves, immerse them in boiling water for 10 minutes and then leave to dry on a tea towel before use.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Basmati rice with butter",
+      "description": "Basmati rice with butter and pine nuts is an ideal accompaniment. Couscous is great, too. Serves four.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "First make the filling",
+      "description": "First make the filling. Put all the ingredients, apart from the tomatoes, in a bowl. Cut the tomatoes in half, coarsely grate into the bowl and discard the skins. Add half a teaspoon of salt and some black pepper, and stir. Leave on the side, or in the fridge, for up to a day. Before using, gently squeeze with your hands and drain away any juices that come out.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "To make the sauce",
+      "description": "To make the sauce, heat the oil in a medium pan. Add the ginger and garlic, cook for a minute or two, taking care not to burn them, then add the tomato, lemon juice and sugar. Season, and simmer for 20 minutes.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "While the sauce is",
+      "description": "While the sauce is bubbling away, prepare the vine leaves. Use any torn or broken leaves to line the base of a wide, heavy saucepan. Trim any leaves from the fennel, cut it vertically into 0.5cm-thick slices and spread over the base of the pan to cover completely.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Lay a prepared vine",
+      "description": "Lay a prepared vine leaf (see intro) on a work surface, veiny side up. Put two teaspoons of filling at the base of the leaf in a 2cm-long by 1cm-wide strip. Fold the sides of the leaf over the filling, then roll it tightly from bottom to top, in a cigar shape. Place in the pan, seam down, and repeat with the remaining leaves, placing them tightly next to each other in lines or circles (in two layers if necessary).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Pour the sauce over",
+      "description": "Pour the sauce over the leaves (and, if needed, add water just to cover). Place a plate on top, to weigh the leaves down, then cover with a lid. Bring to a boil, reduce the heat and cook on a bare simmer for 70 minutes. Most of the liquid should evaporate. Remove from the heat, and leave to cool a little - they are best served warm. When serving, bring to the table in the pan - it looks great. Serve a few vine leaves and fennel slices with warm rice. Spoon the braising juices on top and garnish with coriander.",
+      "duration_seconds": 4200,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Moroccan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "http://www.ottolenghi.co.uk/recipes/meat/lamb-tomato-and-sweet-spices-shop",
+    "country": "Morocco",
+    "external_id": "themealdb:52782",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

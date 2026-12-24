@@ -1,0 +1,203 @@
+{
+  "recipe_id": "rec_259",
+  "title": "Arnhemse meisjes",
+  "description": "Authentic International dessert dish made with Puff Pastry, vanilla sugar, Cinnamon, Cardamom.",
+  "images": {
+    "banner": "images/rec_259_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=AFJm15R4YYw",
+    "thumbnail": "https://img.youtube.com/vi/AFJm15R4YYw/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_383",
+      "name": "Puff Pastry",
+      "quantity": 5.0,
+      "unit_id": "unit_slices",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_447",
+      "name": "vanilla sugar",
+      "quantity": 100.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_005",
+      "name": "Cinnamon",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_229",
+      "name": "Cardamom",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "Lime",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "Zest of 1",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Take your puff pastry",
+      "description": "Take your puff pastry from the freezer and defrost.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Sprinkle some flour on",
+      "description": "Sprinkle some flour on the kitchen counter. Stack the sheets of puff pastry on top of each other and roll them out with a rolling pin. You want those five sheets to end up being as thin as one sheet.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Using a round or",
+      "description": "Using a round or oval form press into the puff pastry and try to be as economical doing that as possible. You want to have as many cookies as you can.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Mix the vanilla sugar",
+      "description": "Mix the vanilla sugar with the cinnamon, cardemom and limezest in a little bowl",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Remove the flour from",
+      "description": "Remove the flour from the counter and sprinkle with a bit of the sugar mix.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Brush your puff pastry",
+      "description": "Brush your puff pastry with a little bit of eggwash and than dip into the sugar mix and roll them softly to press the sugar in.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Put your sugary puff",
+      "description": "Put your sugary puff pastry on a baking sheet (greased or with baking paper) and leave the dough to rest for about 20 to 25 minutes. this will make the cookies even crisper.",
+      "duration_seconds": 1500,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Preheat the oven in",
+      "description": "Preheat the oven in the meantime to 180 C and put the baking tray in the oven.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Bake the cookies golden",
+      "description": "bake the cookies golden brown in about 25 minutes and make sure the sugar is caramelised nicely",
+      "duration_seconds": 1500,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "And voila, girls from",
+      "description": "And voila, Girls from Arnhem with an Almeerse twist",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Voila, arnhemse meisjes met",
+      "description": "Voila, Arnhemse Meisjes met een Almeerse twist.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://insimoneskitchen.com/making-your-own-arnhemse-meisjes/#recipe",
+    "country": "Netherlands",
+    "external_id": "themealdb:53392",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

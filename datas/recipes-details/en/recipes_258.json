@@ -1,0 +1,191 @@
+{
+  "recipe_id": "rec_258",
+  "title": "Cambodian Stir-fried Morning Glory with Pork, Fermented Soybeans, and Garlic",
+  "description": "Authentic International pork dish made with Morning Glory, Minced Pork, Soya Bean, Garlic.",
+  "images": {
+    "banner": "images/rec_258_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=_LsP1TP4P9Q",
+    "thumbnail": "https://img.youtube.com/vi/_LsP1TP4P9Q/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_575",
+      "name": "Morning Glory",
+      "quantity": 1.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_202",
+      "name": "Minced Pork",
+      "quantity": 150.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_576",
+      "name": "Soya Bean",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "Garlic",
+      "quantity": 4.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "Chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "Oil",
+      "quantity": null,
+      "unit_id": "unit_for_frying",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_079",
+      "name": "Fish Sauce",
+      "quantity": null,
+      "unit_id": "unit_dash",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "Sugar",
+      "quantity": null,
+      "unit_id": "unit_dash",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_218",
+      "name": "Chilli",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "Sprinkling",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a wok or",
+      "description": "In a wok or large pan, heat 1 tablespoon of vegetable oil over medium heat. Once the oil is hot, add the garlic and stir-fry for about 30 seconds, until fragrant but not burnt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the minced pork",
+      "description": "Add the minced pork to the pan and break it up with a spatula. Stir-fry until the pork is fully cooked and browned, about 2-3 minutes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Stir in the fermented",
+      "description": "Stir in the fermented soy beans and cook for another minute, mixing it thoroughly with the pork.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Toss in the cut",
+      "description": "Toss in the cut morning glory and stir-fry for 2-3 minutes to retain its bright green colour and crisp texture.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Check the seasoning and",
+      "description": "Check the seasoning and adjust with fish sauce or sugar if needed. Transfer to a serving dish and serve immediately with steamed rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_soy",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain soy, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://mitziemee.com/recipe-cambodian-stir-fried-morning-glory/",
+    "country": "Cambodia",
+    "external_id": "themealdb:53418",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "recipe_id": "rec_264",
+  "title": "Cassava pizza",
+  "description": "Authentic Venezuela pork dish made with Casabe, Tomato Sauce, Chorizo, Turkey Ham.",
+  "images": {
+    "banner": "images/rec_264_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=3fK4zsa2AYM",
+    "thumbnail": "https://img.youtube.com/vi/3fK4zsa2AYM/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_579",
+      "name": "Casabe",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "cut thick slices",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_213",
+      "name": "Tomato Sauce",
+      "quantity": 450.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_028",
+      "name": "Chorizo",
+      "quantity": 225.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_580",
+      "name": "Turkey Ham",
+      "quantity": 225.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_422",
+      "name": "Sweetcorn",
+      "quantity": 75.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_352",
+      "name": "Green Olives",
+      "quantity": 40.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_090",
+      "name": "Paprika",
+      "quantity": 55.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_339",
+      "name": "Mozzarella",
+      "quantity": 50.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 200ºC.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cut the bacon or",
+      "description": "Cut the bacon or chorizo into medium pieces and the paprika into strips.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Spread a little tomato",
+      "description": "Spread a little tomato sauce and mozzarella cheese on each portion of cassava.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the bacon or",
+      "description": "Add the bacon or chorizo, corn, turkey ham, some olives and paprika.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bake for 7 to",
+      "description": "Bake for 7 to 10 minutes.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Remove from the oven",
+      "description": "Remove from the oven and enjoy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Venezuela dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://goya.es/en/recipes/cassava-pizza",
+    "country": "Venezuela",
+    "external_id": "themealdb:53330",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
