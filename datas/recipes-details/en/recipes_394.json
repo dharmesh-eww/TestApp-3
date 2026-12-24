@@ -1,0 +1,215 @@
+{
+  "recipe_id": "rec_394",
+  "title": "No-Bake Cranberry Orange Bliss Bites",
+  "description": "All the zesty, tart-sweet, delicious flavors of cranberry bliss bars made into no-bake bites! An easy, vegan, gluten-free snack or dessert perfect for the holiday season!",
+  "images": {
+    "banner": "images/rec_394_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1190",
+      "name": "oat flour",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1191",
+      "name": "almond flour",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1192",
+      "name": "orange zest )",
+      "quantity": 3.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1193",
+      "name": "melted coconut oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1194",
+      "name": "orange juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1195",
+      "name": "dried cranberries )",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1196",
+      "name": "melted white chocolate chips or coconut butter*",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Line a small baking",
+      "description": "Line a small baking sheet or flat plate with parchment or wax paper. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a medium mixing",
+      "description": "In a medium mixing bowl, whisk together oat flour, almond flour, orange zest, and sea salt. Next, add melted coconut oil, maple syrup, orange juice, and vanilla extract. Stir with a spoon until dough comes together and resembles cookie dough. It should be slightly tacky but not stick to your hands, and it shouldn’t be crumbly. If too dry, add a bit more maple syrup or melted coconut oil. If too wet, add more almond flour. Now fold in the cranberries until evenly distributed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Taste and adjust flavor",
+      "description": "Taste and adjust flavor as needed, adding more maple syrup for sweetness, vanilla to taste, salt to balance / enhance the flavors, or orange zest for more brightness / citrus flavor.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Using a 1-tablespoon cookie",
+      "description": "Using a 1-tablespoon cookie scoop (or a similarly sized scoop or measuring spoon) scoop out dough and roll into balls. We recommend placing the dough in the palm of one hand and using gentle pressure with the middle three fingers of your other hand to roll into a ball. If they’re too crumbly, they likely just need a bit more maple syrup or melted coconut oil to help moisten.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Place cookie bites on",
+      "description": "Place cookie bites on the parchment-lined plate or baking sheet. If not adding frosting, enjoy as is or chill for 15 minutes so they can firm up a bit.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Frosting: melt white chocolate",
+      "description": "FROSTING: Melt white chocolate and/or coconut butter in 15-second increments in the microwave until just spoonable / pourable. Then drizzle onto the bites. Option to decorate with extra orange zest. Transfer to the refrigerator or freezer to chill for 15 minutes before enjoying.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Store leftovers covered in",
+      "description": "Store leftovers covered in the refrigerator for up to 1 week or in the freezer for up to 1 month. Best enjoyed slightly chilled or at room temperature.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 113.0,
+    "protein": 2.9,
+    "carbohydrates": 12.1,
+    "fat": 6.3,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 46.0,
+    "fiber": 1.5,
+    "sugar": 6.8
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/cranberry-bliss-bites/",
+    "country": "Global",
+    "external_id": "minimalistbaker:no-bake-cranberry-orange-bliss-bites",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

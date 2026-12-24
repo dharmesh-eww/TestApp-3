@@ -1,0 +1,332 @@
+{
+  "recipe_id": "rec_361",
+  "title": "Nikujaga (Japanese Meat and Potato Stew)",
+  "description": "Japanese Meat and Potato Stew (Nikujaga) is one of the most iconic home-cooked dishes in Japan. This comforting dish features thinly sliced beef and chunks of potatoes simmered in a savory and sweet broth. It's easy to make and tastes even better the next day!",
+  "images": {
+    "banner": "images/rec_361_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/0DNXABd26jk?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/0DNXABd26jk/hqdefault.jpg",
+    "duration_seconds": 420
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_438",
+      "name": "carrot )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1019",
+      "name": "Yukon Gold potatoes )",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1020",
+      "name": "snow peas )",
+      "quantity": 8.0,
+      "unit_id": "unit_piece",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1021",
+      "name": "package shirataki noodles )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_760",
+      "name": "thinly sliced beef",
+      "quantity": 0.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_747",
+      "name": "neutral oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_742",
+      "name": "dashi",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Before you start: please",
+      "description": "Before You Start: Please note that this recipe requires 30 minutes of resting time.Gather all the ingredients.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cut 1 onion in",
+      "description": "Cut 1 onion in half, and cut each half into ½-inch (1.3 cm) wedges.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Peel 1 carrot and",
+      "description": "Peel 1 carrot and cut it into 1-inch (2.5 cm) pieces. Here, I use a Japanese cutting technique called rangiri where we cut the carrot diagonally while rotating it a quarter turn between cuts. This helps to create more surface area so it will cook faster and absorb more flavor.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Cut each of the",
+      "description": "Cut each of the 3 Yukon gold potatoes into quarters. Tip: Yukon golds keep their shape better during simmering, but I sometimes use russet potatoes, which tend to break easily but absorb flavors nicely.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Remove the sharp edges",
+      "description": "Remove the sharp edges of the potatoes with a knife to create smooth corners. Then, soak the potatoes in water to remove the starch. Tip: We call this Japanese cutting technique mentori. This prevents the potatoes from breaking into pieces. If the potatoes have sharp edges, they are likely to bump into each other and break while simmering.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Remove the strings from",
+      "description": "Remove the strings from 8 pieces snow peas.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Bring a small pot",
+      "description": "Bring a small pot of water to a boil and add a pinch of salt. Add the snow peas.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Blanch them in the",
+      "description": "Blanch them in the boiling water for 1 minute and take them out. Keep the water boiling.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Drain 1 package shirataki",
+      "description": "Drain 1 package shirataki noodles and cut them roughly in half. Blanch the noodles in the pot of boiling water for 1 minute to remove any odor.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Drain well and set",
+      "description": "Drain well and set aside. Cut the thinly-sliced beef in half or thirds (depending on the size) so that the pieces are about 3 inches (7.6 cm) wide.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Preheat a large pot",
+      "description": "Preheat a large pot or Dutch oven (I used a 4-QT Staub cocotte) on medium heat. Then, add 1 Tbsp neutral oil and sauté the onion wedges.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "When the onion wedges",
+      "description": "When the onion wedges are coated with oil, add ½ lb thinly sliced beef (chuck or ribeye) and cook until no longer pink.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Add the potatoes and",
+      "description": "Add the potatoes and coat them well with the cooking liquid. Tip: This coating will help keep the potatoes from breaking.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Add the carrot pieces",
+      "description": "Add the carrot pieces and shirataki noodles and mix everything together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add 2 cups dashi",
+      "description": "Add 2 cups dashi (Japanese soup stock), making sure there‘s enough liquid to almost cover the ingredients (it doesn‘t have to fully cover the ingredients). If there‘s not enough liquid, add water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Cover with a lid",
+      "description": "Cover with a lid and continue to cook. Once boiling, skim the scum and foam from the surface with a fine-mesh skimmer.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Add 1 tbsp sugar",
+      "description": "Add 1 Tbsp sugar, 2 Tbsp sake, 4 Tbsp soy sauce, and 4 Tbsp mirin.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Mix it all together",
+      "description": "Mix it all together and place an otoshibuta (drop lid) on top of the ingredients.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 338.0,
+    "protein": 17.0,
+    "carbohydrates": 39.0,
+    "fat": 11.0,
+    "saturated_fat": 6.0,
+    "trans_fat": null,
+    "cholesterol": 35.0,
+    "sodium": 737.0,
+    "fiber": 5.0,
+    "sugar": 10.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/nikujaga/",
+    "country": "Japan",
+    "external_id": "justonecookbook:nikujaga-japanese-meat-and-potato-stew",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

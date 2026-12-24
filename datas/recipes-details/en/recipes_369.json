@@ -1,0 +1,226 @@
+{
+  "recipe_id": "rec_369",
+  "title": "Zuppa Toscana - Olive Garden Copycat",
+  "description": "Homemade Zuppa Toscana is loaded with Italian sausage, bacon, kale and potatoes. Learn how to make Zuppa Toscana soup as made popular by Olive Garden!",
+  "images": {
+    "banner": "images/rec_369_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/hx-jx28HAXY?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/hx-jx28HAXY/hqdefault.jpg",
+    "duration_seconds": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_137",
+      "name": "bacon",
+      "quantity": 6.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1061",
+      "name": "Italian Sausage",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1062",
+      "name": "head of garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1063",
+      "name": "chicken broth",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1013",
+      "name": "russet potatoes",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1064",
+      "name": "kale bundle )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_346",
+      "name": "whipping cream",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1065",
+      "name": "salt and black pepper to taste",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_023",
+      "name": "Parmesan cheese",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Brown bacon - in",
+      "description": "Brown Bacon - In a large pot or Dutch oven (5.5 qt), over medium-high heat, add chopped bacon and sauté until browned (5-7 mins). Remove bacon to a paper-towel-lined plate and spoon out excess oil, leaving about 1 Tbsp oil in the pot.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Brown italian sausage, breaking",
+      "description": "Brown Italian sausage, breaking it up with your spatula, and sauté until cooked through and browned (5 min). Remove to a paper-towel-lined plate.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add onion to the",
+      "description": "Add onion to the pot and saute 5 min, stirring occasionally, or until soft and golden, then add minced garlic and saute 1 min.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add broth and water",
+      "description": "Add broth and water, and bring to a boil. Add potatoes and cook 13-14 min or until easily pierced with a fork.",
+      "duration_seconds": 780,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add chopped kale and",
+      "description": "Add chopped kale and cooked sausage, and bring everything to a light boil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Stir in cream and",
+      "description": "Stir in cream and bring to a boil. Season to taste with salt and black pepper, then remove from heat. Ladle into bowls and serve garnished with bacon and grated parmesan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 458.0,
+    "protein": 19.0,
+    "carbohydrates": 29.0,
+    "fat": 31.0,
+    "saturated_fat": 14.0,
+    "trans_fat": null,
+    "cholesterol": 84.0,
+    "sodium": 906.0,
+    "fiber": 2.0,
+    "sugar": 2.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "natashaskitchen",
+    "platform": "natashaskitchen",
+    "source": "https://natashaskitchen.com/zuppa-toscana-recipe-video/",
+    "country": "Italy",
+    "external_id": "natashaskitchen:zuppa-toscana-olive-garden-copycat",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

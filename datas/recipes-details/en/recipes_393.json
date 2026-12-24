@@ -1,0 +1,167 @@
+{
+  "recipe_id": "rec_393",
+  "title": "3-Ingredient Cocoa Dusted Almonds",
+  "description": "Easy vegan chocolate covered almonds inspired by Skinny Dipped Almonds! Perfect for holiday gifting, everyday snacking, and beyond. Just 3 ingredients and 15 minutes hands-on time required!",
+  "images": {
+    "banner": "images/rec_393_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/xbuaxoHMiXM?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/xbuaxoHMiXM/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1187",
+      "name": "cocoa powder",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1188",
+      "name": "semi-sweet chocolate chips* )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt )",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1189",
+      "name": "raw almonds*",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Line a small baking",
+      "description": "Line a small baking sheet with parchment paper or a silicone baking mat and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the cocoa powder",
+      "description": "Add the cocoa powder to a large mixing bowl and set aside. Get out a fine mesh strainer and place it over an empty mixing bowl or large container and set nearby.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place the chocolate chips",
+      "description": "Place the chocolate chips into a medium-sized microwavable bowl and microwave in 30-second intervals (stirring in between to prevent burning) until smooth and melted. You can also melt on the stovetop by adding chocolate chips to a small glass or metal bowl and carefully placing it over ~1 inch of simmering water in a small saucepan, stirring until melted.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "To the melted chocolate",
+      "description": "To the melted chocolate, add the salt (optional) and stir to combine. Then add the almonds and stir with a fork to coat evenly and lightly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Transfer the chocolate covered",
+      "description": "Transfer the chocolate covered almonds to the cocoa powder bowl in small batches (~10-15 almonds per batch) and gently toss/shake the bowl to coat the almonds in cocoa powder. If they’re sticking together, break up any clumps with a fork and shake again. Then, dump the cocoa powder almonds into the fine mesh strainer, gently shaking and tapping a couple of times to break them up and allow the extra cocoa powder to fall into the bowl below. Transfer the coated almonds to the prepared baking sheet and repeat with the remaining almonds.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Place your cocoa dusted",
+      "description": "Place your cocoa dusted almonds in the refrigerator to set for 10-15 minutes. Then enjoy!",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "For best texture, store",
+      "description": "For best texture, store in an airtight container in the refrigerator for up to 2 weeks. They will also keep at room temperature for 2-3 days or in the freezer for 1 month (or longer).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 125.0,
+    "protein": 3.4,
+    "carbohydrates": 10.4,
+    "fat": 9.2,
+    "saturated_fat": 2.8,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 0.6,
+    "fiber": 3.0,
+    "sugar": 5.7
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/cocoa-dusted-almonds/",
+    "country": "Global",
+    "external_id": "minimalistbaker:3-ingredient-cocoa-dusted-almonds",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

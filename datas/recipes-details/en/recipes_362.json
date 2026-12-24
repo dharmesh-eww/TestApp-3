@@ -1,0 +1,261 @@
+{
+  "recipe_id": "rec_362",
+  "title": "Homemade Japanese Curry Powder",
+  "description": "With a rounded and sweet aroma, homemade Japanese curry powder (just like the popular S&B Curry Powder) is a staple in the Japanese pantry. Use this versatile spice blend to make Japanese curry dishes like the beloved curry rice (kare rice), and so much more!",
+  "images": {
+    "banner": "images/rec_362_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_157",
+      "name": "turmeric )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_090",
+      "name": "paprika )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_030",
+      "name": "allspice )",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_174",
+      "name": "bay leaf",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_124",
+      "name": "coriander )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "cumin )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_031",
+      "name": "cloves )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_158",
+      "name": "fennel",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_377",
+      "name": "nutmeg",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_229",
+      "name": "cardamom )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon  )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "garlic powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1022",
+      "name": "fenugreek seeds )",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1023",
+      "name": "orange peel )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_042",
+      "name": "cayenne pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1024",
+      "name": "ginger powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1025",
+      "name": "red chili pepper )",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1026",
+      "name": "gochugaru  )",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_800",
+      "name": "ground white pepper )",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Before we start: this",
+      "description": "Before we start: This recipe with just the required spices will yield roughly 6 Tbsp of curry powder. This curry powder is unsalted—taste your dish and add salt as needed while cooking. When using whole spices, see endnotes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Combine the required ingredients",
+      "description": "Combine the required ingredients in the glass jar and shake everything well. Seal the jar and store it in a cool, dark place or freezer for two months.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 23.0,
+    "protein": 1.0,
+    "carbohydrates": 4.0,
+    "fat": 1.0,
+    "saturated_fat": 0.2,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 5.0,
+    "fiber": 2.0,
+    "sugar": 0.2
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/japanese-curry/",
+    "country": "Japan",
+    "external_id": "justonecookbook:homemade-japanese-curry-powder",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "recipe_id": "rec_370",
+  "title": "Pan Seared Salmon with Lemon Butter Sauce (VIDEO)",
+  "description": "A simple, elegant Pan Seared Salmon recipe in a lemon browned butter sauce. Searing the salmon forms an irresistible exterior that seals in the salmon's moisture resulting in a flaky, juicy salmon fillet.",
+  "images": {
+    "banner": "images/rec_370_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/-x2E7T3-r7k?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/-x2E7T3-r7k/hqdefault.jpg",
+    "duration_seconds": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1066",
+      "name": "skinless boneless salmon fillets )",
+      "quantity": 1.25,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1067",
+      "name": "grated lemon zest",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1068",
+      "name": "freshly squeezed lemon juice",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "fresh parsley",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "minced",
+      "preparation": "Minced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Season and prep: season",
+      "description": "Season and Prep: Season salmon on both sides with 1/2 tsp salt and 1/8 tsp black pepper. Grate 1 tsp of lemon zest then squeeze 2 lemons for 4 Tbsp lemon juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Brown the butter: heat",
+      "description": "Brown the Butter: Heat a large (10-12\") light-colored pan over medium heat and right away add 4 Tbsp butter, swirling and stirring frequently to prevent splatter until it starts to turn light brown and the bits of butter solids turn brown (about 3-7 minutes depending on your heat).",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Sear the salmon: add",
+      "description": "Sear the Salmon: Add seasoned salmon and cook uncovered on the first side 3-4 minutes until golden brown then flip salmon and cook another 2 to 3 minutes or until flaky and fully cooked through with an internal temperature of 145°F.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add lemon and serve",
+      "description": "Add Lemon and Serve: In the last 2 minutes of cooking, add 1 tsp lemon zest and 4 Tbsp lemon juice to the pan. Spoon the sauce over the salmon as it cooks. Transfer salmon to plates, drizzle with sauce, and sprinkle the pan-cooked salmon with freshly chopped parsley and black pepper to taste. Serve right away.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 307.0,
+    "protein": 28.0,
+    "carbohydrates": 1.0,
+    "fat": 20.0,
+    "saturated_fat": 8.0,
+    "trans_fat": null,
+    "cholesterol": 108.0,
+    "sodium": 355.0,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "natashaskitchen",
+    "platform": "natashaskitchen",
+    "source": "https://natashaskitchen.com/pan-seared-salmon/",
+    "country": "United States",
+    "external_id": "natashaskitchen:pan-seared-salmon-with-lemon-butter-sauce-video",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

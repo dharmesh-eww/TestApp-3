@@ -1,0 +1,330 @@
+{
+  "recipe_id": "rec_392",
+  "title": "Sticky Toffee Pudding",
+  "description": "Sticky Toffee Pudding is a festive dessert—a rich yet light mahogany cake made with dates and black treacle (molasses), topped with vanilla ice cream and a generous drizzle (or flood) of toffee sauce. It’s just pure enjoyment!",
+  "images": {
+    "banner": "images/rec_392_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1179",
+      "name": "Baking spray )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour )",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1180",
+      "name": "pitted Medjool dates )",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1181",
+      "name": "boiling water",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_905",
+      "name": "pure vanilla extract",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1182",
+      "name": "black treacle or molasses",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1183",
+      "name": "unsalted European-style butter )",
+      "quantity": 6.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1184",
+      "name": "Turbinado sugar )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "eggs )",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_852",
+      "name": "baking soda",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1024",
+      "name": "ginger powder )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_459",
+      "name": "whole milk",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1185",
+      "name": "Vanilla ice cream )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_266",
+      "name": "salted butter",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1186",
+      "name": "light brown sugar",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_022",
+      "name": "heavy cream",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_905",
+      "name": "pure vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1182",
+      "name": "black treacle or molasses )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Line an 8- or",
+      "description": "Line an 8- or 9-inch (20-23cm) round or square cake pan with high sides (at least 2-3 inches/5-8cm deep) with parchment paper. Spray with baking spray, and lightly flour.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Finely chop the medjool",
+      "description": "Finely chop the Medjool dates. Add to a deep bowl with the boiling water. Stir in the baking soda, and let stand for about 30 minutes until cool. Puree with an immersion blender or in a food processor. Stir in the vanilla and black treacle (or molasses).",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Preheat your oven to",
+      "description": "Preheat your oven to 350°F/175°C (or 325°F/160°C if using a fan-assisted convection oven).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Using a stand mixer",
+      "description": "Using a stand mixer or handheld mixer, cream the butter and sugar until light and smooth. Beat in the eggs, one at a time, mixing well after each addition. The batter should be light and fluffy. Sift together the flour, baking powder, baking soda, and salt (and ginger powder, if using). Beat ⅓ of the dry ingredients into the butter mixture, then half the milk. Repeat until you’ve added all the dry ingredients. Mix in the date puree.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Pour into the prepared",
+      "description": "Pour into the prepared cake pan. If using an 8-inch/20cm pan, place the cake pan on a sheet pan (it might be quite close to the top) and bake for 40-50 minutes (less time for 9-inch/23cm pans, more time for 8-inch/20cm pans). Start checking for doneness at 35-40 minutes. The sponge should spring back when gently pressed in the center of the cake, and a toothpick inserted in the center should come out clean. Remove from the oven and let cool in the pan, just until cool enough to handle with bare hands.",
+      "duration_seconds": 2400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "While the cake is",
+      "description": "While the cake is baking, make the toffee sauce. (Ideally, the toffee sauce will have time to cool alongside the cake so that it’s warm when serving (not piping hot). In a saucepan over medium heat, heat the butter and sugar with ½ cup of the heavy cream (two thirds of the total amount if you’re multiplying the recipe), mixing constantly until the sugar is dissolved and the mixture comes to a slow boil. Add the vanilla (and optional black treacle or molasses, depending on the color and depth of flavor you like). Boil for 2-3 minutes on medium heat, stirring occasionally. The sauce should be thick enough to coat the back of a spoon. Turn off the heat and stir in the remaining ¼ cup of heavy cream.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Remove the sponge cake",
+      "description": "Remove the sponge cake from the cake pan while warm, and slice. Put a scoop of vanilla ice cream on each slice, and drizzle with the warm toffee sauce. Enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 436.0,
+    "protein": 5.0,
+    "carbohydrates": 64.0,
+    "fat": 19.0,
+    "saturated_fat": 12.0,
+    "trans_fat": 0.5,
+    "cholesterol": 84.0,
+    "sodium": 437.0,
+    "fiber": 2.0,
+    "sugar": 47.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United Kingdom dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "thewoksoflife",
+    "platform": "thewoksoflife",
+    "source": "https://thewoksoflife.com/sticky-toffee-pudding/?adt_ei=*|EMAIL|*",
+    "country": "United Kingdom",
+    "external_id": "thewoksoflife:sticky-toffee-pudding",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

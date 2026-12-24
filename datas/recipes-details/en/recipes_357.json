@@ -1,0 +1,260 @@
+{
+  "recipe_id": "rec_357",
+  "title": "Chicken Piccata (Lemon Chicken with Capers)",
+  "description": "Recipe video above. If, like me, you find the sauce of other Chicken Piccata recipes too sour, and the chicken kind of bland, I think you'll love this version! The lemon tang in the sauce is pleasant rather than lip-puckering, and the flavour of the chicken is boosted with a little parmesan in the flour coating.",
+  "images": {
+    "banner": "images/rec_357_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1009",
+      "name": "/ 16oz chicken breast",
+      "quantity": 450.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "skinless boneless )",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_003",
+      "name": "flour )",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_252",
+      "name": "parmesan )",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name": "pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1010",
+      "name": "/ 15g unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1011",
+      "name": "/ 30g unsalted butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_597",
+      "name": "dry white wine )",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_308",
+      "name": "lemon juice",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1012",
+      "name": "capers in brine )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "parsley",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Cut each breast into",
+      "description": "Cut each breast into 3 pieces. Then place between 2 pieces of cling wrap or paper and pound to 1/2 cm / 0.2\" thickness.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Drizzle chicken with 1/2",
+      "description": "Drizzle chicken with 1/2 tbsp olive oil and spread with your fingers on both sides.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Mix flour, parmesan, salt",
+      "description": "Mix flour, parmesan, salt and pepper in a shallow dish. Coat chicken, pressing to adhere, then shaking off excess.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat olive oil in",
+      "description": "Heat olive oil in a large skillet over medium high heat. Then add butter and let it melt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Place 3 pieces of",
+      "description": "Place 3 pieces of chicken in the skillet. Cook 3 - 4 minutes until golden, then turn and cook the other side for 1 minute. Remove onto plate, repeat with remaining chicken.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Pour out and discard",
+      "description": "Pour out and discard excess fat in skillet, then give it a quick wipe with paper towels (no need to clean thoroughly).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Still on medium high",
+      "description": "Still on medium high heat, add wine. Let it simmer rapidly until it reduces by half - around 3 minutes.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add lemon and simmer",
+      "description": "Add lemon and simmer 1 minute.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Reduce heat to low",
+      "description": "Reduce heat to low. Add cubed butter and swirl pan to make it melt but not go foamy. Sauce should be glossy, translucent and slightly thickened.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Stir in capers and",
+      "description": "Stir in capers and parsley. Serve chicken with Sauce, sprinkled with extra parsley if desired!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 358.0,
+    "protein": 33.0,
+    "carbohydrates": 5.0,
+    "fat": 19.0,
+    "saturated_fat": 8.0,
+    "trans_fat": 1.0,
+    "cholesterol": 122.0,
+    "sodium": 800.0,
+    "fiber": 1.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "recipetineats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/chicken-piccata/",
+    "country": "Italy",
+    "external_id": "recipetineats:chicken-piccata-lemon-chicken-with-capers",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

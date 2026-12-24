@@ -1,0 +1,265 @@
+{
+  "recipe_id": "rec_400",
+  "title": "Creamy Oven-Baked Chicken Thighs Recipe",
+  "description": "Creamy oven-baked chicken thighs cooked in one skillet. The chicken comes out tender with crunchy skin, sitting in a creamy mushroom sauce that isn't watery or complicated to make.",
+  "images": {
+    "banner": "images/rec_400_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1233",
+      "name": "skin-on chicken thighs",
+      "quantity": 3.11,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "garlic powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1112",
+      "name": "onion powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1234",
+      "name": "cremini brown mushrooms",
+      "quantity": 15.4,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 6.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1063",
+      "name": "chicken broth",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_022",
+      "name": "Heavy cream",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1235",
+      "name": "Freshly grated Parmesan",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "Fresh parsley",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1143",
+      "name": "Salt and black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Season the chicken with",
+      "description": "Season the chicken with the powder ingredients. Try to go under the skin so the chicken is well seasoned and it doesn't burn.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In an oven safe",
+      "description": "In an oven safe pan or skillet, add the butter and the oil to sear the chicken until the chicken looks golden and crunchy. Take the chicken out and reserve.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Don’t discard the oil",
+      "description": "Don’t discard the oil from the pan. Use the same skillet/pan to cook the mushrooms with the chicken juices. Fry the mushrooms for about 3 minutes, mixing constantly",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the garlic and",
+      "description": "Add the garlic and let it cook until fragrant. For about 1 minute.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Gradually add chicken broth",
+      "description": "Gradually add chicken broth, make sure that everything is well mixed, and once it starts to boil add the heavy cream.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Add ½ cup of",
+      "description": "Add ½ cup of the grated parmesan cheese and mix until fully combine. Add ¼ tsp of salt and pepper to taste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Add the chicken back",
+      "description": "Add the chicken back into the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Move your skillet to",
+      "description": "Move your skillet to the oven and cook for 40 minutes. Take out of the oven, and top with the remaining ¼ cup of grated parmesan cheese, and parsley.",
+      "duration_seconds": 2400,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 672.0,
+    "protein": 40.0,
+    "carbohydrates": 7.0,
+    "fat": 54.0,
+    "saturated_fat": 19.0,
+    "trans_fat": 0.2,
+    "cholesterol": 241.0,
+    "sodium": 683.0,
+    "fiber": 1.0,
+    "sugar": 2.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/baked-mushroom-chicken-thighs/",
+    "country": "United States",
+    "external_id": "cafedelites:creamy-oven-baked-chicken-thighs-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

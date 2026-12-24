@@ -1,0 +1,355 @@
+{
+  "recipe_id": "rec_399",
+  "title": "Easy Loaded Potato Soup Recipe",
+  "description": "One-pot, easy potato soup in 40 minutes flat with almost no dishes left to wash. It is fast enough for a busy weeknight and filling enough to feed a hungry crowd on cold nights.",
+  "images": {
+    "banner": "images/rec_399_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_089",
+      "name": "potatoes",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_137",
+      "name": "bacon",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1228",
+      "name": "whole head of garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_073",
+      "name": "chicken stock",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1229",
+      "name": "½ cups low-fat cream",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1230",
+      "name": "shredded mozzarella cheese",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_1231",
+      "name": "shredded mild cheddar cheese",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_1232",
+      "name": "Chicken bouillon",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1143",
+      "name": "Salt and black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1112",
+      "name": "Onion powder",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "Garlic powder",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_912",
+      "name": "French baguette",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1228",
+      "name": "whole head of garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "Butter",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "Fresh parsley",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1230",
+      "name": "Shredded mozzarella cheese",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Separate the two heads",
+      "description": "Separate the two heads of garlic. Peel and mince one head for the soup. Roast the second head until soft and fragrant to use for the garlic bread.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat a large pot",
+      "description": "Heat a large pot over medium heat. Add the chopped bacon and cook until crispy. Remove the bacon and set aside, keeping the rendered fat in the pot.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the butter to",
+      "description": "Add the butter to the pot along with the diced onion. Cook until softened. Add the minced garlic and sauté until fragrant.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Stir in the diced",
+      "description": "Stir in the diced potatoes and cook for a few minutes, allowing them to absorb the flavours.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Sprinkle the flour over",
+      "description": "Sprinkle the flour over the potato mixture and stir well to coat everything evenly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Gradually pour in the",
+      "description": "Gradually pour in the chicken stock, stirring to combine. Add chicken bouillon, salt, black pepper, onion powder, and garlic powder to taste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Bring the soup to",
+      "description": "Bring the soup to a boil, then reduce the heat and simmer until the potatoes are tender, approximately 10–15 minutes.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Stir in the low-fat",
+      "description": "Stir in the low-fat cream and allow the soup to simmer gently until creamy and slightly thickened.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Mash the roasted garlic",
+      "description": "Mash the roasted garlic with softened butter until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Spread the roasted garlic",
+      "description": "Spread the roasted garlic butter evenly over the cut sides of the French baguette.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Sprinkle with fresh parsley",
+      "description": "Sprinkle with fresh parsley and shredded mozzarella cheese.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Bake until the cheese",
+      "description": "Bake until the cheese is melted and bubbly and the bread is golden.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Slice and serve alongside",
+      "description": "Slice and serve alongside the hot potato soup.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 531.0,
+    "protein": 25.0,
+    "carbohydrates": 40.0,
+    "fat": 30.0,
+    "saturated_fat": 15.0,
+    "trans_fat": 0.2,
+    "cholesterol": 70.0,
+    "sodium": 1393.0,
+    "fiber": 3.0,
+    "sugar": 7.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/easy-potato-soup/",
+    "country": "United States",
+    "external_id": "cafedelites:easy-loaded-potato-soup-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

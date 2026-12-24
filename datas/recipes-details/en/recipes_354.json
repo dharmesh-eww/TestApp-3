@@ -1,0 +1,251 @@
+{
+  "recipe_id": "rec_354",
+  "title": "Vietnamese pork salad",
+  "description": "Tom Kime's Vietnamese salad can be made ahead, leaving you to relax on a balmy summer's evening",
+  "images": {
+    "banner": "images/rec_354_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_461",
+      "name": "golden caster sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_980",
+      "name": "juice of 2 limes",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_981",
+      "name": "fresh red chilli deseeded and finely chopped",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_982",
+      "name": "a handful of coriander stems or roots",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_983",
+      "name": "each sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "Thai fish sauce and light soy sauce",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_984",
+      "name": "sesame seeds dry roasted until golden",
+      "quantity": 50.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roasted"
+    },
+    {
+      "ingredient_id": "ing_985",
+      "name": "pork tenderloin trimmed of fat",
+      "quantity": 500.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_986",
+      "name": "vegetable oil for brushing",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_987",
+      "name": "white cabbage shredded",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_988",
+      "name": "cucumber cut into matchsticks",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_989",
+      "name": "celery stalks",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "cut into matchsticks",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_990",
+      "name": "spring onions finely sliced",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_991",
+      "name": "red chilli seeded and finely chopped",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_992",
+      "name": "trimmed stems of lemongrass finely sliced",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_993",
+      "name": "zest of 1 lime",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_994",
+      "name": "a handful each of coriander and mint leaves",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "The day before: make",
+      "description": "The day before: make the dressing. Put the sugar and lime juice in a pan with 1 tbsp water and bring to the boil to dissolve the sugar. Add the chilli and coriander and stir well, then pulse in a blender until smooth. Tip into a bowl, then stir in the sesame oil, fish sauce, soy sauce and sesame seeds to make a dressing. Cover and chill until needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Two hours before serving",
+      "description": "Two hours before serving: heat a griddle pan. Preheat the oven to 200C/gas 6/fan 180C. Brush the pork with oil and griddle on all sides for a few minutes until seared. Transfer to a baking tray and put in the oven for about 10-12 minutes until cooked through. Cool, thinly slice against the grain of the meat. Tip into a bowl and pour over half the dressing.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "To serve: toss the",
+      "description": "To serve: toss the remaining salad ingredients in a bowl with the remaining dressing. Pile on to a platter, top with the pork slices and spoon over any juices.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 195.0,
+    "protein": 21.0,
+    "carbohydrates": 4.0,
+    "fat": 11.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1.1,
+    "fiber": 2.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Vietnam dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Tom Kime",
+    "platform": "bbcgoodfood",
+    "source": "https://www.bbcgoodfood.com/recipes/vietnamese-pork-salad",
+    "country": "Vietnam",
+    "external_id": "bbcgoodfood:vietnamese-pork-salad",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

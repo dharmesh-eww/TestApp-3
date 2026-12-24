@@ -1,0 +1,230 @@
+{
+  "recipe_id": "rec_356",
+  "title": "Thai Red Curry Paste",
+  "description": "Developed over years by the RecipeTin Family, this is our Thai Red Curry Paste recipe that will make a curry that is truly tastes like what you get at great Thai restaurants. Guided by world renowned Thai Chefs, this is a Thai Red Curry paste recipe that's doable for any home cook that we truly believe stacks up to the best of what you'll get at restaurants. See post for more background information. Use this to make Thai Red Curry! Recipe VIDEO above. Enjoy!",
+  "images": {
+    "banner": "images/rec_356_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1001",
+      "name": "dried chillis )",
+      "quantity": 16.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1002",
+      "name": "lemongrass  )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_1003",
+      "name": "grated galangal",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "peeled and grated )",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "peeled whole",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_1004",
+      "name": "shrimp paste in oil )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_305",
+      "name": "ground coriander",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1005",
+      "name": "chopped coriander/cilantro stem and roots )",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1006",
+      "name": "red shallots )",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_1007",
+      "name": "lime zest",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1008",
+      "name": "reserved chilli soaking water",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Taste dried chillies for",
+      "description": "Taste dried chillies for spiciness - see Note 1. Place the chopped chillies in a large boil and pour over about 3 cups of freshly boiled water. Leave to soak for a good 30 minutes or so.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Remove chillis and reserve",
+      "description": "Remove chillis and reserve water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Put chillis in a",
+      "description": "Put chillis in a blender or powerful food processor.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add remaining curry paste",
+      "description": "Add remaining curry paste ingredients into the blender along with 1/4 cup of the chilli soaking water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Blitz on high until",
+      "description": "Blitz on high until smooth - test by rubbing between your fingers. It takes around 20 seconds in my Vitamix which is a powerful blender. It might take up to 1 minute. Use a touch more water as required to aide with blending.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Scrape into a bowl",
+      "description": "Scrape into a bowl or airtight container. Store for up to 3 days in the fridge, or freeze it to use later.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Use in place of",
+      "description": "Use in place of store bought curry paste in recipes that call for it - especially Thai Red Curry!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_shellfish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain shellfish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Thailand dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "recipetineats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/thai-red-curry/",
+    "country": "Thailand",
+    "external_id": "recipetineats:thai-red-curry-paste",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

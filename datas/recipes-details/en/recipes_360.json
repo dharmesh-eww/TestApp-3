@@ -1,0 +1,273 @@
+{
+  "recipe_id": "rec_360",
+  "title": "Miso-Glazed Eggplant",
+  "description": "Baked and broiled in the oven, this Miso-Glazed Eggplant is easily the dream dish of any eggplant lover! The eggplant pieces are nicely caramelized on the edges yet so creamy in the middle. It‘s a satisfying vegan dish that you can make in 30 minutes.",
+  "images": {
+    "banner": "images/rec_360_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_738",
+      "name": "miso",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake )",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1017",
+      "name": "Japanese eggplants )",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_762",
+      "name": "green onion/scallion )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1018",
+      "name": "shiso leaves  )",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_736",
+      "name": "toasted white sesame seeds",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Gather all the ingredients",
+      "description": "Gather all the ingredients. Set the rack in the center of the oven about 7 inches (18 cm) away from the heating element. Preheat the oven to 425ºF (220ºC). For convection, reduce the temperature by 25ºF (15ºC).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Combine 3 tbsp miso",
+      "description": "Combine 3 Tbsp miso and 1 Tbsp sugar in a small bowl. Mix well to dissolve the sugar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add 1 tbsp mirin",
+      "description": "Add 1 Tbsp mirin and ½ Tbsp sake and stir. If needed, you can add a bit more sake until you reach your preferred consistency, as some miso is chunkier than others. Mix well and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Cut off the stem",
+      "description": "Cut off the stem and calyx of 3 Japanese eggplants. Cut the eggplants in half lengthwise from stem to tip, creating boat-like halves. If your eggplants are long, you can cut them in half crosswise so they're shorter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "With the knife, score",
+      "description": "With the knife, score the cut surface of eggplant diagonally about ⅛ inch (3 mm) deep and apart. Work in one direction first and then the other, creating a crisscross pattern on the flesh. Tip: In addition to improving the presentation, this crisscross scoring helps the eggplants cook faster and absorb more flavor.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Soak them in water",
+      "description": "Soak them in water for 10 minutes to remove the astringency. Blot them with paper towels or a clean kitchen towel and place on a baking sheet lined with parchment paper.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Brush the cut surface",
+      "description": "Brush the cut surface with 1 Tbsp toasted sesame oil. Turn them over so they are cut side down on the baking sheet.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Bake the eggplants at",
+      "description": "Bake the eggplants at 425ºF (220ºC) for 15 minutes.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Meanwhile, cut 1 green",
+      "description": "Meanwhile, cut 1 green onion/scallion into thin rounds. Roll up 5 shiso leaves (perilla/ooba) and cut them into julienned strips.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "After 15 minutes, the",
+      "description": "After 15 minutes, the eggplant flesh should be soft and the skin slightly shriveled. Remove the baking sheet from the oven. Now, preheat the broiler. Keep the rack in the same center position, roughly 7 inches (18 cm) away from the heating element.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Carefully turn the eggplants",
+      "description": "Carefully turn the eggplants cut side up and brush the flesh with a layer of sweet miso glaze. Coat the surface completely. You don't need to use all the glaze; one batch makes enough for 3 large or 5 medium eggplants. Tip: You can freeze any leftover glaze to use later or enjoy it as a dip for veggies.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Place the eggplants under",
+      "description": "Place the eggplants under the broiler until the glaze begins to bubble and caramelize, about 3–5 minutes. Remove from the broiler. Tip: The cooking time varies based on how far away you place the food from the heating element.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Sprinkle the baked eggplants",
+      "description": "Sprinkle the baked eggplants with 2 tsp toasted white sesame seeds, sliced green onions, and julienned shiso leaves. I serve a dab of yuzu kosho (optional) on a maple leaf for a spicy kick. Serve immediately.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "You can keep the",
+      "description": "You can keep the nasu dengaku leftovers in an airtight container and store it in the refrigerator for 3 days. You can keep the miso glaze leftovers in the fridge for up to 7 days or in the freezer for up to 1 month.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 105.0,
+    "protein": 3.0,
+    "carbohydrates": 15.0,
+    "fat": 4.0,
+    "saturated_fat": 1.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 321.0,
+    "fiber": 6.0,
+    "sugar": 9.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/miso-glazed-eggplant/",
+    "country": "Japan",
+    "external_id": "justonecookbook:miso-glazed-eggplant",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

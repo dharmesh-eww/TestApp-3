@@ -1,0 +1,263 @@
+{
+  "recipe_id": "rec_359",
+  "title": "Butter Shoyu Chicken",
+  "description": "Glazed with a delicious soy-butter sauce, this Butter Shoyu Chicken will win your family‘s heart! It is a simple recipe that produces a luxurious result. The chicken is exceptionally moist and tender and so flavorful. It‘s ready in just 25 minutes.",
+  "images": {
+    "banner": "images/rec_359_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_775",
+      "name": "boneless",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "skin-on chicken thighs",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_740",
+      "name": "Diamond Crystal kosher salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_747",
+      "name": "neutral oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake )",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Gather all the ingredients",
+      "description": "Gather all the ingredients.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "From 1 lb boneless",
+      "description": "From 1 lb boneless, skin-on chicken thighs, cut each chicken thigh into 2 pieces (as you see, this chicken thigh is large). Cut off any excess fat. Prick the skin with the tip of the knife to help distribute the flavors and heat faster.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Lightly sprinkle both sides",
+      "description": "Lightly sprinkle both sides with ¼ tsp Diamond Crystal kosher salt and ⅛ tsp freshly ground black pepper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Combine the sauce ingredients",
+      "description": "Combine the sauce ingredients in a small bowl: 2½ Tbsp soy sauce, 2 Tbsp sake, 1 Tbsp mirin, and 1 Tbsp sugar. Whisk until the sugar is dissolved. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Heat a large frying",
+      "description": "Heat a large frying pan over medium heat. When it‘s hot, add 1 Tbsp neutral oil and distribute it evenly. Add the chicken, skin side down, to the hot pan. (If you‘re doubling the recipe, fry the chicken in batches and return it to the pan before continuing to the next section.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cook the chicken until",
+      "description": "Cook the chicken until golden brown, roughly 4–5 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "When the bottom side",
+      "description": "When the bottom side is nicely brown and crisp, flip over and cook the other side for 3 minutes.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add 4 tbsp sake",
+      "description": "Add 4 Tbsp sake and cook, covered, until cooking liquid is gone.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Remove the lid and",
+      "description": "Remove the lid and wipe off any excess oil from the frying pan with a paper towel.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Add the sauce ingredients",
+      "description": "Add the sauce ingredients and 1 Tbsp unsalted butter.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Coat the chicken well",
+      "description": "Coat the chicken well with the sauce. Spoon it over the chicken a few times.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Serve the chicken onto",
+      "description": "Serve the chicken onto a plate and drizzle it with some sauce. I usually serve simple veggies like blanched broccoli and tomatoes (serve with homemade Wafu Dressing or Sesame Dressing).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "You can keep the",
+      "description": "You can keep the leftovers in an airtight container and store in the refrigerator for up to 3 days and in the freezer for a month.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 659.0,
+    "protein": 38.0,
+    "carbohydrates": 9.0,
+    "fat": 47.0,
+    "saturated_fat": 17.0,
+    "trans_fat": 1.0,
+    "cholesterol": 233.0,
+    "sodium": 1016.0,
+    "fiber": 1.0,
+    "sugar": 6.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "justonecookbook",
+    "platform": "justonecookbook",
+    "source": "https://www.justonecookbook.com/teriyaki-chicken/",
+    "country": "Japan",
+    "external_id": "justonecookbook:butter-shoyu-chicken",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

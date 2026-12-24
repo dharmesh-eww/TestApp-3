@@ -1,0 +1,350 @@
+{
+  "recipe_id": "rec_397",
+  "title": "Khandvi Recipe",
+  "description": "Khandvi is a classic Gujarati snack of gram flour (besan) and sour buttermilk, cooked together until smooth and thick. The batter is spread thin, cut into strips and rolled, then finished with a tempering of mustard seeds, sesame seeds, curry leaves and green chilies. Soft, light and mildly spiced, khandvi makes a healthy tea-time snack.",
+  "images": {
+    "banner": "images/rec_397_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1204",
+      "name": "/ 100 grams besan )",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1205",
+      "name": "/ 150 grams sour curd",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1206",
+      "name": "water  in place of the curd and water)",
+      "quantity": 2.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1207",
+      "name": "ginger-green chili paste",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_607",
+      "name": "turmeric powder",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.67,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_854",
+      "name": "asafoetida )",
+      "quantity": 1.0,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_371",
+      "name": "coconut",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_082",
+      "name": "coriander leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1208",
+      "name": "curry leaves",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_233",
+      "name": "mustard seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1209",
+      "name": "white sesame seeds",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_809",
+      "name": "green chilies",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Take the sour curd",
+      "description": "Take the sour curd in a bowl. Add the water and whisk until smooth to make buttermilk.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the ginger-green chili",
+      "description": "Add the ginger-green chili paste, turmeric powder, asafoetida and salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "If your curd is",
+      "description": "If your curd is not sour, add about ½ teaspoon lemon juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the besan. whisk",
+      "description": "Add the besan. Whisk with a wire whisk or a hand-held beater until the batter is completely smooth, with no lumps.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Grease a few large",
+      "description": "Grease a few large plates, steel lids (thalis) or the back of a large baking tray with oil. A clean kitchen counter also works.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Mix the chopped coriander",
+      "description": "Mix the chopped coriander leaves and grated coconut. Keep aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Pour the batter into",
+      "description": "Pour the batter into a saucepan or a wide frying pan. Keep the heat on low and begin to stir.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Stir continuously as the",
+      "description": "Stir continuously as the batter heats up, so that no lumps form.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "The batter will keep",
+      "description": "The batter will keep thickening. Keep stirring. A wooden spatula or a heatproof silicone spatula works best.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Do not let the",
+      "description": "Do not let the batter stick to the bottom of the pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "When the batter has",
+      "description": "When the batter has thickened well, do a plate test.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Spread a few teaspoons",
+      "description": "Spread a few teaspoons of the batter on a greased plate. Let it cool a little and try to roll it. If it does not roll, cook the batter some more and test again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "It took me about",
+      "description": "It took me about 17 minutes on low heat to get the right consistency. The time will vary with the heat, the size of the pan and how thick its base is. If the batter becomes too thick, spread it anyway. The layers will be thicker, but they still taste good.",
+      "duration_seconds": 1020,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Quickly pour ½ to",
+      "description": "Quickly pour ½ to ⅔ cup of the hot batter onto each greased plate and spread it thinly and evenly with a spatula. Work fast, because the cooked batter sets as it cools.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Let it cool slightly",
+      "description": "Let it cool slightly, then sprinkle the coconut-coriander mixture lightly over it. You can skip this filling and use the mixture as a garnish at the end.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Cut into equal-sized strips",
+      "description": "Cut into equal-sized strips.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Gently but tightly roll",
+      "description": "Gently but tightly roll each strip. If the strips are long, roll halfway, cut and make a second roll with the rest.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Arrange the rolls next",
+      "description": "Arrange the rolls next to each other on a serving plate, or stack them neatly.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 197.0,
+    "protein": 9.0,
+    "carbohydrates": 21.0,
+    "fat": 9.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": 6.0,
+    "sodium": 444.0,
+    "fiber": 4.0,
+    "sugar": 6.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/khandvi-recipe-how-to-make-khandvi/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:khandvi-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

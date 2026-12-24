@@ -1,0 +1,435 @@
+{
+  "recipe_id": "rec_364",
+  "title": "Pav Bhaji Recipe",
+  "description": "Pav Bhaji is a popular Mumbai street food of spiced, buttery mashed vegetables served with soft pav (dinner rolls) toasted in butter. The bhaji is made with potatoes, cauliflower, green peas, carrots, capsicum and tomatoes, flavored with pav bhaji masala. It is topped with butter and served with chopped onions, coriander leaves and lemon wedges. This stovetop recipe gives you the classic street-style taste at home.",
+  "images": {
+    "banner": "images/rec_364_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/YGbMuOJI.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/YGbMuOJI-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1032",
+      "name": "sized or  potatoes",
+      "quantity": 3.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1033",
+      "name": "to 1¼ cups or  grams cauliflower",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_438",
+      "name": "carrot",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_844",
+      "name": "green peas",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1034",
+      "name": "French beans",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1035",
+      "name": "to 2½ cups water",
+      "quantity": 2.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_162",
+      "name": "cumin seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1036",
+      "name": "or 1 medium onion",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_225",
+      "name": "ginger garlic paste",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_809",
+      "name": "green chilies",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1037",
+      "name": "capsicum )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_131",
+      "name": "tomatoes )",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_607",
+      "name": "turmeric powder )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1038",
+      "name": "Kashmiri chili powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_1039",
+      "name": "Pav Bhaji Masala",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1035",
+      "name": "to 2 cups water",
+      "quantity": 1.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1040",
+      "name": "pav  or as required)",
+      "quantity": 12.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_082",
+      "name": "coriander leaves",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Rinse, peel and chop",
+      "description": "Rinse, peel and chop the potatoes, cauliflower, carrot and French beans.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the chopped vegetables",
+      "description": "Add the chopped vegetables and green peas to a pressure cooker.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the water",
+      "description": "Add the water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pressure cook for 5",
+      "description": "Pressure cook for 5 to 6 whistles, or about 12 minutes on medium heat.",
+      "duration_seconds": 720,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Let the pressure settle",
+      "description": "Let the pressure settle on its own, then open the cooker. The vegetables should be soft and fully cooked. Keep them aside with their cooking water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Heat the butter in",
+      "description": "Heat the butter in a pan, kadai or large tawa.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "When the butter melts",
+      "description": "When the butter melts, add the cumin seeds and let them crackle and change color.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add the onions and",
+      "description": "Add the onions and sauté on low to medium heat until translucent.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add the ginger-garlic paste",
+      "description": "Add the ginger-garlic paste and sauté until its raw aroma goes away.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Add the green chilies",
+      "description": "Add the green chilies and mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add the tomatoes and",
+      "description": "Add the tomatoes and sauté on low to medium heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Cook for 6 to",
+      "description": "Cook for 6 to 7 minutes, until the tomatoes turn soft and mushy and the butter starts releasing from the sides. Sprinkle some water if they stick to the pan.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Add the capsicum and",
+      "description": "Add the capsicum and sauté for 2 to 3 minutes. No need to cook it until very soft, as it softens while the bhaji simmers.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Add the turmeric powder",
+      "description": "Add the turmeric powder and Kashmiri red chili powder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "Add the pav bhaji",
+      "description": "Add the pav bhaji masala and mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Add the cooked vegetables",
+      "description": "Add the cooked vegetables along with all of their cooking water. Mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Season with salt",
+      "description": "Season with salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Mash the vegetables directly",
+      "description": "Mash the vegetables directly in the pan with a potato masher. Mash more for a smooth bhaji, or less for a chunky one.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 531.0,
+    "protein": 16.0,
+    "carbohydrates": 88.0,
+    "fat": 14.0,
+    "saturated_fat": 6.0,
+    "trans_fat": 1.0,
+    "cholesterol": 18.0,
+    "sodium": 896.0,
+    "fiber": 13.0,
+    "sugar": 10.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/pav-bhaji-recipe-mumbai-pav-bhaji/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:pav-bhaji-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

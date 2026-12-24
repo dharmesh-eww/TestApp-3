@@ -1,0 +1,287 @@
+{
+  "recipe_id": "rec_381",
+  "title": "Easy Vegan Ramen",
+  "description": "Amazing, 10-ingredient vegan ramen made with 1-pot mushroom broth, crispy tofu, and miso-roasted vegetables. A hearty, satisfying, and delicious plant-based meal.",
+  "images": {
+    "banner": "images/rec_381_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/embed/V5T6tEVtAGE?feature=oembed",
+    "thumbnail": "https://i.ytimg.com/vi/V5T6tEVtAGE/hqdefault.jpg",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1122",
+      "name": "grape seed or avocado oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 5.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "roughly chopped )",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_1123",
+      "name": "3-inch piece ginger )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion )",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_299",
+      "name": "vegetable stock",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1124",
+      "name": "tamari or soy sauce )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1125",
+      "name": "dehydrated shiitake mushrooms",
+      "quantity": 0.5,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1126",
+      "name": "white or yellow miso paste",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_1127",
+      "name": "ramen noodles*",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1128",
+      "name": "chopped green onion )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1129",
+      "name": "extra-firm tofu )",
+      "quantity": 10.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1130",
+      "name": "Miso-glazed carrots*",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1131",
+      "name": "Miso-glazed baby bok choy*",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Heat a large pot",
+      "description": "Heat a large pot over medium-high heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Once hot, add oil",
+      "description": "Once hot, add oil, garlic, ginger, and onion. Sauté, stirring occasionally for 5-8 minutes or until the onion has developed a slight sear (browned edges).",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add 1 cup (240",
+      "description": "Add 1 cup (240 ml // amount as original recipe is written // adjust if altering batch size) of the vegetable broth to deglaze the bottom of the pan. Use a whisk (or wooden spoon) to scrape up any bits that may have stuck to the bottom to enhance the flavor of the broth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add remaining 5 cups",
+      "description": "Add remaining 5 cups (1200 ml // amount as original recipe is written // adjust if altering batch size) vegetable broth, tamari or soy sauce, and dehydrated mushrooms - stir.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bring to a simmer",
+      "description": "Bring to a simmer over medium heat, then reduce heat to low and cover. Simmer on low for at least 1 hour, up to 2-3, stirring occasionally. The longer it cooks, the more the flavor will deepen and develop.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Taste broth and adjust",
+      "description": "Taste broth and adjust seasonings as needed, adding more soy sauce or sesame oil if desired. Add the miso paste at this time.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "When you’re 30 minutes",
+      "description": "When you’re 30 minutes from serving, prepare any desired toppings (see notes for miso-glazed carrots, baby bok choy, and quick-seared tofu).",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Noodles: fill a large",
+      "description": "NOODLES: Fill a large saucepan or pot with water and bring to a boil. Once boiling, add ramen noodles (depending on size of pan you may need to do this in two batches // use fewer or more batches if altering batch size) and cook according to package instructions - about 4-5 minutes. Drain and set aside.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Strain broth and reserve",
+      "description": "Strain broth and reserve mushrooms for serving. (Save onions and ginger for serving as well, if desired, though I discarded them).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "To serve, divide ramen",
+      "description": "To serve, divide ramen noodles between four (amount as original recipe is written // adjust if altering batch size) serving bowls. Top with strained broth and desired toppings, such as carrots, bok choy, green onion, or seared tofu. Serve with chili garlic sauce (found here) for added heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Best when fresh, though",
+      "description": "Best when fresh, though the broth can be stored (separately) in the refrigerator for up to 5 days and in the freezer for up to 1 month.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 340.0,
+    "protein": 9.3,
+    "carbohydrates": 41.6,
+    "fat": 14.2,
+    "saturated_fat": 5.1,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1903.0,
+    "fiber": 3.6,
+    "sugar": 3.1
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Japan dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/easy-vegan-ramen/",
+    "country": "Japan",
+    "external_id": "minimalistbaker:easy-vegan-ramen",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

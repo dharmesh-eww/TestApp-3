@@ -1,0 +1,222 @@
+{
+  "recipe_id": "rec_396",
+  "title": "Peanut Butter Blossoms",
+  "description": "This peanut butter blossom recipe is so delicious and easy to make! Use Hershey's Kisses for a classic blossom, chocolate hearts for Valentine's Day, or your favorite chocolate. This recipe uses almond flour, so it's gluten-free. Recipe yields about 30 cookies.",
+  "images": {
+    "banner": "images/rec_396_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/hXLeicEj.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/hXLeicEj-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1199",
+      "name": "¾ cups  blanched almond flour",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "spooned and leveled",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1200",
+      "name": "½ teaspoons baking powder",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1197",
+      "name": "fine salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1201",
+      "name": "creamy peanut butter",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 4.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "melted",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_153",
+      "name": "egg",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "for rolling",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1202",
+      "name": "Hershey’s Kisses or other small chocolate candies*",
+      "quantity": 30.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1203",
+      "name": "Flaky sea salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "optional",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 350 degrees Fahrenheit. Line a large baking sheet with parchment paper and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large mixing",
+      "description": "In a large mixing bowl, combine the almond flour, baking powder and salt, and whisk to blend. In a smaller bowl, combine the peanut butter, maple syrup, butter, egg, and vanilla extract, and whisk until blended. Stir the wet mixture into the dry mixture until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Scoop the dough with",
+      "description": "Scoop the dough with a small cookie scoop or use one tablespoon per cookie. Roll each scoop into a 1-inch ball, then gently roll each ball in the sugar until coated (the dough is soft; don’t worry about making them perfect balls).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Place the cookies on",
+      "description": "Place the cookies on the lined sheet, leaving a couple inches of space around each one (you’ll need to bake the cookies in 2 batches). Bake the cookies for 8 minutes, then remove them from the oven. Lightly press a chocolate into the center of each cookie, allowing it to crack lightly around the edges. Return the pan to the oven and bake for 2 more minutes.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Remove the cookies from",
+      "description": "Remove the cookies from the oven. If desired, lightly sprinkle them with flaky salt while the cookies are still warm. Let them cool completely on the baking sheet, then store them in an air-tight container.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_peanuts",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, peanuts, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Kathryne Taylor",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/peanut-butter-blossoms/?adt_ei=*|EMAIL|*",
+    "country": "United States",
+    "external_id": "cookieandkate:peanut-butter-blossoms",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

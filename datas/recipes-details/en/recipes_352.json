@@ -1,0 +1,228 @@
+{
+  "recipe_id": "rec_352",
+  "title": "Thai red curry",
+  "description": "Forget ordering takeaway and make your own Thai red chicken curry at home. This classic dish takes just 15 minutes to prep and it's bursting with flavour.",
+  "images": {
+    "banner": "images/rec_352_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_225",
+      "name": "ginger & garlic paste",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_506",
+      "name": "red curry paste",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_146",
+      "name": "coconut milk",
+      "quantity": 800.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_968",
+      "name": "skinless",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "boneless chicken thighs cut into large chunks",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_969",
+      "name": "lime leaves",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_079",
+      "name": "fish sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "brown sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_970",
+      "name": "Thai basil",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "basil or coriander, plus extra to serve",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_971",
+      "name": "red chilli sliced diagonally",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_972",
+      "name": "thumb-sized piece ginger cut into matchsticks",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_973",
+      "name": "cooked jasmine rice to serve",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Heat 1 tbsp vegetable",
+      "description": "Heat 1 tbsp vegetable oil in a large saucepan over a medium heat and fry 1 tbsp ginger and 1 tbsp garlic paste for 2 mins. Add 5-6 tbsp red curry paste, sizzle for a few secs, then pour in 800ml coconut milk.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Bring to the boil",
+      "description": "Bring to the boil, reduce to a simmer, stir a little and wait for the oil to rise to the surface.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add 8 skinless, boneless",
+      "description": "Add 8 skinless, boneless chicken thighs, cut into chunks, and lime leaves, and simmer for 12 mins or until the chicken is cooked through.",
+      "duration_seconds": 720,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add 1 tbsp of",
+      "description": "Add 1 tbsp of the fish sauce and a pinch of brown sugar, then taste – if you like it a little saltier, add more fish sauce; if you like it sweeter, add a little more sugar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Bring to the boil",
+      "description": "Bring to the boil, take off the heat and add ½ small pack Thai basil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Spoon the curry into",
+      "description": "Spoon the curry into four bowls and top with 1 red chilli, a thumb-sized piece of ginger and a few extra basil leaves. Serve with jasmine rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 557.0,
+    "protein": 27.0,
+    "carbohydrates": 9.0,
+    "fat": 45.0,
+    "saturated_fat": 32.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 2.4,
+    "fiber": 2.0,
+    "sugar": 5.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Thailand dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Elena Silcock",
+    "platform": "bbcgoodfood",
+    "source": "https://www.bbcgoodfood.com/recipes/thai-red-curry",
+    "country": "Thailand",
+    "external_id": "bbcgoodfood:thai-red-curry",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

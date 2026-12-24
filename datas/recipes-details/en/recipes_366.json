@@ -1,0 +1,350 @@
+{
+  "recipe_id": "rec_366",
+  "title": "Kadai Paneer Recipe (Restaurant Style)",
+  "description": "Kadai Paneer is a popular North Indian dish made with paneer cooked in a spiced tomato-based gravy along with onions and capsicum. The dish is flavored with freshly ground kadai masala and traditionally cooked in a thick-bottomed kadai. This version has a bold, slightly smoky taste and is commonly served with Indian breads.",
+  "images": {
+    "banner": "images/rec_366_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/sV6I1mRU.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/sV6I1mRU-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1050",
+      "name": "kashmiri red chilies",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_282",
+      "name": "coriander seeds",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1051",
+      "name": "to ½ cup  onions",
+      "quantity": 0.33,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_1052",
+      "name": "2 teaspoons",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1053",
+      "name": "to 3 cups  tomatoes",
+      "quantity": 2.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_1054",
+      "name": "to 1 cup  capsicum",
+      "quantity": 0.75,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_809",
+      "name": "green chilies",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_234",
+      "name": "garam masala",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_820",
+      "name": "paneer )",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Cubed"
+    },
+    {
+      "ingredient_id": "ing_1046",
+      "name": "dried fenugreek leaves )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_082",
+      "name": "coriander leaves )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_811",
+      "name": "inch ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a spice-grinder or",
+      "description": "In a spice-grinder or mixer-grinder or mortar-pestle take the coriander seeds and red chilies.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Grind to a semi-fine",
+      "description": "Grind to a semi-fine powder or fine powder and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a kadai or",
+      "description": "In a kadai or frying pan, heat oil. Add finely chopped onions and sauté them till they turn translucent.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Then add ginger-garlic paste",
+      "description": "Then add ginger-garlic paste. Saute till the raw aroma of ginger-garlic goes away.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Now add the finely",
+      "description": "Now add the finely chopped tomatoes. Saute tomatoes for 3 to 4 mins.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Then add the ground",
+      "description": "Then add the ground kadai masala to the tomatoes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Saute the tomatoes till",
+      "description": "Saute the tomatoes till the whole mixture become like a paste and starts to leave oil. The mixture will also look glossy and you will see oil releasing from the sides.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Now add the capsicum",
+      "description": "Now add the capsicum julienne. Saute the capsicum for about 3 to 4 minutes.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Then add green chilies",
+      "description": "Then add green chilies and water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Mix very well and",
+      "description": "Mix very well and saute till the capsicum is half-cooked.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add salt and garam",
+      "description": "Add salt and garam masala powder. Mix these well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Next add the paneer",
+      "description": "Next add the paneer cubes and gently stir to combine with the sautéed masala base.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Lastly add crushed frenugreek",
+      "description": "Lastly add crushed frenugreek leaves, ginger julienne and coriander leaves. Mix again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Serve kadai paneer, hot",
+      "description": "Serve kadai paneer, hot or warm with Indian flat breads - roti, paratha or naan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "You can also serve",
+      "description": "You can also serve it with a soft bread or fluffy dinner rolls and even jeera rice or peas pulao or steamed rice. Remember to serve with a side of thinly sliced onions and lemon wedges.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "You can make grilled",
+      "description": "You can make grilled sandwiches, toasties or a wrap or roll with the dry kadai paneer. Add some melting cheese when making these warm sandwiches or rolls.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Another idea is to",
+      "description": "Another idea is to make a pizza with the semi-dry kadai paneer and mozzarella cheese as toppings.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 4.0,
+    "serving_unit_id": "unit_g",
+    "calories": 321.0,
+    "protein": 10.0,
+    "carbohydrates": 12.0,
+    "fat": 27.0,
+    "saturated_fat": 10.0,
+    "trans_fat": null,
+    "cholesterol": 41.0,
+    "sodium": 428.0,
+    "fiber": 4.0,
+    "sugar": 5.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/kadai-paneer-recipe/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:kadai-paneer-recipe-restaurant-style",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

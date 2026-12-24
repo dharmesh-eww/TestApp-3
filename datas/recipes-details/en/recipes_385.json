@@ -1,0 +1,170 @@
+{
+  "recipe_id": "rec_385",
+  "title": "Horchata",
+  "description": "This Horchata recipe is my take on the popular favorite. It's made with rice, milk, vanilla, cinnamon, and water. It takes seconds to prep, is refreshing and absolutely delicious!",
+  "images": {
+    "banner": "images/rec_385_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/zuyXwqBx.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/zuyXwqBx-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1148",
+      "name": "uncooked long-grain white rice",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1149",
+      "name": "Mexican cinnamon sticks",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_861",
+      "name": "hot water",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1150",
+      "name": "1/2 cups granulated sugar",
+      "quantity": 0.33,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To a blender, add",
+      "description": "To a blender, add rice, 2 cups of hot water, and 2 Mexican cinnamon sticks.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Blend until the rice",
+      "description": "Blend until the rice and cinnamon sticks are roughly ground. Add the remaining water and blend again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Pour contents into a",
+      "description": "Pour contents into a pitcher or container with a fitted lid and refrigerate overnight or for at least 8 hours.",
+      "duration_seconds": 28800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour the rice mixture",
+      "description": "Pour the rice mixture through a fine mesh strainer or cheesecloth, into a pitcher. Discard the rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Stir in the milk",
+      "description": "Stir in the milk, vanilla, cinnamon, and sugar (to your preference). Chill until ready to serve. Stir well before serving and serve over ice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 269.0,
+    "protein": 6.0,
+    "carbohydrates": 53.0,
+    "fat": 3.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": 10.0,
+    "sodium": 42.0,
+    "fiber": 2.0,
+    "sugar": 15.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Mexico dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "tastesbetterfromscratch",
+    "platform": "tastesbetterfromscratch",
+    "source": "https://tastesbetterfromscratch.com/horchata/",
+    "country": "Mexico",
+    "external_id": "tastesbetterfromscratch:horchata",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

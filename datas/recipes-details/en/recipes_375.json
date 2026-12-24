@@ -1,0 +1,173 @@
+{
+  "recipe_id": "rec_375",
+  "title": "Cobb Salad",
+  "description": "This classic American Cobb salad is the the best kind of chopped salad layered with protein, veggies, and healthy fats! Watch how I make this in my kitchen in the video below.",
+  "images": {
+    "banner": "images/rec_375_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/Rr6UfThP.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/Rr6UfThP-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1093",
+      "name": "hard boiled eggs  )",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Quartered"
+    },
+    {
+      "ingredient_id": "ing_1094",
+      "name": "cooked bacon",
+      "quantity": 4.0,
+      "unit_id": "unit_piece",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1095",
+      "name": "cooked boneless skinless chicken breast",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1096",
+      "name": "romaine and green leaf lettuce",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_1097",
+      "name": "cherry or grape tomatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_1098",
+      "name": "blue cheese crumbles",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_046",
+      "name": "avocado",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_1099",
+      "name": "recipe Greek Salad Dressing",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1100",
+      "name": "chopped chives",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "salt and pepper",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Add the lettuce. place",
+      "description": "Add the lettuce. Place the chopped lettuce in a large bowl to form the base of the salad.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Layer the toppings. when",
+      "description": "Layer the toppings. When your eggs, bacon, and chicken are cooked and cooled, add them to your bowl of lettuce along with the tomatoes, avocado, and crumbled blue cheese.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Drizzle the dressing. add",
+      "description": "Drizzle the dressing. Add the simple Greek salad dressing (which is a simple red wine vinaigrette), toss the salad together, and enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 531.0,
+    "protein": 31.0,
+    "carbohydrates": 18.0,
+    "fat": 39.0,
+    "saturated_fat": 12.0,
+    "trans_fat": 0.0,
+    "cholesterol": 250.0,
+    "sodium": 621.0,
+    "fiber": 10.0,
+    "sugar": 5.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Lisa Bryan",
+    "platform": "downshiftology",
+    "source": "https://downshiftology.com/recipes/cobb-salad/",
+    "country": "United States",
+    "external_id": "downshiftology:cobb-salad",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

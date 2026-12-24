@@ -1,0 +1,378 @@
+{
+  "recipe_id": "rec_390",
+  "title": "Lasagna Bolognese",
+  "description": "This is the lasagna that won me over on a cold winter night in Bologna: thin sheets of pasta layered with slow-simmered ragù, silky besciamella, and plenty of Parmigiano-Reggiano. It takes a few hours, but most of that is the ragù gently bubbling on the stove while you make the pasta and sauce. The result is a generous pan that's meant for sharing.",
+  "images": {
+    "banner": "images/rec_390_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_027",
+      "name": "onions",
+      "quantity": 0.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "peeled and quartered)",
+      "preparation": "Quartered"
+    },
+    {
+      "ingredient_id": "ing_060",
+      "name": "carrots",
+      "quantity": 0.25,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "peeled and cut into large chunks)",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_428",
+      "name": "celery",
+      "quantity": 0.25,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "cut into large chunks)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_301",
+      "name": "ground beef",
+      "quantity": 1.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1173",
+      "name": "double-concentrated tomato paste",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": ")",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_1174",
+      "name": "dry wine )",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_033",
+      "name": "bay leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_960",
+      "name": "crushed tomatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_073",
+      "name": "chicken stock",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 5.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "milk",
+      "quantity": 5.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1175",
+      "name": "finely grated Parmigiano-Reggiano )",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_1176",
+      "name": "freshly grated nutmeg",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1177",
+      "name": "recipe fresh pasta )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1175",
+      "name": "finely grated Parmigiano-Reggiano )",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Get ready. in the",
+      "description": "Get ready. In the bowl of a food processor, pulse the onions, carrots, and celery until very finely chopped, but stop before they’re completely puréed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Make the soffritto. in",
+      "description": "Make the soffritto. In a large Dutch oven, warm 2 tablespoons of the olive oil over medium-high heat until it shimmers. Add the onion, carrot, and celery, stir to coat, and season with about 1/2 teaspoon salt. Sauté, stirring often, until soft and golden but not browned, about 12 to 15 minutes. Lower the heat to medium if the mixture starts to catch on the bottom of the pan. Transfer the soffritto to a dish, set it aside, and return the pot to the stove.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Brown the meat. increase",
+      "description": "Brown the meat. Increase the heat to medium-high and add the remaining tablespoon of olive oil. Add the meat, breaking it into crumbles. Cook, without stirring, until it’s browned and sizzling and any liquid has cooked off, about 12 to 15 minutes. Season with 2 teaspoons salt, add the tomato paste and garlic, and cook until fragrant, just 1 to 2 minutes.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Deglaze the pan. pour",
+      "description": "Deglaze the pan. Pour in the wine and scrape up any browned bits from the bottom of the pot. Let it bubble until mostly evaporated, about 3 minutes. Return the soffritto to the pot, add the bay leaves, crushed tomatoes, and stock, and bring the mixture to a boil.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Simmer the sauce. reduce",
+      "description": "Simmer the sauce. Reduce the heat to low and add the milk. Partially cover the pot and simmer. The sauce should bubble gently (not just steam) in at least one spot. Cook for 2 to 3 hours, stirring occasionally, until the sauce is thick, glossy, and orange and the free liquid has cooked away. Discard the bay leaves and adjust the seasoning to taste.",
+      "duration_seconds": 10800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Make or soak the",
+      "description": "Make or soak the pasta. While the ragù simmers, mix the dough for the pasta. Rest it for 1 hour. Alternatively, place the no-boil pasta in a flat baking dish and add hot water to cover them. Season with salt. Let the pasta soak, agitating the noodles occasionally to ensure they don’t stick together, until somewhat rehydrated, about 8 minutes. They won’t be as soft as cooked pasta. Carefully remove them from the water, lay them flat on clean kitchen towels, and pat them dry all over. As they sit, you’ll notice they grow more flexible.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Make the besciamella. melt",
+      "description": "Make the besciamella. Melt the butter and olive oil together in a medium saucepan over medium heat. Whisk in the flour and cook for 1 to 2 minutes, without letting it brown. Slowly pour in the milk, a little at a time, whisking constantly to prevent lumps, until thickened. Cook, whisking, for 6 to 8 minutes, until the sauce coats the back of a spoon. Whisk in Parmigiano-Reggiano. Season with the salt and nutmeg to taste.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Roll the pasta sheets",
+      "description": "Roll the pasta sheets (optional). Set up your pasta roller. Cut the dough into 4 pieces, flatten each, and pass it through the widest setting a few times, folding in thirds. Then pass each piece through each narrower setting twice. For lasagna, I roll to the thinner end of the range, because the sheets swell as they bake. Cut each long sheet into 9-inch lengths and lay them on a floured baking sheet, separated with a dusting of flour or parchment so they don’t stick together.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Cook the pasta sheets",
+      "description": "Cook the pasta sheets (optional). Bring a large pot of water to a boil and salt it generously. Set a bowl of ice water next to the stove. Cook the pasta sheets a few at a time for 30 to 45 seconds. Transfer them to the ice water for a few seconds, then lay them flat on clean kitchen towels and pat them dry all over.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Get ready. heat the",
+      "description": "Get ready. Heat the oven to 375°F (190°C) with a rack in the middle. Grease a 9×13-inch baking dish with olive oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Layer the lasagna. add",
+      "description": "Layer the lasagna. Add a thin layer of ragù (about 1 cup) to the bottom of the baking dish. Add a layer of pasta sheets, trimming them to fit if necessary. Add about 1 1/4 cups ragù, spread evenly. Drizzle 2/3 cup besciamella over the top. Sprinkle with Parmigiano-Reggiano. Repeat until you have 4 filled layers, then add a fifth and final layer of pasta. Finish the top with the last of the ragù and besciamella and a final blanket of Parmigiano.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Bake and rest. set",
+      "description": "Bake and rest. Set the lasagna on a rimmed baking sheet to catch any drips and bake for 45 minutes, until the top is bubbly and golden in spots. Let the lasagna rest for at least 20 minutes before slicing to let the layers set.",
+      "duration_seconds": 2700,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 407.8,
+    "protein": 26.2,
+    "carbohydrates": 16.3,
+    "fat": 25.0,
+    "saturated_fat": 11.4,
+    "trans_fat": 0.5,
+    "cholesterol": 76.1,
+    "sodium": 602.1,
+    "fiber": 1.7,
+    "sugar": 9.6
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/lasagna-bolognese-recipe/",
+    "country": "Italy",
+    "external_id": "themediterraneandish:lasagna-bolognese",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

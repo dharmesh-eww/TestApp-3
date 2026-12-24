@@ -1,0 +1,348 @@
+{
+  "recipe_id": "rec_387",
+  "title": "Classic English Trifle",
+  "description": "A classic English trifle with layers of sherry-soaked pound cake, fresh berries, homemade vanilla custard, and whipped cream.",
+  "images": {
+    "banner": "images/rec_387_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_459",
+      "name": "whole milk",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_190",
+      "name": "egg yolks",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "cut into 3 pieces",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 2.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1153",
+      "name": "seedless raspberry jam",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_269",
+      "name": "raspberries",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1154",
+      "name": "hulled and quartered strawberries",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Quartered"
+    },
+    {
+      "ingredient_id": "ing_1155",
+      "name": "cream sherry",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1156",
+      "name": "cold heavy cream",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1121",
+      "name": "Pinch salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1157",
+      "name": "prepared frozen pound cake",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "such as Sara Lee, thawed and cut into 1-in  cubes",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1155",
+      "name": "cream sherry",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1158",
+      "name": "Additional berries",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_790",
+      "name": "Fresh mint leaves",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a medium saucepan",
+      "description": "In a medium saucepan, heat the milk over medium heat until just simmering.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Meanwhile, in a large",
+      "description": "Meanwhile, in a large bowl, whisk the egg yolks, sugar, cornstarch, and salt until smooth and pale, 1 to 2 minutes. The mixture will be very thick at first, but will loosen as you whisk.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Remove the saucepan from",
+      "description": "Remove the saucepan from the heat. Gradually whisk about half of the hot milk into the egg mixture, adding it a ladleful at a time.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Pour the tempered egg",
+      "description": "Pour the tempered egg mixture back into the saucepan with the remaining milk, and cook over medium heat, whisking constantly, until the custard thickens to a pudding-like consistency and comes to a gentle boil, with large, lazy bubbles popping all over the surface, 2 to 3 minutes.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Remove from the heat",
+      "description": "Remove from the heat and whisk in the butter and vanilla.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Transfer the custard to",
+      "description": "Transfer the custard to a bowl and press a piece of plastic wrap directly onto the surface to prevent a skin from forming. Refrigerate until completely chilled, about 3 hours.",
+      "duration_seconds": 10800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "In a large bowl",
+      "description": "In a large bowl, warm the jam in the microwave until loosened, about 1 minute. Add the berries, sherry, and sugar, and toss gently to combine. Let sit while you whip the cream.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "In the bowl of",
+      "description": "In the bowl of a stand mixer fitted with the whisk attachment (or a large bowl if using a hand mixer), combine the heavy cream, sugar, vanilla, and salt. Beat on medium speed until medium peaks form that hold their shape but gently curl at the tips, 2 to 3 minutes. Do not overbeat.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Whisk the chilled custard",
+      "description": "Whisk the chilled custard until smooth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Place half of the",
+      "description": "Place half of the cake cubes in the bottom of a 9-in/23-cm (14-cup capacity) trifle dish or glass serving bowl. Drizzle with ¼ cup of the sherry.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Top with half of",
+      "description": "Top with half of the berry mixture (including half of the liquid in the bowl), half of the custard, and half of the whipped cream.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Repeat the layers once",
+      "description": "Repeat the layers once more, finishing with the whipped cream. Top with additional berries and fresh mint, if desired. Refrigerate for at least 12 hours or up to 24 hours before serving.",
+      "duration_seconds": 43200,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 516.0,
+    "protein": 7.0,
+    "carbohydrates": 63.0,
+    "fat": 27.0,
+    "saturated_fat": 14.0,
+    "trans_fat": null,
+    "cholesterol": 156.0,
+    "sodium": 298.0,
+    "fiber": 3.0,
+    "sugar": 47.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/classic-english-trifle.html",
+    "country": "United Kingdom",
+    "external_id": "onceuponachef:classic-english-trifle",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -2623,6 +2623,1311 @@
       "total_minutes": 45,
       "servings": 5,
       "details_file": "recipes-details/en/recipes_350.json"
+    },
+    {
+      "id": "rec_351",
+      "slug": "greek-salad",
+      "title": "Greek salad",
+      "short_description": "Make a fresh and colourful Greek salad in no time. It's great with grilled meats at a barbecue, or on its own as a veggie main",
+      "image": "images/rec_351_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_mediterranean",
+        "tag_summer",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 0,
+      "total_minutes": 15,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_351.json"
+    },
+    {
+      "id": "rec_352",
+      "slug": "thai-red-curry",
+      "title": "Thai red curry",
+      "short_description": "Forget ordering takeaway and make your own Thai red chicken curry at home. This classic dish takes just 15 minutes to prep and it's bursting with flavour.",
+      "image": "images/rec_352_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_curry",
+        "tag_gluten_free",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_352.json"
+    },
+    {
+      "id": "rec_353",
+      "slug": "saag-paneer",
+      "title": "Saag paneer",
+      "short_description": "An Indian dish with plenty of flavour, saag paneer is a well-loved vegetarian side dish. It's rich in calcium and folate from the spinach and is gluten-free,...",
+      "image": "images/rec_353_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_gluten_free",
+        "tag_paneer",
+        "tag_side_dish",
+        "tag_spinach",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_353.json"
+    },
+    {
+      "id": "rec_354",
+      "slug": "vietnamese-pork-salad",
+      "title": "Vietnamese pork salad",
+      "short_description": "Tom Kime's Vietnamese salad can be made ahead, leaving you to relax on a balmy summer's evening",
+      "image": "images/rec_354_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_vietnamese"
+      ],
+      "tag_ids": [
+        "tag_low_fat",
+        "tag_salad",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 55,
+      "total_minutes": 70,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_354.json"
+    },
+    {
+      "id": "rec_355",
+      "slug": "butter-chicken",
+      "title": "Butter Chicken",
+      "short_description": "RECIPE VIDEO above. This is a Chef recipe and is one of the easiest Indian curries to make. The Butter Chicken Sauce is so good that you will want it on tap!...",
+      "image": "images/rec_355_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "servings": 3,
+      "details_file": "recipes-details/en/recipes_355.json"
+    },
+    {
+      "id": "rec_356",
+      "slug": "thai-red-curry-paste",
+      "title": "Thai Red Curry Paste",
+      "short_description": "Developed over years by the RecipeTin Family, this is our Thai Red Curry Paste recipe that will make a curry that is truly tastes like what you get at great...",
+      "image": "images/rec_356_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_pescatarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 0,
+      "total_minutes": 10,
+      "servings": 1,
+      "details_file": "recipes-details/en/recipes_356.json"
+    },
+    {
+      "id": "rec_357",
+      "slug": "chicken-piccata-lemon-chicken-with-capers",
+      "title": "Chicken Piccata (Lemon Chicken with Capers)",
+      "short_description": "Recipe video above. If, like me, you find the sauce of other Chicken Piccata recipes too sour, and the chicken kind of bland, I think you'll love this versio...",
+      "image": "images/rec_357_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 0,
+      "total_minutes": 10,
+      "servings": 3,
+      "details_file": "recipes-details/en/recipes_357.json"
+    },
+    {
+      "id": "rec_358",
+      "slug": "japanese-potato-salad",
+      "title": "Japanese Potato Salad",
+      "short_description": "A classic, home-cooked side dish for more than 100 years, Japanese Potato Salad is distinct for its colorful addition of fresh vegetables, creamy texture, an...",
+      "image": "images/rec_358_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_potato",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 80,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_358.json"
+    },
+    {
+      "id": "rec_359",
+      "slug": "butter-shoyu-chicken",
+      "title": "Butter Shoyu Chicken",
+      "short_description": "Glazed with a delicious soy-butter sauce, this Butter Shoyu Chicken will win your family‘s heart! It is a simple recipe that produces a luxurious result. The...",
+      "image": "images/rec_359_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_359.json"
+    },
+    {
+      "id": "rec_360",
+      "slug": "miso-glazed-eggplant",
+      "title": "Miso-Glazed Eggplant",
+      "short_description": "Baked and broiled in the oven, this Miso-Glazed Eggplant is easily the dream dish of any eggplant lover! The eggplant pieces are nicely caramelized on the ed...",
+      "image": "images/rec_360_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 3,
+      "details_file": "recipes-details/en/recipes_360.json"
+    },
+    {
+      "id": "rec_361",
+      "slug": "nikujaga-japanese-meat-and-potato-stew",
+      "title": "Nikujaga (Japanese Meat and Potato Stew)",
+      "short_description": "Japanese Meat and Potato Stew (Nikujaga) is one of the most iconic home-cooked dishes in Japan. This comforting dish features thinly sliced beef and chunks o...",
+      "image": "images/rec_361_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_under_30_min",
+        "tag_beef",
+        "tag_potato",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_361.json"
+    },
+    {
+      "id": "rec_362",
+      "slug": "homemade-japanese-curry-powder",
+      "title": "Homemade Japanese Curry Powder",
+      "short_description": "With a rounded and sweet aroma, homemade Japanese curry powder (just like the popular S&B Curry Powder) is a staple in the Japanese pantry. Use this versatil...",
+      "image": "images/rec_362_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 0,
+      "total_minutes": 5,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_362.json"
+    },
+    {
+      "id": "rec_363",
+      "slug": "mujadara-lentils-and-rice-with-crispy-onions",
+      "title": "Mujadara: Lentils and Rice with Crispy Onions",
+      "short_description": "Mujadara (mujaddara) is a traditional Middle Eastern recipe made from lentils and rice. It's topped with crispy onions. This comforting vegan and gluten-free...",
+      "image": "images/rec_363_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_middle_eastern"
+      ],
+      "tag_ids": [
+        "tag_middle_eastern",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 105,
+      "total_minutes": 120,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_363.json"
+    },
+    {
+      "id": "rec_364",
+      "slug": "pav-bhaji-recipe",
+      "title": "Pav Bhaji Recipe",
+      "short_description": "Pav Bhaji is a popular Mumbai street food of spiced, buttery mashed vegetables served with soft pav (dinner rolls) toasted in butter. The bhaji is made with...",
+      "image": "images/rec_364_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "servings": 5,
+      "details_file": "recipes-details/en/recipes_364.json"
+    },
+    {
+      "id": "rec_365",
+      "slug": "aloo-gobi-recipe-potato-cauliflower-curry",
+      "title": "Aloo Gobi Recipe (Potato & Cauliflower Curry)",
+      "short_description": "Aloo Gobi is a popular North Indian dish made with potatoes, cauliflower, onions, herbs and spices. It can be prepared either as a dry sabzi or as a curry, w...",
+      "image": "images/rec_365_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_365.json"
+    },
+    {
+      "id": "rec_366",
+      "slug": "kadai-paneer-recipe-restaurant-style",
+      "title": "Kadai Paneer Recipe (Restaurant Style)",
+      "short_description": "Kadai Paneer is a popular North Indian dish made with paneer cooked in a spiced tomato-based gravy along with onions and capsicum. The dish is flavored with...",
+      "image": "images/rec_366_banner.jpg",
+      "category_ids": [
+        "cat_curries_gravies"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 5,
+      "cook_minutes": 25,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_366.json"
+    },
+    {
+      "id": "rec_367",
+      "slug": "quick-easy-banana-muffins",
+      "title": "Quick & Easy Banana Muffins",
+      "short_description": "These banana muffins are soft, buttery, and spiced with cinnamon. They're wonderful plain, but taste fantastic with 1 cup chopped walnuts or chocolate chips....",
+      "image": "images/rec_367_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_367.json"
+    },
+    {
+      "id": "rec_368",
+      "slug": "lemon-bars",
+      "title": "Lemon Bars",
+      "short_description": "You only need 7 ingredients to make these lemon bars. The lemon curd filling is extra thick and creamy and sits on an irresistible butter shortbread crust. A...",
+      "image": "images/rec_368_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "total_minutes": 230,
+      "servings": 24,
+      "details_file": "recipes-details/en/recipes_368.json"
+    },
+    {
+      "id": "rec_369",
+      "slug": "zuppa-toscana-olive-garden-copycat",
+      "title": "Zuppa Toscana - Olive Garden Copycat",
+      "short_description": "Homemade Zuppa Toscana is loaded with Italian sausage, bacon, kale and potatoes. Learn how to make Zuppa Toscana soup as made popular by Olive Garden!",
+      "image": "images/rec_369_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 35,
+      "cook_minutes": 35,
+      "total_minutes": 70,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_369.json"
+    },
+    {
+      "id": "rec_370",
+      "slug": "pan-seared-salmon-with-lemon-butter-sauce-video",
+      "title": "Pan Seared Salmon with Lemon Butter Sauce (VIDEO)",
+      "short_description": "A simple, elegant Pan Seared Salmon recipe in a lemon browned butter sauce. Searing the salmon forms an irresistible exterior that seals in the salmon's mois...",
+      "image": "images/rec_370_banner.jpg",
+      "category_ids": [
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 5,
+      "total_minutes": 10,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_370.json"
+    },
+    {
+      "id": "rec_371",
+      "slug": "fish-tacos-recipe-with-best-fish-taco-sauce",
+      "title": "Fish Tacos Recipe with Best Fish Taco Sauce!",
+      "short_description": "Our all-time favorite fish tacos recipe! These are loaded with fresh ingredients and perfectly seasoned plump fish. Don't skip the best fish taco sauce - an...",
+      "image": "images/rec_371_banner.jpg",
+      "category_ids": [
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 55,
+      "servings": 24,
+      "details_file": "recipes-details/en/recipes_371.json"
+    },
+    {
+      "id": "rec_372",
+      "slug": "borscht-recipe-with-meat",
+      "title": "Borscht Recipe with Meat",
+      "short_description": "Borscht is originally Ukrainian but it is made by most Slavic people and is a very common food in Russia. P.S. The list of ingredients looks lengthy but they...",
+      "image": "images/rec_372_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_ukrainian"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 90,
+      "total_minutes": 120,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_372.json"
+    },
+    {
+      "id": "rec_373",
+      "slug": "most-delicious-falafel-recipe-fried-or-baked",
+      "title": "Most Delicious Falafel Recipe (Fried or Baked)",
+      "short_description": "The best authentic falafel recipe you can make at home! A simple combination of chickpeas, herbs and spices that's blended together and fried (or baked). The...",
+      "image": "images/rec_373_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mediterranean"
+      ],
+      "tag_ids": [
+        "tag_mediterranean",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 45,
+      "cook_minutes": 10,
+      "total_minutes": 55,
+      "servings": 18,
+      "details_file": "recipes-details/en/recipes_373.json"
+    },
+    {
+      "id": "rec_374",
+      "slug": "baba-ganoush-authentic-smoky",
+      "title": "Baba Ganoush (Authentic & Smoky)",
+      "short_description": "This baba ganoush is a deliciously creamy and smoky roasted eggplant dip that tastes amazing with fresh-cut vegetables or when slathered onto bread. It's the...",
+      "image": "images/rec_374_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_middle_eastern"
+      ],
+      "tag_ids": [
+        "tag_middle_eastern",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 30,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_374.json"
+    },
+    {
+      "id": "rec_375",
+      "slug": "cobb-salad",
+      "title": "Cobb Salad",
+      "short_description": "This classic American Cobb salad is the the best kind of chopped salad layered with protein, veggies, and healthy fats! Watch how I make this in my kitchen i...",
+      "image": "images/rec_375_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 2,
+      "details_file": "recipes-details/en/recipes_375.json"
+    },
+    {
+      "id": "rec_376",
+      "slug": "ni-oise-salad",
+      "title": "Niçoise Salad",
+      "short_description": "Niçoise salad is a classic French salad piled with leafy greens, vegetables, flaked tuna, boiled eggs, and a tangy lemon vinaigrette — it's the perfect summe...",
+      "image": "images/rec_376_banner.jpg",
+      "category_ids": [
+        "cat_salads"
+      ],
+      "cuisine_ids": [
+        "cui_french"
+      ],
+      "tag_ids": [
+        "tag_french",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_376.json"
+    },
+    {
+      "id": "rec_377",
+      "slug": "hearty-black-bean-quesadillas",
+      "title": "Hearty Black Bean Quesadillas",
+      "short_description": "These Hearty Black Bean Quesadillas are an easy vegetarian snack or light meal that are filling, flavorful, and freezer-friendly!",
+      "image": "images/rec_377_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_breakfast",
+        "tag_freezer_friendly",
+        "tag_snack",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "total_minutes": 15,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_377.json"
+    },
+    {
+      "id": "rec_378",
+      "slug": "one-pot-cajun-chicken-pasta",
+      "title": "One Pot Cajun Chicken Pasta",
+      "short_description": "Cook a complete dinner in one pot with this Creamy Cajun Chicken Pasta, using mostly pantry-stable items. Perfect for busy weeknights!",
+      "image": "images/rec_378_banner.jpg",
+      "category_ids": [
+        "cat_noodles_pasta"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_dinner",
+        "tag_one_pot",
+        "tag_quick",
+        "tag_spicy",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_378.json"
+    },
+    {
+      "id": "rec_379",
+      "slug": "curried-chickpeas-with-spinach",
+      "title": "Curried Chickpeas with Spinach",
+      "short_description": "These super fast Curried Chickpeas with spinach are packed with flavor and nutrients, vegan, gluten-free, and filling! Plus they freeze great!",
+      "image": "images/rec_379_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_30_min",
+        "tag_gluten_free",
+        "tag_quick",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "easy",
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_379.json"
+    },
+    {
+      "id": "rec_380",
+      "slug": "slow-cooker-chicken-tortilla-soup",
+      "title": "Slow Cooker Chicken Tortilla Soup",
+      "short_description": "This Slow Cooker Chicken Tortilla Soup offers a deep, comforting, smoky flavor with simple ingredients and minimal effort.",
+      "image": "images/rec_380_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 240,
+      "total_minutes": 250,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_380.json"
+    },
+    {
+      "id": "rec_381",
+      "slug": "easy-vegan-ramen",
+      "title": "Easy Vegan Ramen",
+      "short_description": "Amazing, 10-ingredient vegan ramen made with 1-pot mushroom broth, crispy tofu, and miso-roasted vegetables. A hearty, satisfying, and delicious plant-based...",
+      "image": "images/rec_381_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 150,
+      "total_minutes": 180,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_381.json"
+    },
+    {
+      "id": "rec_382",
+      "slug": "cilantro-lime-chicken-salad-mango-avocado-salsa",
+      "title": "Cilantro Lime Chicken Salad + Mango Avocado Salsa",
+      "short_description": "Grilled Cilantro Lime Chicken Salad With A Mango Salsa and a dressing that doubles as a marinade! Easy to make and BIG on flavours!",
+      "image": "images/rec_382_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_382.json"
+    },
+    {
+      "id": "rec_383",
+      "slug": "the-best-potato-salad-recipe",
+      "title": "The Best Potato Salad Recipe",
+      "short_description": "This is a classic potato salad recipe with just the right amount of crunch, tang, and creamy goodness to satisfy any appetite!",
+      "image": "images/rec_383_banner.jpg",
+      "category_ids": [
+        "cat_salads",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 160,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_383.json"
+    },
+    {
+      "id": "rec_384",
+      "slug": "beef-stew-recipe",
+      "title": "Beef Stew Recipe",
+      "short_description": "This easy beef stew recipe is a family favorite. Tender veggies and beef in a rich brown broth!",
+      "image": "images/rec_384_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 70,
+      "total_minutes": 90,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_384.json"
+    },
+    {
+      "id": "rec_385",
+      "slug": "horchata",
+      "title": "Horchata",
+      "short_description": "This Horchata recipe is my take on the popular favorite. It's made with rice, milk, vanilla, cinnamon, and water. It takes seconds to prep, is refreshing and...",
+      "image": "images/rec_385_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 480,
+      "cook_minutes": 0,
+      "total_minutes": 480,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_385.json"
+    },
+    {
+      "id": "rec_386",
+      "slug": "how-to-make-pulled-pork",
+      "title": "How to make Pulled Pork",
+      "short_description": "Tender, juicy, and perfectly cooked Pulled Pork you can make in the oven, slow cooker or instant pot.",
+      "image": "images/rec_386_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 300,
+      "total_minutes": 320,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_386.json"
+    },
+    {
+      "id": "rec_387",
+      "slug": "classic-english-trifle",
+      "title": "Classic English Trifle",
+      "short_description": "A classic English trifle with layers of sherry-soaked pound cake, fresh berries, homemade vanilla custard, and whipped cream.",
+      "image": "images/rec_387_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 45,
+      "cook_minutes": 10,
+      "total_minutes": 55,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_387.json"
+    },
+    {
+      "id": "rec_388",
+      "slug": "beef-tenderloin-roast-with-horseradish-sauce",
+      "title": "Beef Tenderloin Roast with Horseradish Sauce",
+      "short_description": "Seared and oven-roasted beef tenderloin with a creamy horseradish sauce—a classic pairing for any special occasion.",
+      "image": "images/rec_388_banner.jpg",
+      "category_ids": [
+        "cat_sauces_dips"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 35,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_388.json"
+    },
+    {
+      "id": "rec_389",
+      "slug": "bagna-cauda",
+      "title": "Bagna Cauda",
+      "short_description": "This hearty dip of poached garlic and anchovies blended with oil will warm your soul on a cold evening in fall or winter. Serve with a platter of your favori...",
+      "image": "images/rec_389_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_pescatarian",
+        "tag_garlic",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 60,
+      "total_minutes": 90,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_389.json"
+    },
+    {
+      "id": "rec_390",
+      "slug": "lasagna-bolognese",
+      "title": "Lasagna Bolognese",
+      "short_description": "This is the lasagna that won me over on a cold winter night in Bologna: thin sheets of pasta layered with slow-simmered ragù, silky besciamella, and plenty o...",
+      "image": "images/rec_390_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 30,
+      "cook_minutes": 240,
+      "total_minutes": 270,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_390.json"
+    },
+    {
+      "id": "rec_391",
+      "slug": "moist-blueberry-muffins",
+      "title": "Moist Blueberry Muffins",
+      "short_description": "I’ve been searching for years for this perfectly blueberry muffin recipe: an extremely moist, simple bakery-style muffin with lots of blueberry flavor!",
+      "image": "images/rec_391_banner.jpg",
+      "category_ids": [
+        "cat_breakfast",
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 12,
+      "details_file": "recipes-details/en/recipes_391.json"
+    },
+    {
+      "id": "rec_392",
+      "slug": "sticky-toffee-pudding",
+      "title": "Sticky Toffee Pudding",
+      "short_description": "Sticky Toffee Pudding is a festive dessert—a rich yet light mahogany cake made with dates and black treacle (molasses), topped with vanilla ice cream and a g...",
+      "image": "images/rec_392_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 45,
+      "cook_minutes": 45,
+      "total_minutes": 90,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_392.json"
+    },
+    {
+      "id": "rec_393",
+      "slug": "3-ingredient-cocoa-dusted-almonds",
+      "title": "3-Ingredient Cocoa Dusted Almonds",
+      "short_description": "Easy vegan chocolate covered almonds inspired by Skinny Dipped Almonds! Perfect for holiday gifting, everyday snacking, and beyond. Just 3 ingredients and 15...",
+      "image": "images/rec_393_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegan",
+        "tag_plant_based",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegan",
+      "difficulty": "medium",
+      "prep_minutes": 30,
+      "cook_minutes": 0,
+      "total_minutes": 30,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_393.json"
+    },
+    {
+      "id": "rec_394",
+      "slug": "no-bake-cranberry-orange-bliss-bites",
+      "title": "No-Bake Cranberry Orange Bliss Bites",
+      "short_description": "All the zesty, tart-sweet, delicious flavors of cranberry bliss bars made into no-bake bites! An easy, vegan, gluten-free snack or dessert perfect for the ho...",
+      "image": "images/rec_394_banner.jpg",
+      "category_ids": [
+        "cat_desserts",
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 25,
+      "cook_minutes": 0,
+      "total_minutes": 25,
+      "servings": 14,
+      "details_file": "recipes-details/en/recipes_394.json"
+    },
+    {
+      "id": "rec_395",
+      "slug": "mexican-wedding-cookies",
+      "title": "Mexican Wedding Cookies",
+      "short_description": "These classic Mexican wedding cookies are tender and buttery, with toasted chopped pecans inside and a dusting of powdered sugar on the outside. Recipe yield...",
+      "image": "images/rec_395_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "servings": 32,
+      "details_file": "recipes-details/en/recipes_395.json"
+    },
+    {
+      "id": "rec_396",
+      "slug": "peanut-butter-blossoms",
+      "title": "Peanut Butter Blossoms",
+      "short_description": "This peanut butter blossom recipe is so delicious and easy to make! Use Hershey's Kisses for a classic blossom, chocolate hearts for Valentine's Day, or your...",
+      "image": "images/rec_396_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_healthy",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 30,
+      "details_file": "recipes-details/en/recipes_396.json"
+    },
+    {
+      "id": "rec_397",
+      "slug": "khandvi-recipe",
+      "title": "Khandvi Recipe",
+      "short_description": "Khandvi is a classic Gujarati snack of gram flour (besan) and sour buttermilk, cooked together until smooth and thick. The batter is spread thin, cut into st...",
+      "image": "images/rec_397_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_gujarati",
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_397.json"
+    },
+    {
+      "id": "rec_398",
+      "slug": "plum-pudding-christmas-pudding",
+      "title": "Plum Pudding | Christmas Pudding",
+      "short_description": "Plum pudding, also known as Christmas pudding, is a classic British steamed dessert of dried fruits, candied peel, breadcrumbs, brown sugar and warm spices....",
+      "image": "images/rec_398_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 25,
+      "cook_minutes": 195,
+      "total_minutes": 220,
+      "servings": 10,
+      "details_file": "recipes-details/en/recipes_398.json"
+    },
+    {
+      "id": "rec_399",
+      "slug": "easy-loaded-potato-soup-recipe",
+      "title": "Easy Loaded Potato Soup Recipe",
+      "short_description": "One-pot, easy potato soup in 40 minutes flat with almost no dishes left to wash. It is fast enough for a busy weeknight and filling enough to feed a hungry c...",
+      "image": "images/rec_399_banner.jpg",
+      "category_ids": [
+        "cat_soups_stews"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_baked",
+        "tag_comfort_food",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 8,
+      "details_file": "recipes-details/en/recipes_399.json"
+    },
+    {
+      "id": "rec_400",
+      "slug": "creamy-oven-baked-chicken-thighs-recipe",
+      "title": "Creamy Oven-Baked Chicken Thighs Recipe",
+      "short_description": "Creamy oven-baked chicken thighs cooked in one skillet. The chicken comes out tender with crunchy skin, sitting in a creamy mushroom sauce that isn't watery...",
+      "image": "images/rec_400_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_baked",
+        "tag_chicken",
+        "tag_comfort_food",
+        "tag_one_pot",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 5,
+      "cook_minutes": 40,
+      "total_minutes": 45,
+      "servings": 6,
+      "details_file": "recipes-details/en/recipes_400.json"
     }
   ]
 }

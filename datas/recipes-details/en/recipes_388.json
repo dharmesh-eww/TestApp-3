@@ -1,0 +1,247 @@
+{
+  "recipe_id": "rec_388",
+  "title": "Beef Tenderloin Roast with Horseradish Sauce",
+  "description": "Seared and oven-roasted beef tenderloin with a creamy horseradish sauce—a classic pairing for any special occasion.",
+  "images": {
+    "banner": "images/rec_388_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/RawzqIaJ.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/RawzqIaJ-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1159",
+      "name": "to 4-lb center-cut beef tenderloin roast",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "Kosher salt )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "Freshly ground black pepper )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_050",
+      "name": "sour cream",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_280",
+      "name": "mayonnaise",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "best-quality such as Hellman's or Duke's",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1160",
+      "name": "prepared horseradish",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "kosher salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_1161",
+      "name": "finely chopped fresh chives",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Let the beef stand",
+      "description": "Let the beef stand at room temperature for 1 hour before roasting. Preheat the oven to {400°F|205°C} and set an oven rack in the middle position.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Pat the beef dry",
+      "description": "Pat the beef dry with a paper towel and season all over with salt and pepper. Heat the oil in a large ovenproof skillet over medium-high heat until almost smoking.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Sear the beef, turning",
+      "description": "Sear the beef, turning it with tongs, until well-browned on all but one side (leave one of the wider sides unseared), 8 to 10 minutes total.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Turn the tenderloin unseared",
+      "description": "Turn the tenderloin unseared side down and transfer the skillet to the oven. (If your skillet isn't ovenproof, transfer the beef to a lightly oiled roasting pan.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Roast until a meat",
+      "description": "Roast until a meat thermometer inserted into the center of the tenderloin registers about 125°F for medium-rare, 15 to 25 minutes, or until done to your liking (120°F for rare or 130°F for medium). Keep in mind that the roast’s internal temperature will continue to rise several degrees as it rests.",
+      "duration_seconds": 1500,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "When you take the",
+      "description": "When you take the roast out of the oven, place a dish towel or oven mitt over the skillet handle to remind yourself that it's hot (trust me, it's easy to forget and burn yourself!).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Transfer the meat to",
+      "description": "Transfer the meat to a carving board, preferably with a well for collecting juices, and let it rest, covered loosely with aluminum foil, for 10 to 15 minutes (or up to 1 hour if serving at room temperature).",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Carve the tenderloin into",
+      "description": "Carve the tenderloin into ½-in-thick slices. Serve the beef warm or at room temperature, with horseradish sauce on the side if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Meanwhile, in a small",
+      "description": "Meanwhile, in a small bowl, whisk the sour cream, mayonnaise, horseradish, mustard, salt, pepper, and chives until combined. Taste and adjust the seasoning, if necessary.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 369.0,
+    "protein": 50.0,
+    "carbohydrates": null,
+    "fat": 19.0,
+    "saturated_fat": 5.0,
+    "trans_fat": null,
+    "cholesterol": 141.0,
+    "sodium": 539.0,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "onceuponachef",
+    "platform": "onceuponachef",
+    "source": "https://www.onceuponachef.com/recipes/beef-tenderloin-roast-with-horseradish-sauce.html",
+    "country": "United States",
+    "external_id": "onceuponachef:beef-tenderloin-roast-with-horseradish-sauce",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

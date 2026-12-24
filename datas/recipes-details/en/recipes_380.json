@@ -1,0 +1,303 @@
+{
+  "recipe_id": "rec_380",
+  "title": "Slow Cooker Chicken Tortilla Soup",
+  "description": "This Slow Cooker Chicken Tortilla Soup offers a deep, comforting, smoky flavor with simple ingredients and minimal effort.",
+  "images": {
+    "banner": "images/rec_380_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_775",
+      "name": "boneless",
+      "quantity": 0.75,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "skinless chicken breast",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_193",
+      "name": "chili powder *",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_183",
+      "name": "ground cumin",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_321",
+      "name": "smoked paprika",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_042",
+      "name": "cayenne pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1115",
+      "name": "freshly cracked black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1116",
+      "name": "15oz. can fire roasted tomatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roasted"
+    },
+    {
+      "ingredient_id": "ing_1117",
+      "name": "10oz. can diced tomatoes with green chiles",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1106",
+      "name": "15oz. can black beans",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1118",
+      "name": "frozen corn kernels",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1063",
+      "name": "chicken broth**",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1119",
+      "name": "6-inch corn tortillas",
+      "quantity": 8.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1120",
+      "name": "cooking oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1121",
+      "name": "pinch salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_046",
+      "name": "avocado",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_219",
+      "name": "cilantro",
+      "quantity": 0.25,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_050",
+      "name": "sour cream",
+      "quantity": 6.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "lime",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Dice the onion and",
+      "description": "Dice the onion and mince the garlic. Add the onion, garlic, chicken breast, chili powder, cumin, smoked paprika, cayenne, some freshly cracked pepper (about 10 cranks of a pepper mill), the fire roasted tomatoes (with juices), diced tomatoes with chiles (with juices), black beans (drained), corn, and chicken broth to the slow cooker.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Give everything a brief",
+      "description": "Give everything a brief stir, place the lid on the slow cooker, and cook on high for 4 hours, or low for 8 hours.",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "After cooking on high",
+      "description": "After cooking on high for 4 hours or low for 8 hours, carefully remove the chicken breast, shred it with a fork, then return it to the soup.",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "To make the tortilla",
+      "description": "To make the tortilla crisps, preheat the oven to 400ºF. Stack the tortillas, then slice them into strips that are approximately 1/4-inch wide and 2 to 3-inches long. Place the strips in a bowl, drizzle with cooking oil, and a pinch of salt. Gently toss the strips until they're completely coated in oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Spread the oil coated",
+      "description": "Spread the oil coated tortilla strips over a baking sheet in a single layer, overlapping as little as possible. Bake them in the preheated oven for 10-15 minutes, stirring once every five minutes, or until they are deeply golden brown and crispy. The total cook time will depend on the size of your strips and how crowded they are on the baking sheet, so watch them closely and adjust the cook time as needed.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "To serve, ladle the",
+      "description": "To serve, ladle the soup into bowls, top with a handful of the tortilla crisps, some chopped cilantro, a few slices of avocado, and a dollop of sour cream. Squeeze a wedge of fresh lime over top just before eating.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.5,
+    "serving_unit_id": "unit_g",
+    "calories": 369.1,
+    "protein": 22.8,
+    "carbohydrates": 44.5,
+    "fat": 12.1,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1601.8,
+    "fiber": 10.4,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/slow-cooker-chicken-tortilla-soup/",
+    "country": "United States",
+    "external_id": "budgetbytes:slow-cooker-chicken-tortilla-soup",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

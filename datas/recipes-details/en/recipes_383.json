@@ -1,0 +1,215 @@
+{
+  "recipe_id": "rec_383",
+  "title": "The Best Potato Salad Recipe",
+  "description": "This is a classic potato salad recipe with just the right amount of crunch, tang, and creamy goodness to satisfy any appetite!",
+  "images": {
+    "banner": "images/rec_383_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/ZNQ0UdO3.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/ZNQ0UdO3-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1139",
+      "name": "½ pounds Yukon gold potatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1093",
+      "name": "hard-boiled eggs )",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1140",
+      "name": "diced celery",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1141",
+      "name": "sliced radishes",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_090",
+      "name": "paprika",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_280",
+      "name": "mayonnaise",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1142",
+      "name": "sweet relish",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "apple cider vinegar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "Dijon mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_055",
+      "name": "granulated sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1143",
+      "name": "salt and black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Peel the potatoes and",
+      "description": "Peel the potatoes and cut them potatoes into bite sized pieces.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the potatoes to",
+      "description": "Add the potatoes to a large pot of cold salted water. Bring to a boil and cook until fork tender, about 15 minutes. Drain well and cool completely.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a large bowl",
+      "description": "In a large bowl, combine the mayonnaise, relish, cider vinegar, mustard, sugar, and salt & pepper. Mix well.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the cooled potatoes",
+      "description": "Add the cooled potatoes and gently smash a few of them to make the salad creamier. Stir in boiled eggs if using, celery, radishes, and green onions. Mix well to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Refrigerate for at least",
+      "description": "Refrigerate for at least two hours before serving. Garnish with paprika if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 216.0,
+    "protein": 5.0,
+    "carbohydrates": 19.0,
+    "fat": 13.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": 99.0,
+    "sodium": 204.0,
+    "fiber": 2.0,
+    "sugar": 1.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "spendwithpennies",
+    "platform": "spendwithpennies",
+    "source": "https://www.spendwithpennies.com/classic-potato-salad/",
+    "country": "United States",
+    "external_id": "spendwithpennies:the-best-potato-salad-recipe",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

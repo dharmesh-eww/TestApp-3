@@ -1,0 +1,204 @@
+{
+  "recipe_id": "rec_395",
+  "title": "Mexican Wedding Cookies",
+  "description": "These classic Mexican wedding cookies are tender and buttery, with toasted chopped pecans inside and a dusting of powdered sugar on the outside. Recipe yields about 32 cookies.",
+  "images": {
+    "banner": "images/rec_395_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/pGGNYaXI.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/pGGNYaXI-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "softened to room temperature* or room-temperature virgin coconut oil**",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1197",
+      "name": "fine salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1198",
+      "name": "½ cups  raw pecan halves",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_351",
+      "name": "all-purpose flour",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_525",
+      "name": "powdered sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 350",
+      "description": "Preheat oven to 350 degrees Fahrenheit. Line a cookie sheet with parchment paper. Arrange the pecans on the sheet in a single layer, and bake until they’re fragrant and slightly darkened, about 5 to 7 minutes. Set the pan aside and let the nuts cool for a few minutes until they’re safe to handle.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "You can either use",
+      "description": "You can either use a food processor to finely chop the pecans (about 10 pulses should do it; don’t blend so well that you end up with pecan butter) or finely chop the pecans with a chef’s knife on a cutting board.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a large bowl",
+      "description": "In a large bowl, combine the butter, sugar and salt. Beat them with a hand mixer on medium speed until light and fluffy, about 2 to 3 minutes.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the vanilla and",
+      "description": "Add the vanilla and beat on low until combined. Gradually add the flour, beating on low speed after each addition until well blended. Add the pecans and beat on low until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Using a 1-tablespoon cookie",
+      "description": "Using a 1-tablespoon cookie scoop or your hands, shape the dough into 1-inch balls (if using a scoop, roll each ball between your palms to smooth out the edges). Place the cookies on the baking sheet, leaving about 1 ½-inches around each cookie (the cookies will not expand in size).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Bake for 14 to",
+      "description": "Bake for 14 to 16 minutes, until the bottoms are lightly browned. Let the cookies cool for 10 minutes on the baking sheet.",
+      "duration_seconds": 960,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Pour ½ cup powdered",
+      "description": "Pour ½ cup powdered sugar into a Ziploc bag or small bowl. Place several cookies into the bag at a time and turn and gently shake to coat liberally, then place them onto a wire rack to cool. Taste, and if the cookies aren’t quite sweet enough to delight, roll them again in powdered sugar. Leftover cookies will keep in an airtight container at room temperature for up to 5 days, or for several months in the freezer.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 136.0,
+    "protein": 1.4,
+    "carbohydrates": 11.9,
+    "fat": 9.5,
+    "saturated_fat": 3.9,
+    "trans_fat": 0.0,
+    "cholesterol": 15.3,
+    "sodium": 37.4,
+    "fiber": 0.7,
+    "sugar": 5.2
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Mexico dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Kathryne Taylor",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/mexican-wedding-cookies/?adt_ei=*|EMAIL|*",
+    "country": "Mexico",
+    "external_id": "cookieandkate:mexican-wedding-cookies",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

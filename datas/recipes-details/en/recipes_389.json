@@ -1,0 +1,277 @@
+{
+  "recipe_id": "rec_389",
+  "title": "Bagna Cauda",
+  "description": "This hearty dip of poached garlic and anchovies blended with oil will warm your soul on a cold evening in fall or winter. Serve with a platter of your favorite crunchy vegetables and good crusty bread. A glass of robust red wine will round out the meal nicely.",
+  "images": {
+    "banner": "images/rec_389_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_1162",
+      "name": "3-ounce jar drained oil-packed anchovy fillets",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "separated if stuck together)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_701",
+      "name": "dry red wine",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1163",
+      "name": "heads garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_459",
+      "name": "whole milk",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_136",
+      "name": "unsalted butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1164",
+      "name": "yellow bell pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "cored, seeded, and cut into strips)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1165",
+      "name": "red bell pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "cored, seeded, and cut into strips)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1166",
+      "name": "rainbow carrots",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "peeled and cut into 4-inch sticks)",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_1167",
+      "name": "celery hearts  separated into stalks and cut into 3- or 4-inch sticks)",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1168",
+      "name": "fennel bulbs",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": true,
+      "notes": ", trimmed and each cut into 6 wedges)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1169",
+      "name": "or 2 small heads radicchio  separated into leaves)",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1170",
+      "name": "Savoy cabbage leaves",
+      "quantity": 6.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "cut into pieces if very large)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1171",
+      "name": "or 2 large roasted beets",
+      "quantity": 4.0,
+      "unit_id": "unit_medium",
+      "is_optional": true,
+      "notes": "peeled and sliced or cut into wedges)",
+      "preparation": "Roasted"
+    },
+    {
+      "ingredient_id": "ing_1172",
+      "name": "yellow potatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_medium",
+      "is_optional": true,
+      "notes": "boiled, peeled, and cut into wedges or slices)",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_584",
+      "name": "Crusty bread  )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Marinate the anchovies. place",
+      "description": "Marinate the anchovies. Place the anchovies in a shallow bowl and cover them with the red wine. Let marinate for about 30 minutes.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Prep the garlic. separate",
+      "description": "Prep the garlic. Separate the heads of garlic into cloves. Trim the root end and peel each clove. Halve the cloves lengthwise and remove any green shoots from the centers.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Poach the garlic. place",
+      "description": "Poach the garlic. Place the halved garlic cloves in a small sauté pan and cover with the milk. Bring to a gentle simmer over medium heat without letting the milk boil. Cook at a bare simmer for 15 to 20 minutes, until the garlic is tender. Check by piercing a clove with a fork; it should slide in with just a little resistance. Drain the garlic in a colander set in the sink, discarding the milk.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Cook the garlic in",
+      "description": "Cook the garlic in olive oil. Pour the olive oil into a medium heavy-bottomed pot or saucepan and add the drained garlic. Cook over very low heat, stirring from time to time, until the garlic is soft enough to mash with a fork against the side of the pot, about 20 to 30 minutes. Take care not to let the oil come to a boil. You may have to remove the pot from the heat every so often to cool the oil slightly and keep the garlic from frying.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add the anchovies. drain",
+      "description": "Add the anchovies. Drain the anchovies, discarding the wine, and add them to the garlic and olive oil. Cook gently, stirring, until they begin to melt into the oil. Mash the garlic and anchovies into a creamy paste with a fork or a spoon. If you have a pestle or a muddler, use that.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cook the bagna cauda",
+      "description": "Cook the bagna cauda. Continue to cook, stirring gently, for a few more minutes, until the bagna cauda has thickened into a spoonable sauce. Remove from the heat and stir in the butter. For a smoother sauce, purée it briefly with an immersion blender.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Finish and serve. transfer",
+      "description": "Finish and serve. Transfer the bagna cauda to a warmed bowl or fondue pot, or leave it in the pot you cooked it in. Set it at the center of the table and surround it with the vegetables and bread for dipping.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 163.3,
+    "protein": 2.6,
+    "carbohydrates": 1.2,
+    "fat": 16.1,
+    "saturated_fat": 3.2,
+    "trans_fat": 0.1,
+    "cholesterol": 11.6,
+    "sodium": 266.5,
+    "fiber": 0.0,
+    "sugar": 0.7
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italy dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "themediterraneandish",
+    "platform": "themediterraneandish",
+    "source": "https://www.themediterraneandish.com/bagna-cauda/",
+    "country": "Italy",
+    "external_id": "themediterraneandish:bagna-cauda",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

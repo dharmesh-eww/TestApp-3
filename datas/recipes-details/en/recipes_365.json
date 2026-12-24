@@ -1,0 +1,440 @@
+{
+  "recipe_id": "rec_365",
+  "title": "Aloo Gobi Recipe (Potato & Cauliflower Curry)",
+  "description": "Aloo Gobi is a popular North Indian dish made with potatoes, cauliflower, onions, herbs and spices. It can be prepared either as a dry sabzi or as a curry, with the curry version being especially popular in restaurants. This Aloo Gobi recipe features a rich, creamy restaurant-style gravy inspired by makhani sauce. The gravy is made with butter, onions, tomatoes, cashews, cream, herbs and spices for a smooth, flavorful curry.",
+  "images": {
+    "banner": "images/rec_365_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/oYh3vBZo.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/oYh3vBZo-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_860",
+      "name": "cashews",
+      "quantity": 15.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_861",
+      "name": "hot water",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_027",
+      "name": "onions",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1041",
+      "name": "to 1¼ teaspoons ginger garlic paste",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_1042",
+      "name": "to 2½ cups tomatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_607",
+      "name": "turmeric powder )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1043",
+      "name": "kashmiri chilli powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_853",
+      "name": "coriander powder )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1044",
+      "name": "to 3 cups cauliflower florets",
+      "quantity": 2.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_1045",
+      "name": "to 2½ cups or 2 medium-sized potatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_1035",
+      "name": "to 2 cups water",
+      "quantity": 1.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1046",
+      "name": "dried fenugreek leaves",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "crushed)",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_1047",
+      "name": "to ½ teaspoon garam masala",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_528",
+      "name": "cream",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1048",
+      "name": "inch cinnamon stick",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_832",
+      "name": "tej patta )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_829",
+      "name": "green cardamoms",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_828",
+      "name": "2 to 3 cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_830",
+      "name": "black cardamom",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1049",
+      "name": "single thin strand of mace",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "First soak the cashews",
+      "description": "First soak the cashews in warm water for 30 minutes. Then drain the water and blend the cashews to a smooth paste with about 2 tablespoons of water in a small mixer-grinder or blender.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Rinse and peel the",
+      "description": "Rinse and peel the potatoes and then dice them. Chop the onions and tomatoes finely.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Rinse and chop the",
+      "description": "Rinse and chop the gobi/cauliflower into medium sized florets.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat enough water with",
+      "description": "Heat enough water with salt for the florets to be immersed in, on stove top or in the microwave. The water should boil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Once the water boils",
+      "description": "Once the water boils, turn off the heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Add the rinsed florets",
+      "description": "Add the rinsed florets and keep them immersed in the hot water for 15 to 20 mins. This is to to get rid of the insects or worms that might be in the cauliflower.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Drain the water and",
+      "description": "Drain the water and rinse once again the cauliflower with fresh water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Note that the blanching",
+      "description": "Note that the blanching of cauliflower is an optional step. Skip this step if you use a homegrown cauliflower or if the cauliflower does not have any insects or worms.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Heat the butter and",
+      "description": "Heat the butter and oil in a pan and add all the whole spices listed above. Fry till the spices become fragrant.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Next add the chopped",
+      "description": "Next add the chopped onions and sauté until they become golden.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Add the ginger-garlic paste",
+      "description": "Add the ginger-garlic paste. Stir and sauté till the raw aroma of the garlic-ginger disappears",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Add the finely chopped",
+      "description": "Add the finely chopped tomatoes and sauté till the tomatoes become soft and pulpy. This takes about 5 to 7 minutes on a low to medium heat.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Add the prepared cashew",
+      "description": "Add the prepared cashew paste and all the spice powders one by one - turmeric powder, red chilli powder and coriander powder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Stir and sauté until",
+      "description": "Stir and sauté until you see fat releasing from the sides of the masala paste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "The masala paste will",
+      "description": "The masala paste will start getting together and you will clearly see the fat leaving the sides. This process takes about 8 to 10 minutes on a low to medium heat.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Keep stirring often so",
+      "description": "Keep stirring often so that the masala does not stick to the pan.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Add the cauliflower and",
+      "description": "Add the cauliflower and the potatoes. Mix well. Then pour water and season with salt as required.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Do add water as",
+      "description": "Do add water as needed. Where we live, I get cauliflower which takes more time to cook. Hence I add more water. If the cauliflower takes less time to cook, then add less water.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 227.0,
+    "protein": 7.0,
+    "carbohydrates": 34.0,
+    "fat": 9.0,
+    "saturated_fat": 4.0,
+    "trans_fat": 1.0,
+    "cholesterol": 16.0,
+    "sodium": 384.0,
+    "fiber": 7.0,
+    "sugar": 7.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/aloo-gobi-recipe-punjabialoo-gobi/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:aloo-gobi-recipe-potato-cauliflower-curry",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
