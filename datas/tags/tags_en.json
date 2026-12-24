@@ -1,0 +1,1277 @@
+{
+  "schema_version": 2,
+  "type": "tags",
+  "locale": "en",
+  "items": [
+    {
+      "id": "tag_asian",
+      "name": "Asian",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_berries",
+      "name": "Berries",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_besan",
+      "name": "Besan",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_breakfast",
+      "name": "Breakfast",
+      "group": "meal"
+    },
+    {
+      "id": "tag_chickpeas",
+      "name": "Chickpeas",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_comfort_food",
+      "name": "Comfort food",
+      "group": "style"
+    },
+    {
+      "id": "tag_dinner",
+      "name": "Dinner",
+      "group": "meal"
+    },
+    {
+      "id": "tag_french",
+      "name": "French",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_global",
+      "name": "Global",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_homemade",
+      "name": "Homemade",
+      "group": "style"
+    },
+    {
+      "id": "tag_indian",
+      "name": "Indian",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_italian",
+      "name": "Italian",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_japanese",
+      "name": "Japanese",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_lunch",
+      "name": "Lunch",
+      "group": "meal"
+    },
+    {
+      "id": "tag_make_ahead",
+      "name": "Make ahead",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_mediterranean",
+      "name": "Mediterranean",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_mexican",
+      "name": "Mexican",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_middle_eastern",
+      "name": "Middle Eastern",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_oats",
+      "name": "Oats",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_pasta",
+      "name": "Pasta",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_quick",
+      "name": "Quick",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_quinoa",
+      "name": "Quinoa",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_snack",
+      "name": "Snack",
+      "group": "meal"
+    },
+    {
+      "id": "tag_snacks",
+      "name": "Snacks",
+      "group": "meal"
+    },
+    {
+      "id": "tag_south_indian",
+      "name": "South Indian",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_steamed",
+      "name": "Steamed",
+      "group": "method"
+    },
+    {
+      "id": "tag_thai",
+      "name": "Thai",
+      "group": "cuisine"
+    },
+    {
+      "id": "tag_tomato",
+      "name": "Tomato",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_vegetables",
+      "name": "Vegetables",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_weeknight",
+      "name": "Weeknight",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_plant_based",
+      "name": "Plant-based",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_brunch",
+      "name": "Brunch",
+      "group": "meal"
+    },
+    {
+      "id": "tag_supper",
+      "name": "Supper",
+      "group": "meal"
+    },
+    {
+      "id": "tag_afternoon_tea",
+      "name": "Afternoon tea",
+      "group": "meal"
+    },
+    {
+      "id": "tag_late_night",
+      "name": "Late night",
+      "group": "meal"
+    },
+    {
+      "id": "tag_tiffin",
+      "name": "Tiffin",
+      "group": "meal"
+    },
+    {
+      "id": "tag_mezze",
+      "name": "Mezze",
+      "group": "meal"
+    },
+    {
+      "id": "tag_tapas",
+      "name": "Tapas",
+      "group": "meal"
+    },
+    {
+      "id": "tag_bento",
+      "name": "Bento",
+      "group": "meal"
+    },
+    {
+      "id": "tag_dim_sum",
+      "name": "Dim sum",
+      "group": "meal"
+    },
+    {
+      "id": "tag_thali",
+      "name": "Thali",
+      "group": "meal"
+    },
+    {
+      "id": "tag_starter",
+      "name": "Starter",
+      "group": "course"
+    },
+    {
+      "id": "tag_appetizer",
+      "name": "Appetizer",
+      "group": "course"
+    },
+    {
+      "id": "tag_soup",
+      "name": "Soup",
+      "group": "course"
+    },
+    {
+      "id": "tag_salad",
+      "name": "Salad",
+      "group": "course"
+    },
+    {
+      "id": "tag_main_course",
+      "name": "Main course",
+      "group": "course"
+    },
+    {
+      "id": "tag_side_dish",
+      "name": "Side dish",
+      "group": "course"
+    },
+    {
+      "id": "tag_bread",
+      "name": "Bread",
+      "group": "course"
+    },
+    {
+      "id": "tag_rice_dish",
+      "name": "Rice dish",
+      "group": "course"
+    },
+    {
+      "id": "tag_noodle_dish",
+      "name": "Noodle dish",
+      "group": "course"
+    },
+    {
+      "id": "tag_pasta_dish",
+      "name": "Pasta dish",
+      "group": "course"
+    },
+    {
+      "id": "tag_curry",
+      "name": "Curry",
+      "group": "course"
+    },
+    {
+      "id": "tag_stew",
+      "name": "Stew",
+      "group": "course"
+    },
+    {
+      "id": "tag_dip_sauce",
+      "name": "Dip & sauce",
+      "group": "course"
+    },
+    {
+      "id": "tag_chutney",
+      "name": "Chutney",
+      "group": "course"
+    },
+    {
+      "id": "tag_dessert",
+      "name": "Dessert",
+      "group": "course"
+    },
+    {
+      "id": "tag_beverage",
+      "name": "Beverage",
+      "group": "course"
+    },
+    {
+      "id": "tag_vegetarian",
+      "name": "Vegetarian",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_vegan",
+      "name": "Vegan",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_eggetarian",
+      "name": "Eggetarian",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_pescatarian",
+      "name": "Pescatarian",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_non_vegetarian",
+      "name": "Non-vegetarian",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_gluten_free",
+      "name": "Gluten-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_dairy_free",
+      "name": "Dairy-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_lactose_free",
+      "name": "Lactose-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_nut_free",
+      "name": "Nut-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_peanut_free",
+      "name": "Peanut-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_soy_free",
+      "name": "Soy-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_egg_free",
+      "name": "Egg-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_shellfish_free",
+      "name": "Shellfish-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_sesame_free",
+      "name": "Sesame-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_halal",
+      "name": "Halal",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_kosher",
+      "name": "Kosher",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_jain",
+      "name": "Jain",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_sattvic",
+      "name": "Sattvic",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_no_onion_no_garlic",
+      "name": "No onion & no garlic",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_keto",
+      "name": "Keto",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_low_carb",
+      "name": "Low-carb",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_high_protein",
+      "name": "High-protein",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_high_fiber",
+      "name": "High-fiber",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_low_calorie",
+      "name": "Low-calorie",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_low_fat",
+      "name": "Low-fat",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_low_sodium",
+      "name": "Low-sodium",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_low_sugar",
+      "name": "Low-sugar",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_sugar_free",
+      "name": "Sugar-free",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_paleo",
+      "name": "Paleo",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_whole30",
+      "name": "Whole30",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_mediterranean_diet",
+      "name": "Mediterranean diet",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_diabetic_friendly",
+      "name": "Diabetic-friendly",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_heart_healthy",
+      "name": "Heart-healthy",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_fodmap_friendly",
+      "name": "Low-FODMAP",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_raw_food",
+      "name": "Raw food",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_organic",
+      "name": "Organic",
+      "group": "dietary"
+    },
+    {
+      "id": "tag_meal_prep",
+      "name": "Meal prep",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_batch_cooking",
+      "name": "Batch cooking",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_budget_friendly",
+      "name": "Budget-friendly",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_one_pot",
+      "name": "One-pot",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_one_pan",
+      "name": "One-pan",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_sheet_pan",
+      "name": "Sheet-pan",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_lunchbox",
+      "name": "Lunchbox",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_picnic",
+      "name": "Picnic",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_party",
+      "name": "Party",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_potluck",
+      "name": "Potluck",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_date_night",
+      "name": "Date night",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_family_friendly",
+      "name": "Family-friendly",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_kids_friendly",
+      "name": "Kids-friendly",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_beginner_friendly",
+      "name": "Beginner-friendly",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_weekend_project",
+      "name": "Weekend project",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_holiday",
+      "name": "Holiday",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_festival",
+      "name": "Festival",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_festive",
+      "name": "Festive",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_ramadan_iftar",
+      "name": "Ramadan & Iftar",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_eid",
+      "name": "Eid",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_diwali",
+      "name": "Diwali",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_holi",
+      "name": "Holi",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_navratri",
+      "name": "Navratri",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_christmas",
+      "name": "Christmas",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_thanksgiving",
+      "name": "Thanksgiving",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_easter",
+      "name": "Easter",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_passover",
+      "name": "Passover",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_lunar_new_year",
+      "name": "Lunar New Year",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_summer_bbq",
+      "name": "Summer BBQ",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_travel_friendly",
+      "name": "Travel-friendly",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_camping",
+      "name": "Camping",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_rainy_day",
+      "name": "Rainy day",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_sick_day",
+      "name": "Sick day / soothing",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_post_workout",
+      "name": "Post-workout",
+      "group": "occasion"
+    },
+    {
+      "id": "tag_spring",
+      "name": "Spring",
+      "group": "season"
+    },
+    {
+      "id": "tag_summer",
+      "name": "Summer",
+      "group": "season"
+    },
+    {
+      "id": "tag_autumn",
+      "name": "Autumn / Fall",
+      "group": "season"
+    },
+    {
+      "id": "tag_winter",
+      "name": "Winter",
+      "group": "season"
+    },
+    {
+      "id": "tag_monsoon",
+      "name": "Monsoon",
+      "group": "season"
+    },
+    {
+      "id": "tag_year_round",
+      "name": "Year-round",
+      "group": "season"
+    },
+    {
+      "id": "tag_under_10_min",
+      "name": "Under 10 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_under_15_min",
+      "name": "Under 15 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_under_20_min",
+      "name": "Under 20 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_under_30_min",
+      "name": "Under 30 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_under_45_min",
+      "name": "Under 45 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_under_60_min",
+      "name": "Under 60 min",
+      "group": "time"
+    },
+    {
+      "id": "tag_slow_simmer",
+      "name": "Slow simmer",
+      "group": "time"
+    },
+    {
+      "id": "tag_overnight",
+      "name": "Overnight",
+      "group": "time"
+    },
+    {
+      "id": "tag_baked",
+      "name": "Baked",
+      "group": "method"
+    },
+    {
+      "id": "tag_roasted",
+      "name": "Roasted",
+      "group": "method"
+    },
+    {
+      "id": "tag_grilled",
+      "name": "Grilled",
+      "group": "method"
+    },
+    {
+      "id": "tag_bbq",
+      "name": "BBQ / Barbecued",
+      "group": "method"
+    },
+    {
+      "id": "tag_air_fried",
+      "name": "Air-fried",
+      "group": "method"
+    },
+    {
+      "id": "tag_pan_fried",
+      "name": "Pan-fried",
+      "group": "method"
+    },
+    {
+      "id": "tag_deep_fried",
+      "name": "Deep-fried",
+      "group": "method"
+    },
+    {
+      "id": "tag_stir_fried",
+      "name": "Stir-fried",
+      "group": "method"
+    },
+    {
+      "id": "tag_sauteed",
+      "name": "Sauteed",
+      "group": "method"
+    },
+    {
+      "id": "tag_braised",
+      "name": "Braised",
+      "group": "method"
+    },
+    {
+      "id": "tag_slow_cooked",
+      "name": "Slow-cooked",
+      "group": "method"
+    },
+    {
+      "id": "tag_pressure_cooked",
+      "name": "Pressure-cooked",
+      "group": "method"
+    },
+    {
+      "id": "tag_boiled",
+      "name": "Boiled",
+      "group": "method"
+    },
+    {
+      "id": "tag_poached",
+      "name": "Poached",
+      "group": "method"
+    },
+    {
+      "id": "tag_simmered",
+      "name": "Simmered",
+      "group": "method"
+    },
+    {
+      "id": "tag_smoked",
+      "name": "Smoked",
+      "group": "method"
+    },
+    {
+      "id": "tag_fermented",
+      "name": "Fermented",
+      "group": "method"
+    },
+    {
+      "id": "tag_pickled",
+      "name": "Pickled",
+      "group": "method"
+    },
+    {
+      "id": "tag_no_cook",
+      "name": "No-cook",
+      "group": "method"
+    },
+    {
+      "id": "tag_blended",
+      "name": "Blended",
+      "group": "method"
+    },
+    {
+      "id": "tag_stuffed",
+      "name": "Stuffed",
+      "group": "method"
+    },
+    {
+      "id": "tag_tandoori",
+      "name": "Tandoori",
+      "group": "method"
+    },
+    {
+      "id": "tag_wok",
+      "name": "Wok-cooked",
+      "group": "method"
+    },
+    {
+      "id": "tag_charred",
+      "name": "Charred",
+      "group": "method"
+    },
+    {
+      "id": "tag_broiled",
+      "name": "Broiled",
+      "group": "method"
+    },
+    {
+      "id": "tag_toasted",
+      "name": "Toasted",
+      "group": "method"
+    },
+    {
+      "id": "tag_caramelized",
+      "name": "Caramelized",
+      "group": "method"
+    },
+    {
+      "id": "tag_spicy",
+      "name": "Spicy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_mild",
+      "name": "Mild",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_medium_spice",
+      "name": "Medium spice",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_sweet",
+      "name": "Sweet",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_savory",
+      "name": "Savory",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_tangy",
+      "name": "Tangy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_sour",
+      "name": "Sour",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_smoky",
+      "name": "Smoky",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_garlicky",
+      "name": "Garlicky",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_herby",
+      "name": "Herby",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_creamy",
+      "name": "Creamy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_rich",
+      "name": "Rich",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_crispy",
+      "name": "Crispy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_crunchy",
+      "name": "Crunchy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_refreshing",
+      "name": "Refreshing",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_citrusy",
+      "name": "Citrusy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_nutty",
+      "name": "Nutty",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_earthy",
+      "name": "Earthy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_umami",
+      "name": "Umami",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_aromatic",
+      "name": "Aromatic",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_sweet_and_sour",
+      "name": "Sweet & sour",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_sweet_and_spicy",
+      "name": "Sweet & spicy",
+      "group": "flavor"
+    },
+    {
+      "id": "tag_street_food",
+      "name": "Street food",
+      "group": "style"
+    },
+    {
+      "id": "tag_restaurant_style",
+      "name": "Restaurant style",
+      "group": "style"
+    },
+    {
+      "id": "tag_traditional",
+      "name": "Traditional",
+      "group": "style"
+    },
+    {
+      "id": "tag_authentic",
+      "name": "Authentic",
+      "group": "style"
+    },
+    {
+      "id": "tag_modern",
+      "name": "Modern",
+      "group": "style"
+    },
+    {
+      "id": "tag_fusion",
+      "name": "Fusion",
+      "group": "style"
+    },
+    {
+      "id": "tag_rustic",
+      "name": "Rustic",
+      "group": "style"
+    },
+    {
+      "id": "tag_healthy",
+      "name": "Healthy",
+      "group": "style"
+    },
+    {
+      "id": "tag_light",
+      "name": "Light",
+      "group": "style"
+    },
+    {
+      "id": "tag_hearty",
+      "name": "Hearty",
+      "group": "style"
+    },
+    {
+      "id": "tag_wholesome",
+      "name": "Wholesome",
+      "group": "style"
+    },
+    {
+      "id": "tag_gourmet",
+      "name": "Gourmet",
+      "group": "style"
+    },
+    {
+      "id": "tag_five_ingredients",
+      "name": "5 ingredients or fewer",
+      "group": "style"
+    },
+    {
+      "id": "tag_pantry_staple",
+      "name": "Pantry staple",
+      "group": "style"
+    },
+    {
+      "id": "tag_leftover_friendly",
+      "name": "Leftover-friendly",
+      "group": "style"
+    },
+    {
+      "id": "tag_freezer_friendly",
+      "name": "Freezer-friendly",
+      "group": "style"
+    },
+    {
+      "id": "tag_zero_waste",
+      "name": "Zero-waste",
+      "group": "style"
+    },
+    {
+      "id": "tag_oven",
+      "name": "Oven",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_stovetop",
+      "name": "Stovetop",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_microwave",
+      "name": "Microwave",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_air_fryer",
+      "name": "Air fryer",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_pressure_cooker",
+      "name": "Pressure cooker",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_instant_pot",
+      "name": "Instant Pot / Electric cooker",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_slow_cooker",
+      "name": "Slow cooker",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_rice_cooker",
+      "name": "Rice cooker",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_blender",
+      "name": "Blender",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_food_processor",
+      "name": "Food processor",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_steamer",
+      "name": "Steamer",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_grill_pan",
+      "name": "Grill / Grill pan",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_wok_pan",
+      "name": "Wok",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_cast_iron",
+      "name": "Cast-iron skillet",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_stand_mixer",
+      "name": "Stand mixer",
+      "group": "equipment"
+    },
+    {
+      "id": "tag_rice",
+      "name": "Rice",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_potato",
+      "name": "Potato",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_sweet_potato",
+      "name": "Sweet potato",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_lentils",
+      "name": "Lentils / Dal",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_beans",
+      "name": "Beans",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_tofu",
+      "name": "Tofu",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_tempeh",
+      "name": "Tempeh",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_paneer",
+      "name": "Paneer",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_cheese",
+      "name": "Cheese",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_yogurt",
+      "name": "Yogurt / Curd",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_egg",
+      "name": "Egg",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_chicken",
+      "name": "Chicken",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_beef",
+      "name": "Beef",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_lamb",
+      "name": "Lamb",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_pork",
+      "name": "Pork",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_fish",
+      "name": "Fish",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_seafood",
+      "name": "Seafood",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_shrimp",
+      "name": "Shrimp / Prawns",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_spinach",
+      "name": "Spinach",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_mushroom",
+      "name": "Mushroom",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_avocado",
+      "name": "Avocado",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_coconut",
+      "name": "Coconut",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_garlic",
+      "name": "Garlic",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_ginger",
+      "name": "Ginger",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_chili",
+      "name": "Chili",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_lemon",
+      "name": "Lemon & lime",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_herbs",
+      "name": "Fresh herbs",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_chocolate",
+      "name": "Chocolate",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_banana",
+      "name": "Banana",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_mango",
+      "name": "Mango",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_apple",
+      "name": "Apple",
+      "group": "ingredient"
+    },
+    {
+      "id": "tag_noodles",
+      "name": "Noodles",
+      "group": "ingredient"
+    }
+  ]
+}

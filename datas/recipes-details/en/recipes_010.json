@@ -1,0 +1,224 @@
+{
+  "recipe_id": "rec_010",
+  "title": "Lemongrass beef stew with noodles",
+  "description": "Authentic Thai beef dish made with Ginger, Garlic Clove, Lemongrass Stalks, Coriander Leaves.",
+  "images": {
+    "banner": "images/rec_010_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_052",
+      "name": "Ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_080",
+      "name": "Garlic Clove",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_081",
+      "name": "Lemongrass Stalks",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_082",
+      "name": "Coriander Leaves",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_083",
+      "name": "Red Chilli",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "sliced",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "Vegetable Oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_026",
+      "name": "Beef",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "Soy Sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_084",
+      "name": "Five Spice Powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "Brown Sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_086",
+      "name": "Beef Stock",
+      "quantity": 400.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_087",
+      "name": "Rice Noodles",
+      "quantity": 100.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "Lime",
+      "quantity": null,
+      "unit_id": "unit_for_serving",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Put the ginger, garlic",
+      "description": "Put the ginger, garlic, lemongrass, coriander and 1 chilli in a food processor, then pulse until puréed. Heat the oil in a pan over a low heat. Add the purée and cook for 5 mins.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Stir in the beef",
+      "description": "Stir in the beef, soy, five-spice, sugar and stock. Put on a lid and bring to the boil, then lower heat and simmer for 1 hr 15 mins. Remove the lid and cook for a further 15 mins until the beef is tender.",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Just before serving, prepare",
+      "description": "Just before serving, prepare noodles following pack instructions. Drain well, then divide between 2 bowls and spoon over the beef stew.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Serve sprinkled with the",
+      "description": "Serve sprinkled with the remaining chilli and coriander leaves, with lime wedges for squeezing over.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Thai dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://www.bbcgoodfood.com/recipes/lemongrass-beef-stew-noodles",
+    "country": "Thailand",
+    "external_id": "themealdb:53211",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,1376 @@
+{
+  "schema_version": 2,
+  "type": "units",
+  "locale": "en",
+  "items": [
+    {
+      "id": "unit_mg",
+      "name": "Milligram",
+      "plural": "Milligrams",
+      "symbol": "mg",
+      "dimension": "mass",
+      "system": "metric",
+      "base_unit": "g",
+      "to_base_factor": 0.001,
+      "aliases": [
+        "milligram",
+        "milligrams"
+      ]
+    },
+    {
+      "id": "unit_g",
+      "name": "Gram",
+      "plural": "Grams",
+      "symbol": "g",
+      "dimension": "mass",
+      "system": "metric",
+      "base_unit": "g",
+      "to_base_factor": 1,
+      "aliases": [
+        "gram",
+        "grams",
+        "gm",
+        "gms"
+      ]
+    },
+    {
+      "id": "unit_kg",
+      "name": "Kilogram",
+      "plural": "Kilograms",
+      "symbol": "kg",
+      "dimension": "mass",
+      "system": "metric",
+      "base_unit": "g",
+      "to_base_factor": 1000,
+      "aliases": [
+        "kilogram",
+        "kilograms",
+        "kilo",
+        "kilos"
+      ]
+    },
+    {
+      "id": "unit_oz",
+      "name": "Ounce",
+      "plural": "Ounces",
+      "symbol": "oz",
+      "dimension": "mass",
+      "system": "us_imperial",
+      "base_unit": "g",
+      "to_base_factor": 28.349523125,
+      "aliases": [
+        "ounce",
+        "ounces"
+      ]
+    },
+    {
+      "id": "unit_lb",
+      "name": "Pound",
+      "plural": "Pounds",
+      "symbol": "lb",
+      "dimension": "mass",
+      "system": "us_imperial",
+      "base_unit": "g",
+      "to_base_factor": 453.59237,
+      "aliases": [
+        "lbs",
+        "pound",
+        "pounds"
+      ]
+    },
+    {
+      "id": "unit_jin",
+      "name": "Jin (Catty)",
+      "plural": "Jin",
+      "symbol": "jin",
+      "dimension": "mass",
+      "system": "regional",
+      "base_unit": "g",
+      "to_base_factor": 500,
+      "aliases": [
+        "catty",
+        "chinese pound"
+      ]
+    },
+    {
+      "id": "unit_tael",
+      "name": "Tael",
+      "plural": "Taels",
+      "symbol": "tael",
+      "dimension": "mass",
+      "system": "regional",
+      "base_unit": "g",
+      "to_base_factor": 37.7994,
+      "aliases": [
+        "liang"
+      ]
+    },
+    {
+      "id": "unit_tola",
+      "name": "Tola",
+      "plural": "Tolas",
+      "symbol": "tola",
+      "dimension": "mass",
+      "system": "regional",
+      "base_unit": "g",
+      "to_base_factor": 11.6638038,
+      "aliases": []
+    },
+    {
+      "id": "unit_ml",
+      "name": "Milliliter",
+      "plural": "Milliliters",
+      "symbol": "ml",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 1,
+      "aliases": [
+        "milliliter",
+        "milliliters",
+        "millilitre",
+        "millilitres"
+      ]
+    },
+    {
+      "id": "unit_cl",
+      "name": "Centiliter",
+      "plural": "Centiliters",
+      "symbol": "cl",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 10,
+      "aliases": [
+        "centiliter",
+        "centiliters",
+        "centilitre",
+        "centilitres"
+      ]
+    },
+    {
+      "id": "unit_dl",
+      "name": "Deciliter",
+      "plural": "Deciliters",
+      "symbol": "dl",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 100,
+      "aliases": [
+        "deciliter",
+        "deciliters",
+        "decilitre",
+        "decilitres"
+      ]
+    },
+    {
+      "id": "unit_l",
+      "name": "Liter",
+      "plural": "Liters",
+      "symbol": "L",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 1000,
+      "aliases": [
+        "liter",
+        "liters",
+        "litre",
+        "litres"
+      ]
+    },
+    {
+      "id": "unit_tsp",
+      "name": "Teaspoon",
+      "plural": "Teaspoons",
+      "symbol": "tsp",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 4.92892159375,
+      "aliases": [
+        "teaspoon",
+        "teaspoons"
+      ]
+    },
+    {
+      "id": "unit_metric_tsp",
+      "name": "Metric teaspoon",
+      "plural": "Metric teaspoons",
+      "symbol": "tsp (5 ml)",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 5,
+      "aliases": [
+        "5ml tsp"
+      ]
+    },
+    {
+      "id": "unit_tbsp",
+      "name": "Tablespoon",
+      "plural": "Tablespoons",
+      "symbol": "tbsp",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 14.78676478125,
+      "aliases": [
+        "tablespoon",
+        "tablespoons"
+      ]
+    },
+    {
+      "id": "unit_metric_tbsp",
+      "name": "Metric tablespoon",
+      "plural": "Metric tablespoons",
+      "symbol": "tbsp (15 ml)",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 15,
+      "aliases": [
+        "15ml tbsp"
+      ]
+    },
+    {
+      "id": "unit_au_tbsp",
+      "name": "Australian tablespoon",
+      "plural": "Australian tablespoons",
+      "symbol": "tbsp (20 ml)",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 20,
+      "aliases": [
+        "20ml tbsp"
+      ]
+    },
+    {
+      "id": "unit_fl_oz",
+      "name": "Fluid ounce (US)",
+      "plural": "Fluid ounces (US)",
+      "symbol": "fl oz",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 29.5735295625,
+      "aliases": [
+        "fluid ounce",
+        "fluid ounces",
+        "us fl oz"
+      ]
+    },
+    {
+      "id": "unit_imp_fl_oz",
+      "name": "Fluid ounce (Imperial)",
+      "plural": "Fluid ounces (Imperial)",
+      "symbol": "imp fl oz",
+      "dimension": "volume",
+      "system": "imperial",
+      "base_unit": "ml",
+      "to_base_factor": 28.4130625,
+      "aliases": [
+        "uk fl oz",
+        "imperial fluid ounce"
+      ]
+    },
+    {
+      "id": "unit_cup",
+      "name": "Cup (US)",
+      "plural": "Cups (US)",
+      "symbol": "cup",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 236.5882365,
+      "aliases": [
+        "cups",
+        "us cup"
+      ]
+    },
+    {
+      "id": "unit_metric_cup",
+      "name": "Metric cup",
+      "plural": "Metric cups",
+      "symbol": "cup (250 ml)",
+      "dimension": "volume",
+      "system": "metric",
+      "base_unit": "ml",
+      "to_base_factor": 250,
+      "aliases": [
+        "250ml cup",
+        "australian cup"
+      ]
+    },
+    {
+      "id": "unit_jp_cup",
+      "name": "Japanese cup",
+      "plural": "Japanese cups",
+      "symbol": "cup (200 ml)",
+      "dimension": "volume",
+      "system": "regional",
+      "base_unit": "ml",
+      "to_base_factor": 200,
+      "aliases": [
+        "200ml cup"
+      ]
+    },
+    {
+      "id": "unit_go",
+      "name": "Go (Rice cup)",
+      "plural": "Go",
+      "symbol": "go",
+      "dimension": "volume",
+      "system": "regional",
+      "base_unit": "ml",
+      "to_base_factor": 180,
+      "aliases": [
+        "gou",
+        "japanese rice cup"
+      ]
+    },
+    {
+      "id": "unit_katori",
+      "name": "Katori",
+      "plural": "Katoris",
+      "symbol": "katori",
+      "dimension": "volume",
+      "system": "regional",
+      "base_unit": "ml",
+      "to_base_factor": 150,
+      "aliases": [
+        "vati",
+        "small bowl"
+      ]
+    },
+    {
+      "id": "unit_pt",
+      "name": "Pint (US)",
+      "plural": "Pints (US)",
+      "symbol": "pt",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 473.176473,
+      "aliases": [
+        "pint",
+        "pints",
+        "us pint"
+      ]
+    },
+    {
+      "id": "unit_imp_pt",
+      "name": "Pint (Imperial)",
+      "plural": "Pints (Imperial)",
+      "symbol": "imp pt",
+      "dimension": "volume",
+      "system": "imperial",
+      "base_unit": "ml",
+      "to_base_factor": 568.26125,
+      "aliases": [
+        "uk pint",
+        "imperial pint"
+      ]
+    },
+    {
+      "id": "unit_qt",
+      "name": "Quart (US)",
+      "plural": "Quarts (US)",
+      "symbol": "qt",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 946.352946,
+      "aliases": [
+        "quart",
+        "quarts",
+        "us quart"
+      ]
+    },
+    {
+      "id": "unit_gal",
+      "name": "Gallon (US)",
+      "plural": "Gallons (US)",
+      "symbol": "gal",
+      "dimension": "volume",
+      "system": "us",
+      "base_unit": "ml",
+      "to_base_factor": 3785.411784,
+      "aliases": [
+        "gallon",
+        "gallons",
+        "us gallon"
+      ]
+    },
+    {
+      "id": "unit_imp_gal",
+      "name": "Gallon (Imperial)",
+      "plural": "Gallons (Imperial)",
+      "symbol": "imp gal",
+      "dimension": "volume",
+      "system": "imperial",
+      "base_unit": "ml",
+      "to_base_factor": 4546.09,
+      "aliases": [
+        "uk gallon",
+        "imperial gallon"
+      ]
+    },
+    {
+      "id": "unit_drop",
+      "name": "Drop",
+      "plural": "Drops",
+      "symbol": "drop",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "drops"
+      ]
+    },
+    {
+      "id": "unit_dash",
+      "name": "Dash",
+      "plural": "Dashes",
+      "symbol": "dash",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "dashes"
+      ]
+    },
+    {
+      "id": "unit_pinch",
+      "name": "Pinch",
+      "plural": "Pinches",
+      "symbol": "pinch",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "pinches",
+        "chutki"
+      ]
+    },
+    {
+      "id": "unit_smidgen",
+      "name": "Smidgen",
+      "plural": "Smidgens",
+      "symbol": "smidgen",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "smidgens"
+      ]
+    },
+    {
+      "id": "unit_splash",
+      "name": "Splash",
+      "plural": "Splashes",
+      "symbol": "splash",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "splashes"
+      ]
+    },
+    {
+      "id": "unit_drizzle",
+      "name": "Drizzle",
+      "plural": "Drizzles",
+      "symbol": "drizzle",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "drizzles"
+      ]
+    },
+    {
+      "id": "unit_dollop",
+      "name": "Dollop",
+      "plural": "Dollops",
+      "symbol": "dollop",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "dollops"
+      ]
+    },
+    {
+      "id": "unit_scoop",
+      "name": "Scoop",
+      "plural": "Scoops",
+      "symbol": "scoop",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "scoops"
+      ]
+    },
+    {
+      "id": "unit_glass",
+      "name": "Glass",
+      "plural": "Glasses",
+      "symbol": "glass",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "glasses"
+      ]
+    },
+    {
+      "id": "unit_bowl",
+      "name": "Bowl",
+      "plural": "Bowls",
+      "symbol": "bowl",
+      "dimension": "volume",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bowls"
+      ]
+    },
+    {
+      "id": "unit_whole",
+      "name": "Whole",
+      "plural": "Whole",
+      "symbol": "whole",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": []
+    },
+    {
+      "id": "unit_piece",
+      "name": "Piece",
+      "plural": "Pieces",
+      "symbol": "pc",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "pieces",
+        "pcs",
+        "nos",
+        "no",
+        "unit"
+      ]
+    },
+    {
+      "id": "unit_half",
+      "name": "Half",
+      "plural": "Halves",
+      "symbol": "half",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "halves"
+      ]
+    },
+    {
+      "id": "unit_quarter",
+      "name": "Quarter",
+      "plural": "Quarters",
+      "symbol": "quarter",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "quarters"
+      ]
+    },
+    {
+      "id": "unit_small",
+      "name": "Small",
+      "plural": "Small",
+      "symbol": "small",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "sm"
+      ]
+    },
+    {
+      "id": "unit_medium",
+      "name": "Medium",
+      "plural": "Medium",
+      "symbol": "medium",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "med"
+      ]
+    },
+    {
+      "id": "unit_large",
+      "name": "Large",
+      "plural": "Large",
+      "symbol": "large",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "lg"
+      ]
+    },
+    {
+      "id": "unit_extra_large",
+      "name": "Extra large",
+      "plural": "Extra large",
+      "symbol": "xl",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "xl"
+      ]
+    },
+    {
+      "id": "unit_cloves",
+      "name": "Clove",
+      "plural": "Cloves",
+      "symbol": "cloves",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "clove"
+      ]
+    },
+    {
+      "id": "unit_leaves",
+      "name": "Leaf",
+      "plural": "Leaves",
+      "symbol": "leaves",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "leaf"
+      ]
+    },
+    {
+      "id": "unit_slices",
+      "name": "Slice",
+      "plural": "Slices",
+      "symbol": "slices",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "slice"
+      ]
+    },
+    {
+      "id": "unit_sprig",
+      "name": "Sprig",
+      "plural": "Sprigs",
+      "symbol": "sprig",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "sprigs"
+      ]
+    },
+    {
+      "id": "unit_bunch",
+      "name": "Bunch",
+      "plural": "Bunches",
+      "symbol": "bunch",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bunches"
+      ]
+    },
+    {
+      "id": "unit_stalk",
+      "name": "Stalk",
+      "plural": "Stalks",
+      "symbol": "stalk",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "stalks",
+        "rib",
+        "ribs"
+      ]
+    },
+    {
+      "id": "unit_stem",
+      "name": "Stem",
+      "plural": "Stems",
+      "symbol": "stem",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "stems"
+      ]
+    },
+    {
+      "id": "unit_head",
+      "name": "Head",
+      "plural": "Heads",
+      "symbol": "head",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "heads"
+      ]
+    },
+    {
+      "id": "unit_bulb",
+      "name": "Bulb",
+      "plural": "Bulbs",
+      "symbol": "bulb",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bulbs"
+      ]
+    },
+    {
+      "id": "unit_pod",
+      "name": "Pod",
+      "plural": "Pods",
+      "symbol": "pod",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "pods"
+      ]
+    },
+    {
+      "id": "unit_stick",
+      "name": "Stick",
+      "plural": "Sticks",
+      "symbol": "stick",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "sticks"
+      ]
+    },
+    {
+      "id": "unit_cube",
+      "name": "Cube",
+      "plural": "Cubes",
+      "symbol": "cube",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "cubes"
+      ]
+    },
+    {
+      "id": "unit_sheet",
+      "name": "Sheet",
+      "plural": "Sheets",
+      "symbol": "sheet",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "sheets"
+      ]
+    },
+    {
+      "id": "unit_strip",
+      "name": "Strip",
+      "plural": "Strips",
+      "symbol": "strip",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "strips"
+      ]
+    },
+    {
+      "id": "unit_wedge",
+      "name": "Wedge",
+      "plural": "Wedges",
+      "symbol": "wedge",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "wedges"
+      ]
+    },
+    {
+      "id": "unit_ring",
+      "name": "Ring",
+      "plural": "Rings",
+      "symbol": "ring",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "rings"
+      ]
+    },
+    {
+      "id": "unit_fillet",
+      "name": "Fillet",
+      "plural": "Fillets",
+      "symbol": "fillet",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "fillets",
+        "filet"
+      ]
+    },
+    {
+      "id": "unit_knob",
+      "name": "Knob",
+      "plural": "Knobs",
+      "symbol": "knob",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "knobs"
+      ]
+    },
+    {
+      "id": "unit_handful",
+      "name": "Handful",
+      "plural": "Handfuls",
+      "symbol": "handful",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "handfuls"
+      ]
+    },
+    {
+      "id": "unit_floret",
+      "name": "Floret",
+      "plural": "Florets",
+      "symbol": "floret",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "florets"
+      ]
+    },
+    {
+      "id": "unit_ear",
+      "name": "Ear",
+      "plural": "Ears",
+      "symbol": "ear",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "ears",
+        "cob"
+      ]
+    },
+    {
+      "id": "unit_rasher",
+      "name": "Rasher",
+      "plural": "Rashers",
+      "symbol": "rasher",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "rashers"
+      ]
+    },
+    {
+      "id": "unit_pat",
+      "name": "Pat",
+      "plural": "Pats",
+      "symbol": "pat",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "pats"
+      ]
+    },
+    {
+      "id": "unit_loaf",
+      "name": "Loaf",
+      "plural": "Loaves",
+      "symbol": "loaf",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "loaves"
+      ]
+    },
+    {
+      "id": "unit_roll",
+      "name": "Roll",
+      "plural": "Rolls",
+      "symbol": "roll",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "rolls"
+      ]
+    },
+    {
+      "id": "unit_bar",
+      "name": "Bar",
+      "plural": "Bars",
+      "symbol": "bar",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bars"
+      ]
+    },
+    {
+      "id": "unit_block",
+      "name": "Block",
+      "plural": "Blocks",
+      "symbol": "block",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "unit_ball",
+      "name": "Ball",
+      "plural": "Balls",
+      "symbol": "ball",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "balls"
+      ]
+    },
+    {
+      "id": "unit_serving",
+      "name": "Serving",
+      "plural": "Servings",
+      "symbol": "serving",
+      "dimension": "count",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "servings",
+        "portion",
+        "portions"
+      ]
+    },
+    {
+      "id": "unit_can",
+      "name": "Can",
+      "plural": "Cans",
+      "symbol": "can",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "cans",
+        "tin",
+        "tins"
+      ]
+    },
+    {
+      "id": "unit_jar",
+      "name": "Jar",
+      "plural": "Jars",
+      "symbol": "jar",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "jars"
+      ]
+    },
+    {
+      "id": "unit_bottle",
+      "name": "Bottle",
+      "plural": "Bottles",
+      "symbol": "bottle",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bottles"
+      ]
+    },
+    {
+      "id": "unit_packet",
+      "name": "Packet",
+      "plural": "Packets",
+      "symbol": "packet",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "packets",
+        "pack",
+        "packs",
+        "pkg"
+      ]
+    },
+    {
+      "id": "unit_sachet",
+      "name": "Sachet",
+      "plural": "Sachets",
+      "symbol": "sachet",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "sachets",
+        "envelope",
+        "envelopes"
+      ]
+    },
+    {
+      "id": "unit_pouch",
+      "name": "Pouch",
+      "plural": "Pouches",
+      "symbol": "pouch",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "pouches"
+      ]
+    },
+    {
+      "id": "unit_bag",
+      "name": "Bag",
+      "plural": "Bags",
+      "symbol": "bag",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bags"
+      ]
+    },
+    {
+      "id": "unit_box",
+      "name": "Box",
+      "plural": "Boxes",
+      "symbol": "box",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "boxes"
+      ]
+    },
+    {
+      "id": "unit_carton",
+      "name": "Carton",
+      "plural": "Cartons",
+      "symbol": "carton",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "cartons"
+      ]
+    },
+    {
+      "id": "unit_bundle",
+      "name": "Bundle",
+      "plural": "Bundles",
+      "symbol": "bundle",
+      "dimension": "package",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "bundles"
+      ]
+    },
+    {
+      "id": "unit_mm",
+      "name": "Millimeter",
+      "plural": "Millimeters",
+      "symbol": "mm",
+      "dimension": "length",
+      "system": "metric",
+      "base_unit": "cm",
+      "to_base_factor": 0.1,
+      "aliases": [
+        "millimeter",
+        "millimeters",
+        "millimetre",
+        "millimetres"
+      ]
+    },
+    {
+      "id": "unit_cm",
+      "name": "Centimeter",
+      "plural": "Centimeters",
+      "symbol": "cm",
+      "dimension": "length",
+      "system": "metric",
+      "base_unit": "cm",
+      "to_base_factor": 1,
+      "aliases": [
+        "centimeter",
+        "centimeters",
+        "centimetre",
+        "centimetres"
+      ]
+    },
+    {
+      "id": "unit_inch",
+      "name": "Inch",
+      "plural": "Inches",
+      "symbol": "in",
+      "dimension": "length",
+      "system": "us_imperial",
+      "base_unit": "cm",
+      "to_base_factor": 2.54,
+      "aliases": [
+        "in",
+        "inches"
+      ]
+    },
+    {
+      "id": "unit_celsius",
+      "name": "Celsius",
+      "plural": "Celsius",
+      "symbol": "°C",
+      "dimension": "temperature",
+      "system": "metric",
+      "base_unit": "celsius",
+      "to_base_factor": 1,
+      "aliases": [
+        "c",
+        "deg c",
+        "degrees c",
+        "centigrade"
+      ]
+    },
+    {
+      "id": "unit_fahrenheit",
+      "name": "Fahrenheit",
+      "plural": "Fahrenheit",
+      "symbol": "°F",
+      "dimension": "temperature",
+      "system": "us",
+      "base_unit": "celsius",
+      "to_base_factor": null,
+      "aliases": [
+        "f",
+        "deg f",
+        "degrees f"
+      ]
+    },
+    {
+      "id": "unit_gas_mark",
+      "name": "Gas mark",
+      "plural": "Gas marks",
+      "symbol": "Gas",
+      "dimension": "temperature",
+      "system": "imperial",
+      "base_unit": "celsius",
+      "to_base_factor": null,
+      "aliases": [
+        "gas"
+      ]
+    },
+    {
+      "id": "unit_to_taste",
+      "name": "To taste",
+      "plural": "To taste",
+      "symbol": "to taste",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "as per taste",
+        "salt to taste"
+      ]
+    },
+    {
+      "id": "unit_as_needed",
+      "name": "As needed",
+      "plural": "As needed",
+      "symbol": "as needed",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "as required",
+        "q.s.",
+        "quantum satis"
+      ]
+    },
+    {
+      "id": "unit_for_garnish",
+      "name": "For garnish",
+      "plural": "For garnish",
+      "symbol": "for garnish",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "to garnish"
+      ]
+    },
+    {
+      "id": "unit_for_frying",
+      "name": "For frying",
+      "plural": "For frying",
+      "symbol": "for frying",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "deep frying"
+      ]
+    },
+    {
+      "id": "unit_for_greasing",
+      "name": "For greasing",
+      "plural": "For greasing",
+      "symbol": "for greasing",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "to grease"
+      ]
+    },
+    {
+      "id": "unit_for_dusting",
+      "name": "For dusting",
+      "plural": "For dusting",
+      "symbol": "for dusting",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "to dust"
+      ]
+    },
+    {
+      "id": "unit_for_serving",
+      "name": "For serving",
+      "plural": "For serving",
+      "symbol": "for serving",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "to serve"
+      ]
+    },
+    {
+      "id": "unit_a_few",
+      "name": "A few",
+      "plural": "A few",
+      "symbol": "a few",
+      "dimension": "qualitative",
+      "system": "universal",
+      "base_unit": null,
+      "to_base_factor": null,
+      "aliases": [
+        "few"
+      ]
+    }
+  ]
+}

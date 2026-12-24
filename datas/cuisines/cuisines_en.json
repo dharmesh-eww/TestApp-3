@@ -1,0 +1,723 @@
+{
+  "schema_version": 2,
+  "type": "cuisines",
+  "locale": "en",
+  "items": [
+    {
+      "id": "cui_global",
+      "name": "Global / Fusion"
+    },
+    {
+      "id": "cui_mediterranean",
+      "name": "Mediterranean"
+    },
+    {
+      "id": "cui_middle_eastern",
+      "name": "Middle Eastern"
+    },
+    {
+      "id": "cui_levantine",
+      "name": "Levantine"
+    },
+    {
+      "id": "cui_gulf_arab",
+      "name": "Gulf / Khaleeji"
+    },
+    {
+      "id": "cui_asian",
+      "name": "Asian"
+    },
+    {
+      "id": "cui_south_asian",
+      "name": "South Asian"
+    },
+    {
+      "id": "cui_southeast_asian",
+      "name": "Southeast Asian"
+    },
+    {
+      "id": "cui_east_asian",
+      "name": "East Asian"
+    },
+    {
+      "id": "cui_central_asian",
+      "name": "Central Asian"
+    },
+    {
+      "id": "cui_african",
+      "name": "African"
+    },
+    {
+      "id": "cui_north_african",
+      "name": "North African"
+    },
+    {
+      "id": "cui_west_african",
+      "name": "West African"
+    },
+    {
+      "id": "cui_east_african",
+      "name": "East African"
+    },
+    {
+      "id": "cui_southern_african",
+      "name": "Southern African"
+    },
+    {
+      "id": "cui_latin_american",
+      "name": "Latin American"
+    },
+    {
+      "id": "cui_caribbean",
+      "name": "Caribbean"
+    },
+    {
+      "id": "cui_nordic",
+      "name": "Nordic / Scandinavian"
+    },
+    {
+      "id": "cui_eastern_european",
+      "name": "Eastern European"
+    },
+    {
+      "id": "cui_balkan",
+      "name": "Balkan"
+    },
+    {
+      "id": "cui_caucasian",
+      "name": "Caucasian"
+    },
+    {
+      "id": "cui_pacific_islander",
+      "name": "Pacific Islander / Polynesian"
+    },
+    {
+      "id": "cui_indian",
+      "name": "Indian"
+    },
+    {
+      "id": "cui_north_indian",
+      "name": "North Indian"
+    },
+    {
+      "id": "cui_south_indian",
+      "name": "South Indian"
+    },
+    {
+      "id": "cui_gujarati",
+      "name": "Gujarati"
+    },
+    {
+      "id": "cui_punjabi",
+      "name": "Punjabi"
+    },
+    {
+      "id": "cui_maharashtrian",
+      "name": "Maharashtrian"
+    },
+    {
+      "id": "cui_bengali",
+      "name": "Bengali"
+    },
+    {
+      "id": "cui_rajasthani",
+      "name": "Rajasthani"
+    },
+    {
+      "id": "cui_kashmiri",
+      "name": "Kashmiri"
+    },
+    {
+      "id": "cui_hyderabadi",
+      "name": "Hyderabadi"
+    },
+    {
+      "id": "cui_kerala",
+      "name": "Kerala"
+    },
+    {
+      "id": "cui_goan",
+      "name": "Goan"
+    },
+    {
+      "id": "cui_tamil",
+      "name": "Tamil"
+    },
+    {
+      "id": "cui_karnataka",
+      "name": "Karnataka / Udupi"
+    },
+    {
+      "id": "cui_indo_chinese",
+      "name": "Indo-Chinese"
+    },
+    {
+      "id": "cui_pakistani",
+      "name": "Pakistani"
+    },
+    {
+      "id": "cui_bangladeshi",
+      "name": "Bangladeshi"
+    },
+    {
+      "id": "cui_sri_lankan",
+      "name": "Sri Lankan"
+    },
+    {
+      "id": "cui_nepali",
+      "name": "Nepali"
+    },
+    {
+      "id": "cui_bhutanese",
+      "name": "Bhutanese"
+    },
+    {
+      "id": "cui_maldivian",
+      "name": "Maldivian"
+    },
+    {
+      "id": "cui_afghan",
+      "name": "Afghan"
+    },
+    {
+      "id": "cui_chinese",
+      "name": "Chinese"
+    },
+    {
+      "id": "cui_sichuan",
+      "name": "Sichuan"
+    },
+    {
+      "id": "cui_cantonese",
+      "name": "Cantonese"
+    },
+    {
+      "id": "cui_taiwanese",
+      "name": "Taiwanese"
+    },
+    {
+      "id": "cui_japanese",
+      "name": "Japanese"
+    },
+    {
+      "id": "cui_korean",
+      "name": "Korean"
+    },
+    {
+      "id": "cui_mongolian",
+      "name": "Mongolian"
+    },
+    {
+      "id": "cui_tibetan",
+      "name": "Tibetan"
+    },
+    {
+      "id": "cui_thai",
+      "name": "Thai"
+    },
+    {
+      "id": "cui_vietnamese",
+      "name": "Vietnamese"
+    },
+    {
+      "id": "cui_indonesian",
+      "name": "Indonesian"
+    },
+    {
+      "id": "cui_malaysian",
+      "name": "Malaysian"
+    },
+    {
+      "id": "cui_singaporean",
+      "name": "Singaporean"
+    },
+    {
+      "id": "cui_filipino",
+      "name": "Filipino"
+    },
+    {
+      "id": "cui_burmese",
+      "name": "Burmese / Myanmar"
+    },
+    {
+      "id": "cui_cambodian",
+      "name": "Cambodian / Khmer"
+    },
+    {
+      "id": "cui_laotian",
+      "name": "Laotian"
+    },
+    {
+      "id": "cui_bruneian",
+      "name": "Bruneian"
+    },
+    {
+      "id": "cui_uzbek",
+      "name": "Uzbek"
+    },
+    {
+      "id": "cui_kazakh",
+      "name": "Kazakh"
+    },
+    {
+      "id": "cui_kyrgyz",
+      "name": "Kyrgyz"
+    },
+    {
+      "id": "cui_tajik",
+      "name": "Tajik"
+    },
+    {
+      "id": "cui_turkmen",
+      "name": "Turkmen"
+    },
+    {
+      "id": "cui_georgian",
+      "name": "Georgian"
+    },
+    {
+      "id": "cui_armenian",
+      "name": "Armenian"
+    },
+    {
+      "id": "cui_azerbaijani",
+      "name": "Azerbaijani"
+    },
+    {
+      "id": "cui_turkish",
+      "name": "Turkish"
+    },
+    {
+      "id": "cui_lebanese",
+      "name": "Lebanese"
+    },
+    {
+      "id": "cui_syrian",
+      "name": "Syrian"
+    },
+    {
+      "id": "cui_jordanian",
+      "name": "Jordanian"
+    },
+    {
+      "id": "cui_palestinian",
+      "name": "Palestinian"
+    },
+    {
+      "id": "cui_israeli",
+      "name": "Israeli"
+    },
+    {
+      "id": "cui_iranian",
+      "name": "Persian / Iranian"
+    },
+    {
+      "id": "cui_iraqi",
+      "name": "Iraqi"
+    },
+    {
+      "id": "cui_yemeni",
+      "name": "Yemeni"
+    },
+    {
+      "id": "cui_emirati",
+      "name": "Emirati"
+    },
+    {
+      "id": "cui_saudi",
+      "name": "Saudi Arabian"
+    },
+    {
+      "id": "cui_omani",
+      "name": "Omani"
+    },
+    {
+      "id": "cui_cypriot",
+      "name": "Cypriot"
+    },
+    {
+      "id": "cui_moroccan",
+      "name": "Moroccan"
+    },
+    {
+      "id": "cui_egyptian",
+      "name": "Egyptian"
+    },
+    {
+      "id": "cui_tunisian",
+      "name": "Tunisian"
+    },
+    {
+      "id": "cui_algerian",
+      "name": "Algerian"
+    },
+    {
+      "id": "cui_libyan",
+      "name": "Libyan"
+    },
+    {
+      "id": "cui_sudanese",
+      "name": "Sudanese"
+    },
+    {
+      "id": "cui_ethiopian",
+      "name": "Ethiopian"
+    },
+    {
+      "id": "cui_eritrean",
+      "name": "Eritrean"
+    },
+    {
+      "id": "cui_somali",
+      "name": "Somali"
+    },
+    {
+      "id": "cui_kenyan",
+      "name": "Kenyan"
+    },
+    {
+      "id": "cui_tanzanian",
+      "name": "Tanzanian"
+    },
+    {
+      "id": "cui_ugandan",
+      "name": "Ugandan"
+    },
+    {
+      "id": "cui_nigerian",
+      "name": "Nigerian"
+    },
+    {
+      "id": "cui_ghanaian",
+      "name": "Ghanaian"
+    },
+    {
+      "id": "cui_senegalese",
+      "name": "Senegalese"
+    },
+    {
+      "id": "cui_ivorian",
+      "name": "Ivorian"
+    },
+    {
+      "id": "cui_cameroonian",
+      "name": "Cameroonian"
+    },
+    {
+      "id": "cui_congolese",
+      "name": "Congolese"
+    },
+    {
+      "id": "cui_south_african",
+      "name": "South African"
+    },
+    {
+      "id": "cui_zimbabwean",
+      "name": "Zimbabwean"
+    },
+    {
+      "id": "cui_mozambican",
+      "name": "Mozambican"
+    },
+    {
+      "id": "cui_malagasy",
+      "name": "Malagasy / Madagascar"
+    },
+    {
+      "id": "cui_mauritian",
+      "name": "Mauritian"
+    },
+    {
+      "id": "cui_italian",
+      "name": "Italian"
+    },
+    {
+      "id": "cui_french",
+      "name": "French"
+    },
+    {
+      "id": "cui_spanish",
+      "name": "Spanish"
+    },
+    {
+      "id": "cui_portuguese",
+      "name": "Portuguese"
+    },
+    {
+      "id": "cui_greek",
+      "name": "Greek"
+    },
+    {
+      "id": "cui_maltese",
+      "name": "Maltese"
+    },
+    {
+      "id": "cui_british",
+      "name": "British"
+    },
+    {
+      "id": "cui_scottish",
+      "name": "Scottish"
+    },
+    {
+      "id": "cui_irish",
+      "name": "Irish"
+    },
+    {
+      "id": "cui_german",
+      "name": "German"
+    },
+    {
+      "id": "cui_austrian",
+      "name": "Austrian"
+    },
+    {
+      "id": "cui_swiss",
+      "name": "Swiss"
+    },
+    {
+      "id": "cui_dutch",
+      "name": "Dutch"
+    },
+    {
+      "id": "cui_belgian",
+      "name": "Belgian"
+    },
+    {
+      "id": "cui_swedish",
+      "name": "Swedish"
+    },
+    {
+      "id": "cui_norwegian",
+      "name": "Norwegian"
+    },
+    {
+      "id": "cui_danish",
+      "name": "Danish"
+    },
+    {
+      "id": "cui_finnish",
+      "name": "Finnish"
+    },
+    {
+      "id": "cui_icelandic",
+      "name": "Icelandic"
+    },
+    {
+      "id": "cui_polish",
+      "name": "Polish"
+    },
+    {
+      "id": "cui_czech",
+      "name": "Czech"
+    },
+    {
+      "id": "cui_slovak",
+      "name": "Slovak"
+    },
+    {
+      "id": "cui_hungarian",
+      "name": "Hungarian"
+    },
+    {
+      "id": "cui_ukrainian",
+      "name": "Ukrainian"
+    },
+    {
+      "id": "cui_russian",
+      "name": "Russian"
+    },
+    {
+      "id": "cui_belarusian",
+      "name": "Belarusian"
+    },
+    {
+      "id": "cui_romanian",
+      "name": "Romanian"
+    },
+    {
+      "id": "cui_bulgarian",
+      "name": "Bulgarian"
+    },
+    {
+      "id": "cui_croatian",
+      "name": "Croatian"
+    },
+    {
+      "id": "cui_serbian",
+      "name": "Serbian"
+    },
+    {
+      "id": "cui_bosnian",
+      "name": "Bosnian"
+    },
+    {
+      "id": "cui_albanian",
+      "name": "Albanian"
+    },
+    {
+      "id": "cui_slovenian",
+      "name": "Slovenian"
+    },
+    {
+      "id": "cui_lithuanian",
+      "name": "Lithuanian"
+    },
+    {
+      "id": "cui_latvian",
+      "name": "Latvian"
+    },
+    {
+      "id": "cui_estonian",
+      "name": "Estonian"
+    },
+    {
+      "id": "cui_american",
+      "name": "American"
+    },
+    {
+      "id": "cui_southern_us",
+      "name": "Southern US"
+    },
+    {
+      "id": "cui_cajun_creole",
+      "name": "Cajun & Creole"
+    },
+    {
+      "id": "cui_tex_mex",
+      "name": "Tex-Mex"
+    },
+    {
+      "id": "cui_hawaiian",
+      "name": "Hawaiian"
+    },
+    {
+      "id": "cui_canadian",
+      "name": "Canadian"
+    },
+    {
+      "id": "cui_mexican",
+      "name": "Mexican"
+    },
+    {
+      "id": "cui_guatemalan",
+      "name": "Guatemalan"
+    },
+    {
+      "id": "cui_costa_rican",
+      "name": "Costa Rican"
+    },
+    {
+      "id": "cui_salvadoran",
+      "name": "Salvadoran"
+    },
+    {
+      "id": "cui_honduran",
+      "name": "Honduran"
+    },
+    {
+      "id": "cui_nicaraguan",
+      "name": "Nicaraguan"
+    },
+    {
+      "id": "cui_panamanian",
+      "name": "Panamanian"
+    },
+    {
+      "id": "cui_jamaican",
+      "name": "Jamaican"
+    },
+    {
+      "id": "cui_cuban",
+      "name": "Cuban"
+    },
+    {
+      "id": "cui_puerto_rican",
+      "name": "Puerto Rican"
+    },
+    {
+      "id": "cui_dominican",
+      "name": "Dominican"
+    },
+    {
+      "id": "cui_haitian",
+      "name": "Haitian"
+    },
+    {
+      "id": "cui_trinidadian",
+      "name": "Trinidadian & Tobagonian"
+    },
+    {
+      "id": "cui_barbadian",
+      "name": "Barbadian / Bajan"
+    },
+    {
+      "id": "cui_brazilian",
+      "name": "Brazilian"
+    },
+    {
+      "id": "cui_peruvian",
+      "name": "Peruvian"
+    },
+    {
+      "id": "cui_argentine",
+      "name": "Argentine"
+    },
+    {
+      "id": "cui_colombian",
+      "name": "Colombian"
+    },
+    {
+      "id": "cui_chilean",
+      "name": "Chilean"
+    },
+    {
+      "id": "cui_venezuelan",
+      "name": "Venezuelan"
+    },
+    {
+      "id": "cui_ecuadorian",
+      "name": "Ecuadorian"
+    },
+    {
+      "id": "cui_bolivian",
+      "name": "Bolivian"
+    },
+    {
+      "id": "cui_uruguayan",
+      "name": "Uruguayan"
+    },
+    {
+      "id": "cui_paraguayan",
+      "name": "Paraguayan"
+    },
+    {
+      "id": "cui_australian",
+      "name": "Australian"
+    },
+    {
+      "id": "cui_new_zealand",
+      "name": "New Zealand / Kiwi"
+    },
+    {
+      "id": "cui_fijian",
+      "name": "Fijian"
+    },
+    {
+      "id": "cui_samoan",
+      "name": "Samoan"
+    },
+    {
+      "id": "cui_tongan",
+      "name": "Tongan"
+    },
+    {
+      "id": "cui_papua_new_guinean",
+      "name": "Papua New Guinean"
+    },
+    {
+      "id": "cui_other",
+      "name": "Other"
+    }
+  ]
+}

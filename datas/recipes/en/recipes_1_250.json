@@ -1,0 +1,1312 @@
+{
+  "schema_version": 1,
+  "type": "recipes",
+  "locale": "en",
+  "range": "1_250",
+  "items": [
+    {
+      "id": "rec_001",
+      "slug": "budino-di-ricotta",
+      "title": "Budino Di Ricotta",
+      "short_description": "Authentic Italian dessert dish made with Ricotta, Eggs, Flour, Sugar.",
+      "image": "images/rec_001_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_sweet",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_001.json"
+    },
+    {
+      "id": "rec_002",
+      "slug": "chicken-alfredo-primavera",
+      "title": "Chicken Alfredo Primavera",
+      "short_description": "Authentic Italian chicken dish made with Butter, Olive Oil, Chicken, Salt.",
+      "image": "images/rec_002_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_under_45_min",
+        "tag_chicken",
+        "tag_pasta",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_002.json"
+    },
+    {
+      "id": "rec_003",
+      "slug": "braised-beef-chilli",
+      "title": "Braised Beef Chilli",
+      "short_description": "Authentic Mexican beef dish made with Beef, Onions, Garlic, Olive oil.",
+      "image": "images/rec_003_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 120,
+      "total_minutes": 135,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_003.json"
+    },
+    {
+      "id": "rec_004",
+      "slug": "cajun-spiced-fish-tacos",
+      "title": "Cajun spiced fish tacos",
+      "short_description": "Authentic Mexican seafood dish made with cajun, cayenne pepper, white fish, vegetable oil.",
+      "image": "images/rec_004_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_pescatarian",
+        "tag_under_30_min",
+        "tag_seafood",
+        "tag_spicy",
+        "tag_fish",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_004.json"
+    },
+    {
+      "id": "rec_005",
+      "slug": "chicken-karaage",
+      "title": "Chicken Karaage",
+      "short_description": "Authentic Japanese chicken dish made with Chicken, Ginger, Garlic, Soy sauce.",
+      "image": "images/rec_005_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 60,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_005.json"
+    },
+    {
+      "id": "rec_006",
+      "slug": "honey-teriyaki-salmon",
+      "title": "Honey Teriyaki Salmon",
+      "short_description": "Authentic Japanese seafood dish made with Salmon, Olive oil, Soy Sauce, Sake.",
+      "image": "images/rec_006_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_japanese"
+      ],
+      "tag_ids": [
+        "tag_japanese",
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_fish",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_006.json"
+    },
+    {
+      "id": "rec_007",
+      "slug": "air-fryer-egg-rolls",
+      "title": "Air Fryer Egg Rolls",
+      "short_description": "Authentic Chinese side dish made with Olive Oil, Ground Pork, Garlic, Ginger.",
+      "image": "images/rec_007_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 23,
+      "total_minutes": 43,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_007.json"
+    },
+    {
+      "id": "rec_008",
+      "slug": "beef-and-broccoli-stir-fry",
+      "title": "Beef and Broccoli Stir-Fry",
+      "short_description": "Authentic Chinese beef dish made with Soy Sauce, Dry sherry, Cornstarch, Black Pepper.",
+      "image": "images/rec_008_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 13,
+      "total_minutes": 33,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_008.json"
+    },
+    {
+      "id": "rec_009",
+      "slug": "drunken-noodles-pad-kee-mao",
+      "title": "Drunken noodles (pad kee mao)",
+      "short_description": "Authentic Thai beef dish made with Flat Rice Noodles, Vegetable Oil, Garlic, Birds-eye Chillies.",
+      "image": "images/rec_009_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_under_45_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_009.json"
+    },
+    {
+      "id": "rec_010",
+      "slug": "lemongrass-beef-stew-with-noodles",
+      "title": "Lemongrass beef stew with noodles",
+      "short_description": "Authentic Thai beef dish made with Ginger, Garlic Clove, Lemongrass Stalks, Coriander Leaves.",
+      "image": "images/rec_010_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_thai"
+      ],
+      "tag_ids": [
+        "tag_thai",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 65,
+      "total_minutes": 75,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_010.json"
+    },
+    {
+      "id": "rec_011",
+      "slug": "air-fryer-patatas-bravas",
+      "title": "Air fryer patatas bravas",
+      "short_description": "Authentic Spanish vegetarian dish made with Potatoes, Olive Oil, Onion, Garlic.",
+      "image": "images/rec_011_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 38,
+      "total_minutes": 48,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_011.json"
+    },
+    {
+      "id": "rec_012",
+      "slug": "ajo-blanco",
+      "title": "Ajo blanco",
+      "short_description": "Authentic Spanish starter dish made with White bread, Almonds, Extra Virgin Olive Oil, Garlic Clove.",
+      "image": "images/rec_012_banner.jpg",
+      "category_ids": [
+        "cat_appetizers"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_starter",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 70,
+      "total_minutes": 80,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_012.json"
+    },
+    {
+      "id": "rec_013",
+      "slug": "chicken-quinoa-greek-salad",
+      "title": "Chicken Quinoa Greek Salad",
+      "short_description": "Authentic Greek chicken dish made with Quinoa, Butter, Red Chilli, Garlic.",
+      "image": "images/rec_013_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_013.json"
+    },
+    {
+      "id": "rec_014",
+      "slug": "garides-saganaki",
+      "title": "Garides Saganaki",
+      "short_description": "Authentic Greek seafood dish made with Raw king prawns, Olive oil, Chopped onion, Freshly chopped parsley.",
+      "image": "images/rec_014_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 40,
+      "total_minutes": 55,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_014.json"
+    },
+    {
+      "id": "rec_015",
+      "slug": "adana-kebab",
+      "title": "Adana kebab",
+      "short_description": "Authentic Turkish lamb dish made with Romano Pepper, Lamb Mince, Red Pepper Paste, Pul Biber.",
+      "image": "images/rec_015_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 130,
+      "total_minutes": 140,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_015.json"
+    },
+    {
+      "id": "rec_016",
+      "slug": "apricot-turkish-delight-mess",
+      "title": "Apricot & Turkish delight mess",
+      "short_description": "Authentic Turkish dessert dish made with Mascarpone, Greek Yogurt, Icing Sugar, Orange Blossom Water.",
+      "image": "images/rec_016_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_016.json"
+    },
+    {
+      "id": "rec_017",
+      "slug": "chicken-couscous",
+      "title": "Chicken Couscous",
+      "short_description": "Authentic Moroccan chicken dish made with Olive Oil, Onion, Chicken Breast, Ginger.",
+      "image": "images/rec_017_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_moroccan"
+      ],
+      "tag_ids": [
+        "tag_under_20_min",
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_017.json"
+    },
+    {
+      "id": "rec_018",
+      "slug": "lamb-tagine",
+      "title": "Lamb Tagine",
+      "short_description": "Authentic Moroccan lamb dish made with Olive Oil, Onion, Carrots, Lamb Leg.",
+      "image": "images/rec_018_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_moroccan"
+      ],
+      "tag_ids": [
+        "tag_lamb",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 93,
+      "total_minutes": 103,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_018.json"
+    },
+    {
+      "id": "rec_019",
+      "slug": "egyptian-fatteh",
+      "title": "Egyptian Fatteh",
+      "short_description": "Authentic Egyptian beef dish made with Beef, Onion, Chicken Stock Cube, Tomatoes.",
+      "image": "images/rec_019_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_egyptian"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 155,
+      "total_minutes": 175,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_019.json"
+    },
+    {
+      "id": "rec_020",
+      "slug": "feteer-meshaltet",
+      "title": "Feteer Meshaltet",
+      "short_description": "Authentic Egyptian side dish made with Flour, Water, Salt, Unsalted Butter.",
+      "image": "images/rec_020_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_egyptian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_020.json"
+    },
+    {
+      "id": "rec_021",
+      "slug": "bubble-squeak",
+      "title": "Bubble & Squeak",
+      "short_description": "Authentic British pork dish made with Butter, Bacon, Onion, Garlic Clove.",
+      "image": "images/rec_021_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_under_20_min",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_021.json"
+    },
+    {
+      "id": "rec_022",
+      "slug": "apple-blackberry-crumble",
+      "title": "Apple & Blackberry Crumble",
+      "short_description": "Authentic British dessert dish made with Plain Flour, Caster Sugar, Butter, Braeburn Apples.",
+      "image": "images/rec_022_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 23,
+      "total_minutes": 33,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_022.json"
+    },
+    {
+      "id": "rec_023",
+      "slug": "bang-bang-prawn-salad",
+      "title": "Bang bang prawn salad",
+      "short_description": "Authentic Vietnamese seafood dish made with Rice Noodles, Peanut Butter, Coconut Milk, sweet chilli sauce.",
+      "image": "images/rec_023_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_vietnamese"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_023.json"
+    },
+    {
+      "id": "rec_024",
+      "slug": "barbecue-pork-buns",
+      "title": "Barbecue pork buns",
+      "short_description": "Authentic Vietnamese pork dish made with Sugar, White Bread Mix, Sunflower Oil, Bacon.",
+      "image": "images/rec_024_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_vietnamese"
+      ],
+      "tag_ids": [
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_024.json"
+    },
+    {
+      "id": "rec_025",
+      "slug": "apam-balik",
+      "title": "Apam balik",
+      "short_description": "Authentic Malaysian dessert dish made with Milk, Oil, Eggs, Flour.",
+      "image": "images/rec_025_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_malaysian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_025.json"
+    },
+    {
+      "id": "rec_026",
+      "slug": "ayam-percik",
+      "title": "Ayam Percik",
+      "short_description": "Authentic Malaysian chicken dish made with Chicken Thighs, Challots, Ginger, Garlic Clove.",
+      "image": "images/rec_026_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_malaysian"
+      ],
+      "tag_ids": [
+        "tag_chicken",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_026.json"
+    },
+    {
+      "id": "rec_027",
+      "slug": "fish-fofos",
+      "title": "Fish fofos",
+      "short_description": "Authentic Portuguese seafood dish made with Haddock, Potatoes, Green Chilli, Coriander.",
+      "image": "images/rec_027_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_portuguese"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 32,
+      "total_minutes": 42,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_027.json"
+    },
+    {
+      "id": "rec_028",
+      "slug": "grilled-portuguese-sardines",
+      "title": "Grilled Portuguese sardines",
+      "short_description": "Authentic Portuguese seafood dish made with Sardines, Olive Oil, Garlic, Paprika.",
+      "image": "images/rec_028_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_portuguese"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_45_min",
+        "tag_seafood",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_028.json"
+    },
+    {
+      "id": "rec_029",
+      "slug": "beetroot-red-cabbage-sauerkraut",
+      "title": "Beetroot & red cabbage sauerkraut",
+      "short_description": "Authentic Polish vegetarian dish made with Beetroot, Red Cabbage, Onion, Caraway Seed.",
+      "image": "images/rec_029_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_polish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_029.json"
+    },
+    {
+      "id": "rec_030",
+      "slug": "bigos-hunters-stew",
+      "title": "Bigos (Hunters Stew)",
+      "short_description": "Authentic Polish pork dish made with Bacon, Kielbasa, Pork, Flour.",
+      "image": "images/rec_030_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_polish"
+      ],
+      "tag_ids": [
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 180,
+      "total_minutes": 195,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_030.json"
+    },
+    {
+      "id": "rec_031",
+      "slug": "beetroot-latkes",
+      "title": "Beetroot latkes",
+      "short_description": "Authentic Ukrainian vegetarian dish made with Rapeseed Oil, Greek Yogurt, Mint, Rocket.",
+      "image": "images/rec_031_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_ukrainian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_031.json"
+    },
+    {
+      "id": "rec_032",
+      "slug": "beetroot-pancakes",
+      "title": "Beetroot pancakes",
+      "short_description": "Authentic Ukrainian dessert dish made with Beetroot, Milk, Self-raising Flour, Baking Powder.",
+      "image": "images/rec_032_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_ukrainian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_032.json"
+    },
+    {
+      "id": "rec_033",
+      "slug": "cashew-ghoriba-biscuits",
+      "title": "Cashew Ghoriba Biscuits",
+      "short_description": "Authentic Tunisian dessert dish made with Cashew Nuts, Icing Sugar, Egg Yolks, Orange Blossom Water.",
+      "image": "images/rec_033_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_tunisian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_033.json"
+    },
+    {
+      "id": "rec_034",
+      "slug": "chakchouka",
+      "title": "Chakchouka",
+      "short_description": "Authentic Tunisian miscellaneous dish made with Tomatoes, Olive Oil, Onion, Red Pepper.",
+      "image": "images/rec_034_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_tunisian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 17,
+      "total_minutes": 32,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_034.json"
+    },
+    {
+      "id": "rec_035",
+      "slug": "brown-stew-chicken",
+      "title": "Brown Stew Chicken",
+      "short_description": "Authentic Jamaican chicken dish made with Chicken, Tomato, Onions, Garlic Clove.",
+      "image": "images/rec_035_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_jamaican"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_chicken",
+        "tag_stew",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_035.json"
+    },
+    {
+      "id": "rec_036",
+      "slug": "callaloo-and-saltfish",
+      "title": "Callaloo and SaltFish",
+      "short_description": "Authentic Jamaican side dish made with Salt Cod, Bacon, Callaloo, Onion.",
+      "image": "images/rec_036_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_jamaican"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_036.json"
+    },
+    {
+      "id": "rec_037",
+      "slug": "beavertails",
+      "title": "BeaverTails",
+      "short_description": "Authentic Canadian dessert dish made with Water, Yeast, Sugar, Milk.",
+      "image": "images/rec_037_banner.jpg",
+      "category_ids": [
+        "cat_desserts"
+      ],
+      "cuisine_ids": [
+        "cui_canadian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_dessert",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 120,
+      "total_minutes": 135,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_037.json"
+    },
+    {
+      "id": "rec_038",
+      "slug": "breakfast-potatoes",
+      "title": "Breakfast Potatoes",
+      "short_description": "Authentic Canadian breakfast dish made with Potatoes, Olive Oil, Bacon, Garlic Clove.",
+      "image": "images/rec_038_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_canadian"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_breakfast",
+        "tag_brunch",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_038.json"
+    },
+    {
+      "id": "rec_039",
+      "slug": "burek",
+      "title": "Burek",
+      "short_description": "Authentic Croatian side dish made with Filo Pastry, Minced Beef, Onion, Oil.",
+      "image": "images/rec_039_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_croatian"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_039.json"
+    },
+    {
+      "id": "rec_040",
+      "slug": "cevapi-sausages",
+      "title": "Cevapi Sausages",
+      "short_description": "Authentic Croatian beef dish made with Minced Beef, Minced Pork, Onion, Garlic.",
+      "image": "images/rec_040_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_croatian"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 142,
+      "total_minutes": 157,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_040.json"
+    },
+    {
+      "id": "rec_041",
+      "slug": "boxty-breakfast",
+      "title": "Boxty Breakfast",
+      "short_description": "Authentic Irish pork dish made with Potatoes, Spring Onions, Plain Flour, Egg White.",
+      "image": "images/rec_041_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_irish"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 18,
+      "total_minutes": 28,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_041.json"
+    },
+    {
+      "id": "rec_042",
+      "slug": "coddled-pork-with-cider",
+      "title": "Coddled pork with cider",
+      "short_description": "Authentic Irish pork dish made with Butter, Pork Chops, Bacon, Potatoes.",
+      "image": "images/rec_042_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_irish"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_pork",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 22,
+      "total_minutes": 32,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_042.json"
+    },
+    {
+      "id": "rec_043",
+      "slug": "beef-stroganoff",
+      "title": "Beef stroganoff",
+      "short_description": "Authentic Russian beef dish made with Olive Oil, Onions, Garlic, Butter.",
+      "image": "images/rec_043_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_russian"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_043.json"
+    },
+    {
+      "id": "rec_044",
+      "slug": "blini-pancakes",
+      "title": "Blini Pancakes",
+      "short_description": "Authentic Russian side dish made with Buckwheat, Flour, Salt, Yeast.",
+      "image": "images/rec_044_banner.jpg",
+      "category_ids": [
+        "cat_side_dishes"
+      ],
+      "cuisine_ids": [
+        "cui_russian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_side_dish",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 81,
+      "total_minutes": 101,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_044.json"
+    },
+    {
+      "id": "rec_045",
+      "slug": "beef-asado",
+      "title": "Beef Asado",
+      "short_description": "Authentic Filipino beef dish made with Beef, Beef Stock Concentrate, Tomato Puree, Water.",
+      "image": "images/rec_045_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_filipino"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 72,
+      "total_minutes": 92,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_045.json"
+    },
+    {
+      "id": "rec_046",
+      "slug": "beef-caldereta",
+      "title": "Beef Caldereta",
+      "short_description": "Authentic Filipino beef dish made with Beef, Beef Stock, Soy Sauce, Water.",
+      "image": "images/rec_046_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_filipino"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 37,
+      "total_minutes": 57,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_046.json"
+    },
+    {
+      "id": "rec_047",
+      "slug": "home-made-mandazi",
+      "title": "Home-made Mandazi",
+      "short_description": "Authentic Kenyan breakfast dish made with Self-raising Flour, Sugar, Eggs, Milk.",
+      "image": "images/rec_047_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_kenyan"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_breakfast",
+        "tag_egg",
+        "tag_snack",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 18,
+      "total_minutes": 38,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_047.json"
+    },
+    {
+      "id": "rec_048",
+      "slug": "kenyan-beef-curry",
+      "title": "Kenyan Beef Curry",
+      "short_description": "Authentic Kenyan beef dish made with Water, Sirloin Steak tips, Garlic Clove, Ground Ginger.",
+      "image": "images/rec_048_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_dinner"
+      ],
+      "cuisine_ids": [
+        "cui_kenyan"
+      ],
+      "tag_ids": [
+        "tag_beef",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 97,
+      "total_minutes": 117,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_048.json"
+    },
+    {
+      "id": "rec_049",
+      "slug": "baingan-bharta",
+      "title": "Baingan Bharta",
+      "short_description": "Authentic Indian vegetarian dish made with Aubergine, Onion, Tomatoes, Garlic.",
+      "image": "images/rec_049_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_spicy",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_049.json"
+    },
+    {
+      "id": "rec_050",
+      "slug": "ratatouille",
+      "title": "Ratatouille",
+      "short_description": "Authentic French vegetarian dish made with Aubergine, Courgettes, Yellow Pepper, Tomato.",
+      "image": "images/rec_050_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_french"
+      ],
+      "tag_ids": [
+        "tag_french",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_vegetables",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_050.json"
+    }
+  ]
+}

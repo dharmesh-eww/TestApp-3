@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "type": "categories",
+  "locale": "en",
+  "items": [
+    {
+      "id": "cat_all",
+      "name": "All recipes",
+      "description": "Browse all recipes across every meal category."
+    },
+    {
+      "id": "cat_breakfast",
+      "name": "Breakfast",
+      "description": "Morning meals and easy ways to start the day."
+    },
+    {
+      "id": "cat_brunch",
+      "name": "Brunch",
+      "description": "Relaxed late-morning dishes combining breakfast and lunch."
+    },
+    {
+      "id": "cat_lunch",
+      "name": "Lunch",
+      "description": "Balanced midday dishes, bowls, and light plates."
+    },
+    {
+      "id": "cat_dinner",
+      "name": "Dinner",
+      "description": "Satisfying evening meals for weeknights and weekends."
+    },
+    {
+      "id": "cat_snacks",
+      "name": "Snacks",
+      "description": "Small bites, savory plates, and anytime snacks."
+    },
+    {
+      "id": "cat_appetizers",
+      "name": "Appetizers & Starters",
+      "description": "Small first courses, finger foods, and sharing plates."
+    },
+    {
+      "id": "cat_soups_stews",
+      "name": "Soups & Stews",
+      "description": "Warm broths, hearty stews, chowders, and bisques."
+    },
+    {
+      "id": "cat_salads",
+      "name": "Salads",
+      "description": "Fresh raw, cooked, grain, and leafy salads."
+    },
+    {
+      "id": "cat_main_course",
+      "name": "Main Course",
+      "description": "Centerpiece entrees for everyday meals and gatherings."
+    },
+    {
+      "id": "cat_side_dishes",
+      "name": "Side Dishes",
+      "description": "Accompaniments, vegetables, and table sides."
+    },
+    {
+      "id": "cat_rice_grains",
+      "name": "Rice & Grains",
+      "description": "Pilafs, biryanis, risottos, grain bowls, and porridges."
+    },
+    {
+      "id": "cat_noodles_pasta",
+      "name": "Noodles & Pasta",
+      "description": "Global noodle bowls, stir-fries, and pasta dishes."
+    },
+    {
+      "id": "cat_curries_gravies",
+      "name": "Curries & Gravies",
+      "description": "Spiced sauces, masalas, dals, and simmered dishes."
+    },
+    {
+      "id": "cat_breads_flatbreads",
+      "name": "Breads & Flatbreads",
+      "description": "Artisan loaves, rotis, naan, tortillas, and pita."
+    },
+    {
+      "id": "cat_sandwiches_wraps",
+      "name": "Sandwiches & Wraps",
+      "description": "Filled breads, paninis, burritos, rolls, and burgers."
+    },
+    {
+      "id": "cat_street_food",
+      "name": "Street Food",
+      "description": "Popular handheld and night-market classics worldwide."
+    },
+    {
+      "id": "cat_desserts",
+      "name": "Desserts & Sweets",
+      "description": "Cakes, puddings, mithai, pastries, and frozen treats."
+    },
+    {
+      "id": "cat_baking",
+      "name": "Baking & Pastries",
+      "description": "Oven-baked savory and sweet doughs, pies, and tarts."
+    },
+    {
+      "id": "cat_beverages",
+      "name": "Beverages & Drinks",
+      "description": "Teas, coffees, juices, coolers, and traditional drinks."
+    },
+    {
+      "id": "cat_smoothies_shakes",
+      "name": "Smoothies & Shakes",
+      "description": "Blended fruit, yogurt, and plant-milk drinks."
+    },
+    {
+      "id": "cat_sauces_dips",
+      "name": "Sauces, Dips & Chutneys",
+      "description": "Condiments, salsas, pestos, dressings, and spreads."
+    },
+    {
+      "id": "cat_pickles_preserves",
+      "name": "Pickles & Preserves",
+      "description": "Jams, ferments, relishes, and shelf-stable condiments."
+    },
+    {
+      "id": "cat_spice_blends",
+      "name": "Spice Blends & Pastes",
+      "description": "Homemade masalas, rubs, seasoning mixes, and curry pastes."
+    },
+    {
+      "id": "cat_lunchbox_tiffin",
+      "name": "Lunchbox & Tiffin",
+      "description": "Portable meals ideal for work, school, and travel."
+    },
+    {
+      "id": "cat_kids_family",
+      "name": "Kids & Family",
+      "description": "Mild, approachable meals suited for all ages."
+    },
+    {
+      "id": "cat_festive_holiday",
+      "name": "Festive & Holiday",
+      "description": "Celebratory recipes for cultural festivals and gatherings."
+    },
+    {
+      "id": "cat_fermented_foods",
+      "name": "Fermented Foods",
+      "description": "Cultured batters, kimchi, miso, kefir, and probiotic foods."
+    },
+    {
+      "id": "cat_grilled_bbq",
+      "name": "Grill & Barbecue",
+      "description": "Charred, skewered, smoked, and outdoor-cooked dishes."
+    },
+    {
+      "id": "cat_bowls",
+      "name": "Bowls & One-Plate Meals",
+      "description": "Complete layered bowls with protein, grains, and toppings."
+    }
+  ]
+}
