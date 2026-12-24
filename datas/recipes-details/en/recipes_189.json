@@ -1,0 +1,198 @@
+{
+  "recipe_id": "rec_189",
+  "title": "Kaspressknödel - Cheese Dumplings",
+  "description": "Authentic International vegetarian dish made with Bread, Cheese, Eggs, Salt.",
+  "images": {
+    "banner": "images/rec_189_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_312",
+      "name": "Bread",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_487",
+      "name": "Cheese",
+      "quantity": 250.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name": "Eggs",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": null,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name": "Parsley",
+      "quantity": null,
+      "unit_id": "unit_pinch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_089",
+      "name": "Potatoes",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_003",
+      "name": "Flour",
+      "quantity": 100.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "Milk",
+      "quantity": 250.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "Onion",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "Butter",
+      "quantity": null,
+      "unit_id": "unit_for_frying",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Mix the cubed white",
+      "description": "Mix the cubed white bread with the milk, season with salt, and let the mixture rest for a while.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Now add the shredded",
+      "description": "Now add the shredded potatoes, the grated cheese, eggs, and parsley.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Melt the butter and",
+      "description": "Melt the butter and fry the cubed onions until golden brown in colour and put into the mixture.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the flour and",
+      "description": "Add the flour and gently knead the dough. Shape it into round dumplings, gently press them flat and fry them on both sides in butter until golden brown.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Serve in clear broth",
+      "description": "Serve in clear broth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://www.austria.info/en-gb/recipes/cheese-dumplings/",
+    "country": "Austria",
+    "external_id": "themealdb:53445",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

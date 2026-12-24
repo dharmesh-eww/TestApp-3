@@ -3956,6 +3956,1307 @@
       "total_minutes": 35,
       "servings": 4,
       "details_file": "recipes-details/en/recipes_150.json"
+    },
+    {
+      "id": "rec_151",
+      "slug": "antiguan-breakfast-chop-up-and-saltfish",
+      "title": "Antiguan Breakfast (Chop Up and ‘Saltfish’)",
+      "short_description": "Authentic International breakfast dish made with Egg Plants, Callaloo, Pumpkin, Garlic.",
+      "image": "images/rec_151_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_151.json"
+    },
+    {
+      "id": "rec_152",
+      "slug": "dutch-poffertjes-mini-pancakes",
+      "title": "Dutch poffertjes (mini pancakes)",
+      "short_description": "Authentic Netherlands breakfast dish made with Flour, Buckwheat Flour, Eggs, Butter.",
+      "image": "images/rec_152_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_dutch"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_152.json"
+    },
+    {
+      "id": "rec_153",
+      "slug": "english-breakfast",
+      "title": "English Breakfast",
+      "short_description": "Authentic British breakfast dish made with Sausages, Bacon, Mushrooms, Tomatoes.",
+      "image": "images/rec_153_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 24,
+      "total_minutes": 44,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_153.json"
+    },
+    {
+      "id": "rec_154",
+      "slug": "fruit-and-cream-cheese-breakfast-pastries",
+      "title": "Fruit and Cream Cheese Breakfast Pastries",
+      "short_description": "Authentic United States breakfast dish made with Cream Cheese, Sugar, Vanilla Extract, Flour.",
+      "image": "images/rec_154_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_summer",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_154.json"
+    },
+    {
+      "id": "rec_155",
+      "slug": "full-english-breakfast",
+      "title": "Full English Breakfast",
+      "short_description": "Authentic British breakfast dish made with Sausages, Bacon, Mushrooms, Tomatoes.",
+      "image": "images/rec_155_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_british"
+      ],
+      "tag_ids": [
+        "tag_under_45_min",
+        "tag_breakfast",
+        "tag_bbq",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 24,
+      "total_minutes": 44,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_155.json"
+    },
+    {
+      "id": "rec_156",
+      "slug": "oatmeal-pancakes",
+      "title": "Oatmeal pancakes",
+      "short_description": "Authentic Venezuela breakfast dish made with Egg, Milk, Sugar, Baking Powder.",
+      "image": "images/rec_156_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_venezuelan"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_156.json"
+    },
+    {
+      "id": "rec_157",
+      "slug": "salmon-eggs-eggs-benedict",
+      "title": "Salmon Eggs Eggs Benedict",
+      "short_description": "Authentic United States breakfast dish made with Eggs, White Wine Vinegar, English Muffins, Butter.",
+      "image": "images/rec_157_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_american"
+      ],
+      "tag_ids": [
+        "tag_pescatarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_brunch",
+        "tag_homemade"
+      ],
+      "food_type": "pescatarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_157.json"
+    },
+    {
+      "id": "rec_158",
+      "slug": "smoked-haddock-kedgeree",
+      "title": "Smoked Haddock Kedgeree",
+      "short_description": "Authentic India breakfast dish made with Butter, Onion, Cardamom, Turmeric.",
+      "image": "images/rec_158_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_indian"
+      ],
+      "tag_ids": [
+        "tag_indian",
+        "tag_breakfast",
+        "tag_brunch",
+        "tag_fish",
+        "tag_fusion",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 32,
+      "total_minutes": 52,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_158.json"
+    },
+    {
+      "id": "rec_159",
+      "slug": "torrijas",
+      "title": "Torrijas",
+      "short_description": "Authentic International breakfast dish made with Orange, Lemon, Whole Milk, Sugar.",
+      "image": "images/rec_159_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_159.json"
+    },
+    {
+      "id": "rec_160",
+      "slug": "torrijas-with-sherry",
+      "title": "Torrijas with sherry",
+      "short_description": "Authentic Spanish breakfast dish made with Egg, Double Cream, Milk, Golden Caster Sugar.",
+      "image": "images/rec_160_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 13,
+      "total_minutes": 23,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_160.json"
+    },
+    {
+      "id": "rec_161",
+      "slug": "yemeni-lahsa-elite-shakshuka",
+      "title": "Yemeni Lahsa (Elite Shakshuka)",
+      "short_description": "Authentic Saudi Arabian breakfast dish made with Egg, Onion, Tomato, Olive Oil.",
+      "image": "images/rec_161_banner.jpg",
+      "category_ids": [
+        "cat_breakfast"
+      ],
+      "cuisine_ids": [
+        "cui_saudi"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_breakfast",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_161.json"
+    },
+    {
+      "id": "rec_162",
+      "slug": "algerian-flafla-bell-pepper-salad",
+      "title": "Algerian Flafla (Bell Pepper Salad)",
+      "short_description": "Authentic Algerian vegetarian dish made with Green Pepper, Olive Oil, Red Onions, Garlic.",
+      "image": "images/rec_162_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_algerian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 60,
+      "total_minutes": 70,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_162.json"
+    },
+    {
+      "id": "rec_163",
+      "slug": "avocado-dip-with-new-potatoes",
+      "title": "Avocado dip with new potatoes",
+      "short_description": "Authentic Australian vegetarian dish made with Avocado, Natural Yoghurt, Lime, Lemon.",
+      "image": "images/rec_163_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_australian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 36,
+      "total_minutes": 46,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_163.json"
+    },
+    {
+      "id": "rec_164",
+      "slug": "black-beans-hotpot",
+      "title": "Black Beans Hotpot",
+      "short_description": "Authentic International vegetarian dish made with Black Beans, Onion, Green Pepper, Red Pepper.",
+      "image": "images/rec_164_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 55,
+      "total_minutes": 65,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_164.json"
+    },
+    {
+      "id": "rec_165",
+      "slug": "braised-stuffed-cabbage",
+      "title": "Braised stuffed cabbage",
+      "short_description": "Authentic Polish vegetarian dish made with Cabbage Leaves, Olive Oil, Onion, Rosemary.",
+      "image": "images/rec_165_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_polish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 66,
+      "total_minutes": 76,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_165.json"
+    },
+    {
+      "id": "rec_166",
+      "slug": "cabbage-soup-shchi",
+      "title": "Cabbage Soup (Shchi)",
+      "short_description": "Authentic Russian vegetarian dish made with Unsalted Butter, Onion, Cabbage, Carrots.",
+      "image": "images/rec_166_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_russian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_soup",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 33,
+      "total_minutes": 48,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_166.json"
+    },
+    {
+      "id": "rec_167",
+      "slug": "carrot-and-bean-fritters",
+      "title": "Carrot and Bean Fritters",
+      "short_description": "Authentic International vegetarian dish made with Carrots, Canned Beans, Garlic, Flour.",
+      "image": "images/rec_167_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_167.json"
+    },
+    {
+      "id": "rec_168",
+      "slug": "chickpea-fajitas",
+      "title": "Chickpea Fajitas",
+      "short_description": "Authentic Mexican vegetarian dish made with Chickpeas, Olive Oil, Paprika, Tomatoes.",
+      "image": "images/rec_168_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_mexican"
+      ],
+      "tag_ids": [
+        "tag_mexican",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_168.json"
+    },
+    {
+      "id": "rec_169",
+      "slug": "chinese-tomato-egg-stir-fry",
+      "title": "Chinese Tomato Egg Stir Fry",
+      "short_description": "Authentic Chinese vegetarian dish made with Plum Tomatoes, Vegetable Oil, Eggs, Sesame Seed Oil.",
+      "image": "images/rec_169_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_chinese"
+      ],
+      "tag_ids": [
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_169.json"
+    },
+    {
+      "id": "rec_170",
+      "slug": "chtitha-batata-algerian-potato-stew",
+      "title": "Chtitha Batata (Algerian Potato Stew)",
+      "short_description": "Authentic Algerian vegetarian dish made with Garlic, Red Chilli, Ground Cumin, Paprika.",
+      "image": "images/rec_170_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_algerian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_170.json"
+    },
+    {
+      "id": "rec_171",
+      "slug": "cottage-cheese-and-feta-stuffed-peppers",
+      "title": "Cottage Cheese And Feta Stuffed Peppers",
+      "short_description": "Authentic International vegetarian dish made with Red Pepper, Feta, Cottage Cheese, Chives.",
+      "image": "images/rec_171_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_171.json"
+    },
+    {
+      "id": "rec_172",
+      "slug": "creamy-corn-soup-recipe",
+      "title": "Creamy Corn Soup Recipe",
+      "short_description": "Authentic International vegetarian dish made with Corn On The Cob, Water, Chicken Stock Cube, Garlic.",
+      "image": "images/rec_172_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 15,
+      "cook_minutes": 19,
+      "total_minutes": 34,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_172.json"
+    },
+    {
+      "id": "rec_173",
+      "slug": "crispy-eggplant",
+      "title": "Crispy Eggplant",
+      "short_description": "Authentic Filipino vegetarian dish made with Egg Plants, Breadcrumbs, Sesame Seed, Eggs.",
+      "image": "images/rec_173_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_filipino"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 63,
+      "total_minutes": 78,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_173.json"
+    },
+    {
+      "id": "rec_174",
+      "slug": "easy-white-bean-soup",
+      "title": "Easy White Bean Soup",
+      "short_description": "Authentic International vegetarian dish made with Cannellini Beans, Onions, Vegetable Oil, Red Pepper.",
+      "image": "images/rec_174_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 180,
+      "total_minutes": 195,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_174.json"
+    },
+    {
+      "id": "rec_175",
+      "slug": "empanadas-fritas-de-queso",
+      "title": "Empanadas Fritas de Queso",
+      "short_description": "Authentic International vegetarian dish made with All purpose flour, Baking Powder, Salt, Lard.",
+      "image": "images/rec_175_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_175.json"
+    },
+    {
+      "id": "rec_176",
+      "slug": "ezme",
+      "title": "Ezme",
+      "short_description": "Authentic Turkish vegetarian dish made with Tomato, Romano Pepper, Green Chilli, Onion.",
+      "image": "images/rec_176_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_176.json"
+    },
+    {
+      "id": "rec_177",
+      "slug": "flamiche",
+      "title": "Flamiche",
+      "short_description": "Authentic France vegetarian dish made with Butter, Leek, Salt, Creme Fraiche.",
+      "image": "images/rec_177_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_french"
+      ],
+      "tag_ids": [
+        "tag_french",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 80,
+      "total_minutes": 90,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_177.json"
+    },
+    {
+      "id": "rec_178",
+      "slug": "ful-medames",
+      "title": "Ful Medames",
+      "short_description": "Authentic Egyptian vegetarian dish made with Broad Beans, Parsley, Olive Oil, Lemons.",
+      "image": "images/rec_178_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_egyptian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 150,
+      "total_minutes": 170,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_178.json"
+    },
+    {
+      "id": "rec_179",
+      "slug": "gallo-pinto",
+      "title": "Gallo pinto",
+      "short_description": "Authentic International vegetarian dish made with Black Beans, Rice, Onion, Pepper.",
+      "image": "images/rec_179_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 12,
+      "total_minutes": 22,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_179.json"
+    },
+    {
+      "id": "rec_180",
+      "slug": "gigantes-plaki",
+      "title": "Gigantes Plaki",
+      "short_description": "Authentic Greek vegetarian dish made with Butter Beans, Olive Oil, Onion, Garlic Clove.",
+      "image": "images/rec_180_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_greek"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 122,
+      "total_minutes": 137,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_180.json"
+    },
+    {
+      "id": "rec_181",
+      "slug": "griddled-aubergines-with-sesame-dressing",
+      "title": "Griddled aubergines with sesame dressing",
+      "short_description": "Authentic Turkish vegetarian dish made with Aubergine, Olive Oil, Greek Yogurt, Tahini Paste.",
+      "image": "images/rec_181_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_turkish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_181.json"
+    },
+    {
+      "id": "rec_182",
+      "slug": "grilled-corn-with-garlic-mayo-grated-cheese",
+      "title": "Grilled corn with garlic mayo & grated cheese",
+      "short_description": "Authentic International vegetarian dish made with Corn On The Cob, Garlic, Mayonnaise, Parmesan.",
+      "image": "images/rec_182_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_182.json"
+    },
+    {
+      "id": "rec_183",
+      "slug": "grilled-eggplant-with-coconut-milk",
+      "title": "Grilled eggplant with coconut milk",
+      "short_description": "Authentic Filipino vegetarian dish made with Egg Plants, Coconut Milk, Lemon Juice, Salt.",
+      "image": "images/rec_183_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_filipino"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_183.json"
+    },
+    {
+      "id": "rec_184",
+      "slug": "hodge-podge",
+      "title": "Hodge Podge",
+      "short_description": "Authentic Canadian vegetarian dish made with New Potatoes, Carrots, Green Beans, Peas.",
+      "image": "images/rec_184_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_canadian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_20_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 20,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_184.json"
+    },
+    {
+      "id": "rec_185",
+      "slug": "jamaican-instant-pot-rice-and-beans",
+      "title": "Jamaican Instant Pot Rice and Beans",
+      "short_description": "Authentic Jamaican vegetarian dish made with Olive Oil, Onion, Garlic, Spring Onions.",
+      "image": "images/rec_185_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_jamaican"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 60,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_185.json"
+    },
+    {
+      "id": "rec_186",
+      "slug": "jamaican-rice-and-peas",
+      "title": "Jamaican Rice and Peas",
+      "short_description": "Authentic Jamaican vegetarian dish made with Rice, Coconut Milk, Kidney Beans, Water.",
+      "image": "images/rec_186_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_jamaican"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "easy",
+      "prep_minutes": 10,
+      "cook_minutes": 18,
+      "total_minutes": 28,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_186.json"
+    },
+    {
+      "id": "rec_187",
+      "slug": "kadu-borani",
+      "title": "Kadu Borani",
+      "short_description": "Authentic International vegetarian dish made with Squash, Onion, Green Chilli, Oil.",
+      "image": "images/rec_187_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_187.json"
+    },
+    {
+      "id": "rec_188",
+      "slug": "kafteji",
+      "title": "Kafteji",
+      "short_description": "Authentic Tunisian vegetarian dish made with Potatoes, Olive Oil, Green Pepper, Onions.",
+      "image": "images/rec_188_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_tunisian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_188.json"
+    },
+    {
+      "id": "rec_189",
+      "slug": "kaspresskn-del-cheese-dumplings",
+      "title": "Kaspressknödel - Cheese Dumplings",
+      "short_description": "Authentic International vegetarian dish made with Bread, Cheese, Eggs, Salt.",
+      "image": "images/rec_189_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_189.json"
+    },
+    {
+      "id": "rec_190",
+      "slug": "koshari",
+      "title": "Koshari",
+      "short_description": "Authentic Egyptian vegetarian dish made with Brown Lentils, Rice, Coriander, Macaroni.",
+      "image": "images/rec_190_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_egyptian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 33,
+      "total_minutes": 48,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_190.json"
+    },
+    {
+      "id": "rec_191",
+      "slug": "lakror-me-kungull-summer-squash-pie",
+      "title": "Lakror me Kungull Summer Squash Pie",
+      "short_description": "Authentic International vegetarian dish made with Squash, Eggs, Flour, Baking Powder.",
+      "image": "images/rec_191_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 40,
+      "total_minutes": 55,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_191.json"
+    },
+    {
+      "id": "rec_192",
+      "slug": "molasses-baked-beans",
+      "title": "Molasses Baked Beans",
+      "short_description": "Authentic Canadian vegetarian dish made with Dried White Navy Beans, Bacon, Onion, Molasses.",
+      "image": "images/rec_192_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_canadian"
+      ],
+      "tag_ids": [
+        "tag_homemade"
+      ],
+      "food_type": "non_vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 15,
+      "cook_minutes": 180,
+      "total_minutes": 195,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_192.json"
+    },
+    {
+      "id": "rec_193",
+      "slug": "moroccan-carrot-soup",
+      "title": "Moroccan Carrot Soup",
+      "short_description": "Authentic Moroccan vegetarian dish made with Carrots, Onion, Garlic Clove, Cumin.",
+      "image": "images/rec_193_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_moroccan"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_30_min",
+        "tag_soup",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_193.json"
+    },
+    {
+      "id": "rec_194",
+      "slug": "nordic-sm-rrebr-d-with-asparagus-and-horseradish-cream",
+      "title": "Nordic smørrebrød with asparagus and horseradish cream",
+      "short_description": "Authentic Norway vegetarian dish made with Creme Fraiche, Horseradish, Lemon Juice, Salt.",
+      "image": "images/rec_194_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_norwegian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_194.json"
+    },
+    {
+      "id": "rec_195",
+      "slug": "pa-amb-tomaquet-bread-with-tomato",
+      "title": "Pa Amb Tomaquet (Bread with Tomato)",
+      "short_description": "Authentic International vegetarian dish made with Bread, Garlic, Tomato, Extra Virgin Olive Oil.",
+      "image": "images/rec_195_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_195.json"
+    },
+    {
+      "id": "rec_196",
+      "slug": "patatas-bravas",
+      "title": "Patatas bravas",
+      "short_description": "Authentic Spanish vegetarian dish made with Olive Oil, Onion, Garlic, Tinned Tomatos.",
+      "image": "images/rec_196_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_spanish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 10,
+      "cook_minutes": 180,
+      "total_minutes": 190,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_196.json"
+    },
+    {
+      "id": "rec_197",
+      "slug": "pomegranate-salad",
+      "title": "Pomegranate salad",
+      "short_description": "Authentic Polish vegetarian dish made with Olive Oil, Lemon Juice, Honey, Thyme.",
+      "image": "images/rec_197_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_polish"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_197.json"
+    },
+    {
+      "id": "rec_198",
+      "slug": "potato-salad-olivier-salad",
+      "title": "Potato Salad (Olivier Salad)",
+      "short_description": "Authentic Russian vegetarian dish made with Potatoes, Carrots, Salt, White Wine Vinegar.",
+      "image": "images/rec_198_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_russian"
+      ],
+      "tag_ids": [
+        "tag_vegetarian",
+        "tag_salad",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "hard",
+      "prep_minutes": 20,
+      "cook_minutes": 75,
+      "total_minutes": 95,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_198.json"
+    },
+    {
+      "id": "rec_199",
+      "slug": "ribollita",
+      "title": "Ribollita",
+      "short_description": "Authentic Italian vegetarian dish made with Olive Oil, Onion, Carrots, Celery.",
+      "image": "images/rec_199_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_italian"
+      ],
+      "tag_ids": [
+        "tag_italian",
+        "tag_vegetarian",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 45,
+      "total_minutes": 55,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_199.json"
+    },
+    {
+      "id": "rec_200",
+      "slug": "rice-and-beans",
+      "title": "Rice and Beans",
+      "short_description": "Authentic International vegetarian dish made with Kidney Beans, Coconut Milk, Onion, Scotch Bonnet.",
+      "image": "images/rec_200_banner.jpg",
+      "category_ids": [
+        "cat_main_course",
+        "cat_lunch"
+      ],
+      "cuisine_ids": [
+        "cui_global"
+      ],
+      "tag_ids": [
+        "tag_global",
+        "tag_vegetarian",
+        "tag_under_45_min",
+        "tag_homemade"
+      ],
+      "food_type": "vegetarian",
+      "difficulty": "medium",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "servings": 4,
+      "details_file": "recipes-details/en/recipes_200.json"
     }
   ]
 }
