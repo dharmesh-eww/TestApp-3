@@ -1,0 +1,178 @@
+{
+  "recipe_id": "rec_127",
+  "title": "Jamaican Cornmeal Porridge",
+  "description": "Authentic Jamaican breakfast dish made with Water, Coconut Milk, Fine Yellow Cornmeal, Vanilla Extract.",
+  "images": {
+    "banner": "images/rec_127_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=NACm9tDACRc",
+    "thumbnail": "https://img.youtube.com/vi/NACm9tDACRc/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_075",
+      "name": "Water",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_146",
+      "name": "Coconut Milk",
+      "quantity": 380.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_406",
+      "name": "Fine Yellow Cornmeal",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "Vanilla Extract",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "Ground Cinnamon",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_304",
+      "name": "Ground Nutmeg",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_407",
+      "name": "Ground Allspice",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_408",
+      "name": "Sweetened Condensed Milk",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Add 2 ½ cups",
+      "description": "Add 2 ½ cups water, 1 can coconut milk to a 4 QT heavy bottomed pot. Bring to a boil over medium-high heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Meanwhile, add 1 cup",
+      "description": "Meanwhile, add 1 cup cornmeal and 1 ½ cup water to a large mixing cup and whisk until smooth.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Once the pot begins",
+      "description": "Once the pot begins to boil, whisk in cornmeal mixture and continue to whisk for about 1 minute, ensuring there are no lumps. Reduce heat to low and cover with a tight fitting lid.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Cook over low heat",
+      "description": "Cook over low heat for 15-20 minutes, stirring occasionally. When there is about 5 minutes left, stir in vanilla extract, cinnamon, nutmeg, and all-spice. Remove from heat and sweeten with condensed milk.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Serve and enjoy",
+      "description": "Serve and enjoy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Jamaican dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://www.myforkinglife.com/jamaican-cornmeal-porridge/#recipe",
+    "country": "Jamaica",
+    "external_id": "themealdb:53363",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

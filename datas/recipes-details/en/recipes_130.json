@@ -1,0 +1,288 @@
+{
+  "recipe_id": "rec_130",
+  "title": "Recheado Masala Fish",
+  "description": "Authentic India seafood dish made with Mackerel, Red Chilli, Ginger, Garlic.",
+  "images": {
+    "banner": "images/rec_130_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=FXtCris37nE",
+    "thumbnail": "https://img.youtube.com/vi/FXtCris37nE/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_413",
+      "name": "Mackerel",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_083",
+      "name": "Red Chilli",
+      "quantity": 18.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "dried",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_052",
+      "name": "Ginger",
+      "quantity": 1.0,
+      "unit_id": "unit_inch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "Garlic",
+      "quantity": 8.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name": "Pepper",
+      "quantity": 1.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "Cumin",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_157",
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_032",
+      "name": "Cinnamon stick",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_031",
+      "name": "Cloves",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_229",
+      "name": "Cardamom",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "Sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_414",
+      "name": "Tamarind ball",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "marble sized",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_337",
+      "name": "Vinegar",
+      "quantity": 2.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "Oil",
+      "quantity": null,
+      "unit_id": "unit_for_frying",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Soak all the spices",
+      "description": "Soak all the spices, ginger, garlic, tamarind pulp and kashmiri chilies except oil in vinegar.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add sugar and salt",
+      "description": "Add sugar and salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Also add turmeric powder",
+      "description": "Also add turmeric powder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Combine all nicely and",
+      "description": "Combine all nicely and marinate for 35-40 mins.",
+      "duration_seconds": 2100,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Grind the mixture until",
+      "description": "Grind the mixture until soft and smooth. Add more vinegar if required but ensure the paste has to be thick so add vinegar accordingly. If the masala paste is thin then it would not stick to the fish.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Rinse the fish slit",
+      "description": "Rinse the fish slit from the center and give some incision from the top. You could see the fish below for clarity.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Now stuff the paste",
+      "description": "Now stuff the paste into the center and into the incision. Coat the entire fish with this paste. Marinate the fish for 30 mins.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Place oil in a",
+      "description": "Place oil in a shallow pan, once oil is quite hot shallow fry the stuffed mackerels.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Fry until golden brown",
+      "description": "Fry until golden brown from both sides",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Serve the recheado mackerels",
+      "description": "Serve the recheado mackerels hot with salad, lime wedges, rice and curry.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Ensure the masala paste",
+      "description": "Ensure the masala paste is thick else the result won't be good.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "If you aren't able",
+      "description": "If you aren't able to find kashmiri chilies then use bedgi chilies or kashmiri red chili powder.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 2,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "http://www.flavorsofmumbai.com/fish-recheado-masala-recipe/",
+    "country": "India",
+    "external_id": "themealdb:52809",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

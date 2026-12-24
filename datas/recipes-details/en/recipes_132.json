@@ -1,0 +1,225 @@
+{
+  "recipe_id": "rec_132",
+  "title": "Tendir Choreyi (Tandoori Bread)",
+  "description": "Authentic International side dish made with Yeast, Warm Water, Salt, Flour.",
+  "images": {
+    "banner": "images/rec_132_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_199",
+      "name": "Yeast",
+      "quantity": 2.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_415",
+      "name": "Warm Water",
+      "quantity": 1.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_003",
+      "name": "Flour",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_190",
+      "name": "Egg Yolks",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "For brushing",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_416",
+      "name": "Poppy Seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "First a quick note",
+      "description": "First a quick note about tandoori bread (or tandoori anything, really). The name comes from the clay oven, or \"tandoor\" that it is traditionally cooked in, and you will never be able to duplicate the flavor of any tandoori recipe without one of those ovens, no matter how hard you try. Now, a tandoor oven is actually a part of my dream kitchen (I love naan bread and tandoori chicken) but I don't have one in my current kitchen, so this bread just goes in a plain oven, which makes it not very authentic. However, this is how an Azerbaijani stranded in the US would make a tandoori bread, so I guess I don't feel too bad about including it in my meal.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "The ingredients for this",
+      "description": "The ingredients for this bread are roughly similar to the ingredients for a basic french bread, but the shape is different and it is topped with poppy seeds which actually makes it quite beautiful in appearance. In fact this bread is quite possibly the most beautiful thing I've ever baked (my cakes certainly don't fall into that category).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "So as always i",
+      "description": "So as always I used my bread machine, but this time I didn't proof the yeast first. I just put it in the little yeast dispenser at the top of my machine, then added the water, flour and salt to the bucket. I put it on the dough cycle and then went and picked my kids up from school.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "This bread uses very",
+      "description": "This bread uses very basic ingredients, including bread flour and salt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "If you want to",
+      "description": "If you want to do it the old-fashioned way:",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Mix the yeast with",
+      "description": "Mix the yeast with the water and let stand for a few minutes. Then sift the flour with the salt into a large bowl. Gradually add the water and yeast and mix with your hand until the dough forms a ball.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Turn out onto a",
+      "description": "Turn out onto a lightly floured surface. Knead the dough for 8 to 10 minutes, or until it is smooth. Put it in a large bowl and cover, then let it rise in a warm spot until doubled (this typically takes 1 to 1 1/2 hours).",
+      "duration_seconds": 7200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "The dough after it",
+      "description": "The dough after it has risen.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Punch down and turn",
+      "description": "Punch down and turn out onto a lightly floured surface. Stretch the dough until it is an oblong shape, then with a rolling pin roll it until it is about 1/2 inch thick. Transfer to a greased or non-stick baking sheet and let stand for another 15 minutes.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "After stretching and rolling",
+      "description": "After stretching and rolling, your dough should be roughly this shape.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Cut crosshatches in the",
+      "description": "Cut crosshatches in the top of the dough, about four in either direction. Brush with the beaten egg yolk (I mixed mine with a little bit of water to make it easier to work with) and sprinkle with poppy seeds.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Crosshatches, egg wash and",
+      "description": "Crosshatches, egg wash and poppy seeds give this bread its distinctive look.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this International dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 0,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://travelbystove.blogspot.com/2012/01/recipes-from-azerbaijani.html",
+    "country": "Azerbaijan",
+    "external_id": "themealdb:53448",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
