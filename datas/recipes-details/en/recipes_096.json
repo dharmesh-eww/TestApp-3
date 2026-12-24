@@ -1,0 +1,226 @@
+{
+  "recipe_id": "rec_096",
+  "title": "Eggplant Adobo",
+  "description": "Authentic Filipino vegetarian dish made with Egg Plants, Sugar, Salt, Pepper.",
+  "images": {
+    "banner": "images/rec_096_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=pKXACYjwMns",
+    "thumbnail": "https://img.youtube.com/vi/pKXACYjwMns/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_347",
+      "name": "Egg Plants",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "Sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "Salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name": "Pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "Garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "Olive Oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_059",
+      "name": "Ground Pork",
+      "quantity": 4.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_063",
+      "name": "Rice Vinegar",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "Soy Sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_174",
+      "name": "Bay Leaf",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Slice 1 lb. small",
+      "description": "Slice 1 lb. small Japanese or Italian eggplant (about 3) into quarters lengthwise, then cut crosswise into 2\"-wide pieces. Place in a medium bowl. Add 1 Tbsp. sugar, 1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt, and ½ tsp. freshly ground black pepper. Toss to evenly coat eggplant and let sit at room temperature at least 20 minutes and up to 2 hours.",
+      "duration_seconds": 7200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Peel and thinly slice",
+      "description": "Peel and thinly slice 8 garlic cloves. Add 3 Tbsp. vegetable oil and half of garlic to a medium Dutch oven or other heavy pot. Cook over medium-high heat, stirring constantly with a wooden spoon, until light golden and crisp, about 5 minutes. Using a slotted spoon, transfer garlic chips to a plate; season lightly with salt.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place 4 oz. ground",
+      "description": "Place 4 oz. ground pork in same pot and break up into small pieces with wooden spoon. Season with ¼ tsp. Diamond Crystal or Morton kosher salt and cook, undisturbed, until deeply browned underneath, about 5 minutes. Using a slotted spoon, transfer to another plate, leaving fat behind in the pot.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Place eggplant on a",
+      "description": "Place eggplant on a clean kitchen towel and blot away any moisture the salt has drawn out.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Working in batches and",
+      "description": "Working in batches and adding more oil if needed, cook eggplant in the same pot until lightly browned, about 3 minutes per side. Transfer to a plate with pork.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Pour 1½ cups of",
+      "description": "Pour 1½ cups of water into the pot and scrape up browned bits from the bottom with a wooden spoon. Add remaining garlic, 3 Tbsp. coconut vinegar or unseasoned rice vinegar, 2 Tbsp. soy sauce, 2 bay leaves, 1 tsp. freshly ground black pepper, and remaining 1 Tbsp. sugar. Bring to a simmer, then return pork and eggplant to pot. Reduce heat to medium-low, partially cover, and simmer until eggplant is tender and silky and sauce is reduced by half, 20–25 minutes. Taste and season with more salt and pepper and add a little more sugar if needed.",
+      "duration_seconds": 1500,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Top with garlic chips",
+      "description": "Top with garlic chips and serve with cooked white rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Filipino dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "https://salu-salo.com/eggplant-adobo/",
+    "country": "Philippines",
+    "external_id": "themealdb:53073",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

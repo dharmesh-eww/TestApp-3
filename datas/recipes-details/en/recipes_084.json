@@ -1,0 +1,300 @@
+{
+  "recipe_id": "rec_084",
+  "title": "Crock Pot Chicken Baked Tacos",
+  "description": "Authentic Mexican chicken dish made with Chicken Breasts, Vinaigrette Dressing, Cumin, Smoked Paprika.",
+  "images": {
+    "banner": "images/rec_084_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=oqL0mLDBzS4",
+    "thumbnail": "https://img.youtube.com/vi/oqL0mLDBzS4/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_244",
+      "name": "Chicken Breasts",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_320",
+      "name": "Vinaigrette Dressing",
+      "quantity": 1.0,
+      "unit_id": "unit_bottle",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_029",
+      "name": "Cumin",
+      "quantity": 1.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_321",
+      "name": "Smoked Paprika",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "Garlic",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_322",
+      "name": "Refried Beans",
+      "quantity": 1.0,
+      "unit_id": "unit_can",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_323",
+      "name": "Hard Taco Shells",
+      "quantity": 12.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_324",
+      "name": "Shredded Mexican Cheese",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_325",
+      "name": "Grape Tomatoes",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "Halved",
+      "preparation": "Halved"
+    },
+    {
+      "ingredient_id": "ing_326",
+      "name": "Jalapeno",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "Sliced and Seeded",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_046",
+      "name": "Avocado",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "Peeled and Sliced",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_327",
+      "name": "Green Salsa",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_050",
+      "name": "Sour Cream",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name": "Milk",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Put the uncooked chicken",
+      "description": "Put the uncooked chicken breasts in the crock pot. Pour the full bottle of salad dressing over the chicken. Sprinkle the rest of the ingredients over the top and mix them in a bit with a spoon.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Cover your crock pot",
+      "description": "Cover your crock pot with the lid and cook on high for 4 hours.",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Remove all the chicken",
+      "description": "Remove all the chicken breasts from the crock pot and let cool.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Shred the chicken breasts",
+      "description": "Shred the chicken breasts and move to a glass bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Pour most of the",
+      "description": "Pour most of the liquid over the shredded chicken.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "FOR THE TACOS",
+      "description": "FOR THE TACOS:",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Make the guacamole sauce",
+      "description": "Make the guacamole sauce by mixing the avocado and green salsa together. Pour the guacamole mixture through a strainer until smooth and transfer to a squeeze bottle. Cut the tip off the lid of the squeeze bottle to make the opening more wide if needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Make the sour cream",
+      "description": "Make the sour cream sauce by mixing the sour cream and milk together until you get a more liquid sour cream sauce. Transfer to a squeeze bottle.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "In a 9x 13",
+      "description": "In a 9x 13 glass baking dish, fill all 12+ tacos with a layer of refried beans, cooked chicken and shredded cheese.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Bake at 450 for",
+      "description": "Bake at 450 for 10-15 minutes just until the cheese is melted and bubbling.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Out of the oven",
+      "description": "Out of the oven top all the tacos with the sliced grape tomaotes, jalapeno and cilantro.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Finish with a drizzle",
+      "description": "Finish with a drizzle of guacamole and sour cream.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Mexican dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "http://www.nobiggie.net/crock-pot-chicken-baked-tacos/",
+    "country": "Mexico",
+    "external_id": "themealdb:52830",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

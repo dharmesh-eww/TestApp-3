@@ -1,0 +1,223 @@
+{
+  "recipe_id": "rec_088",
+  "title": "Salmon Prawn Risotto",
+  "description": "Authentic Italian seafood dish made with butter, onion, rice, white wine.",
+  "images": {
+    "banner": "images/rec_088_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=V2PMvBv52IE",
+    "thumbnail": "https://img.youtube.com/vi/V2PMvBv52IE/hqdefault.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 50.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "/2oz",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "finely chopped",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_132",
+      "name": "rice",
+      "quantity": 150.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_020",
+      "name": "white wine",
+      "quantity": 125.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_299",
+      "name": "vegetable stock",
+      "quantity": 1.0,
+      "unit_id": "unit_l",
+      "is_optional": false,
+      "notes": "hot",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_051",
+      "name": "lemon",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "The juice and zest of one",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_340",
+      "name": "King Prawns",
+      "quantity": 240.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "large",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_057",
+      "name": "salmon",
+      "quantity": 150.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_341",
+      "name": "asparagus",
+      "quantity": 100.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "tips blanched briefly in boiling water",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "ground",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_252",
+      "name": "Parmesan",
+      "quantity": 50.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "shavings",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Melt the butter in",
+      "description": "Melt the butter in a thick-based pan and gently cook the onion without colour until it is soft.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Add the rice and",
+      "description": "Add the rice and stir to coat all the grains in the butter",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the wine and",
+      "description": "Add the wine and cook gently stirring until it is absorbed",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Gradually add the hot",
+      "description": "Gradually add the hot stock, stirring until each addition is absorbed. Keep stirring until the rice is tender",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Season with the lemon",
+      "description": "Season with the lemon juice and zest, and pepper to taste. (there will probably be sufficient saltiness from the salmon to not need to add salt) Stir gently to heat through",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Serve scattered with the",
+      "description": "Serve scattered with the Parmesan and seasonal vegetables.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Grill the salmon and",
+      "description": "Grill the salmon and gently place onto the risotto with the prawns and asparagus",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_fish",
+      "allergen_shellfish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, fish, shellfish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Italian dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 2,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until steaming hot throughout."
+  },
+  "metadata": {
+    "author": "Gather",
+    "source": "http://www.rangemaster.co.uk/rangemaster-owners/recipes-ideas-inspiration/recipes/mains/prawn-and-hot-smoked-salmon-risotto-with-asparagus",
+    "country": "Italy",
+    "external_id": "themealdb:52823",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
