@@ -1,0 +1,258 @@
+{
+  "recipe_id": "rec_474",
+  "title": "Spaghetti Squash Pasta with Basil Pesto",
+  "description": "A simple, 9-ingredient spaghetti squash pasta with sun-dried tomato and basil pesto! A light, plant-based meal that's perfect for fall and winter.",
+  "images": {
+    "banner": "images/rec_474_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3325",
+      "name": "spaghetti squash",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3326",
+      "name": "raw cashews",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3327",
+      "name": "toasted pine nuts )",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_949",
+      "name": "nutritional yeast",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt )",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_920",
+      "name": "fresh basil )",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic )",
+      "quantity": 3.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_596",
+      "name": "sun-dried tomatoes )",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_095",
+      "name": "extra virgin olive oil",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3327",
+      "name": "Toasted pine nuts",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_3328",
+      "name": "Vegan parmesan cheese",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_019",
+      "name": "Red pepper flakes",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3329",
+      "name": "Garlic bread",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 400",
+      "description": "Preheat oven to 400 degrees F (204 C) and line a large baking sheet (or more if increasing batch size) with foil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Carefully halve spaghetti squash",
+      "description": "Carefully halve spaghetti squash lengthwise using a sharp knife. I find the best way is to pierce the skin with the very tip of the knife and push it all the way through to the other side. Rock the knife back and forth to cut one half all the way through, then repeat on the other side. Use an ice cream scoop (or sharp spoon) to scrape out the seeds and most of the stringy parts.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Brush the interior with",
+      "description": "Brush the interior with oil and sprinkle with a little salt. Place cut-side down on baking sheet. Roast for 45 minutes, or until a knife easily pierces the skin and flesh. Remove from oven and set aside.",
+      "duration_seconds": 2700,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In the meantime, add",
+      "description": "In the meantime, add cashews, pine nuts, nutritional yeast, and sea salt to a blender or food processor and pulse until a fine meal.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add basil, garlic, sun-dried",
+      "description": "Add basil, garlic, sun-dried tomatoes, and olive oil and puree into a fine paste. If it has trouble mixing, add a bit more oil or hot water (2-3 Tbsp // amount as original recipe is written // adjust if altering batch size) to help encourage it along. It doesn’t need to be finely pureed, just well-mixed. A bit of texture is a good thing in this dish. Taste and adjust seasonings as needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Use a fork to",
+      "description": "Use a fork to scoop out spaghetti squash into fine strings and divide between serving plates. Top with desired amount of pesto and lightly toss.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Serve with additional toppings",
+      "description": "Serve with additional toppings as desired (listed above). I prefer red pepper flakes and vegan parmesan cheese.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Store leftovers covered in",
+      "description": "Store leftovers covered in the refrigerator for 2-3 days, though best when fresh. Pasta can be enjoyed hot, chilled, or at room temperature.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 352.0,
+    "protein": 8.3,
+    "carbohydrates": 33.3,
+    "fat": 23.6,
+    "saturated_fat": 3.6,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 229.0,
+    "fiber": 8.3,
+    "sugar": 12.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/spaghetti-squash-pasta-with-basil-pesto/",
+    "country": "Global",
+    "external_id": "minimalistbaker:spaghetti-squash-pasta-with-basil-pesto",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

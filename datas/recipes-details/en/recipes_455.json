@@ -1,0 +1,186 @@
+{
+  "recipe_id": "rec_455",
+  "title": "Grilled Sausages, Peppers and Potatoes",
+  "description": "The most amazing grilled sausage platter for your next potluck or BBQ! This is easy to prepare and so impressive!",
+  "images": {
+    "banner": "images/rec_455_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_950",
+      "name": "baby potatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2650",
+      "name": "andouille sausage",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2651",
+      "name": "chicken & apple sausage",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2652",
+      "name": "bratwurst sausage",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2653",
+      "name": "linguica sausage",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2654",
+      "name": "kielbasa sausage",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2655",
+      "name": "mini bell peppers",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1105",
+      "name": "Kosher salt and freshly ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat grill to medium",
+      "description": "Preheat grill to medium high heat.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "In a large pot",
+      "description": "In a large pot of boiling salted water, cook potatoes until just tender and parboiled, about 3-5 minutes; drain well.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Brush potatoes, sausages, and",
+      "description": "Brush potatoes, sausages, and bell peppers with olive oil; season with salt and pepper, to taste.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add to grill, and",
+      "description": "Add to grill, and cook, turning occasionally, until completely cooked through, 4-5 minutes for the potatoes, 8-12 minutes for the sausages, and 7-10 minutes for the bell peppers.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Serve immediately",
+      "description": "Serve immediately.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Chungah",
+    "platform": "damndelicious",
+    "source": "https://damndelicious.net/2018/09/05/grilled-sausages-peppers-and-potatoes/",
+    "country": "United States",
+    "external_id": "damndelicious:grilled-sausages-peppers-and-potatoes",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

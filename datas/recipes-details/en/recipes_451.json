@@ -1,0 +1,314 @@
+{
+  "recipe_id": "rec_451",
+  "title": "Orange Cauliflower Bowls",
+  "description": "Everyone's favorite orange chicken made with cauliflower instead! But you won't miss the chicken at all with this heavenly sauce!",
+  "images": {
+    "banner": "images/rec_451_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_227",
+      "name": "basmati rice",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 3.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 1.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_154",
+      "name": "baking powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "kosher salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_153",
+      "name": "egg",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Beaten"
+    },
+    {
+      "ingredient_id": "ing_2556",
+      "name": "lager or pilsner beer",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2557",
+      "name": "head cauliflower",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_899",
+      "name": "toasted sesame seeds",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_073",
+      "name": "chicken stock",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2558",
+      "name": "freshly squeezed orange juice",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_730",
+      "name": "rice wine vinegar",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2559",
+      "name": "reduced sodium soy sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_1192",
+      "name": "orange zest",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1586",
+      "name": "Sriracha",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_216",
+      "name": "ground ginger",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a large saucepan",
+      "description": "In a large saucepan of 2 cups water, cook rice according to package instructions; set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat vegetable oil in",
+      "description": "Heat vegetable oil in a large stockpot or Dutch oven over medium high heat until temperature reaches 375 degrees F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a medium bowl",
+      "description": "In a medium bowl, whisk together cornstarch, baking powder, salt, egg and beer.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Working in batches, dip",
+      "description": "Working in batches, dip cauliflower into cornstarch mixture, allowing excess to drip off.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add cauliflower to the",
+      "description": "Add cauliflower to the Dutch oven, 5 or 6 at a time, and cook until evenly golden and crispy, about 3-4 minutes. Transfer to a paper towel-lined plate.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "In a large saucepan",
+      "description": "In a large saucepan over medium low heat, combine chicken stock, orange juice, sugar, vinegar, soy sauce, garlic, orange zest, Sriracha, ginger and cornstarch. Bring to a boil; reduce heat and simmer, stirring constantly, until slightly thickened, about 2-3 minutes. Stir in cauliflower.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Serve immediately with rice",
+      "description": "Serve immediately with rice, garnished with green onions and sesame seeds, if desired.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain eggs, wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Chungah",
+    "platform": "damndelicious",
+    "source": "https://damndelicious.net/2019/03/04/orange-cauliflower-bowls/",
+    "country": "United States",
+    "external_id": "damndelicious:orange-cauliflower-bowls",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

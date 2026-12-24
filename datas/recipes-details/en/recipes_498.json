@@ -1,0 +1,207 @@
+{
+  "recipe_id": "rec_498",
+  "title": "Roasted Tomatillo Salsa",
+  "description": "Roasted Tomatillo Salsa - following is everything you need to know to make a delectable tomatillo salsa.",
+  "images": {
+    "banner": "images/rec_498_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3803",
+      "name": "tomatillos",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_868",
+      "name": "yellow or white onion",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Quartered"
+    },
+    {
+      "ingredient_id": "ing_923",
+      "name": "jalapeno pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3804",
+      "name": "A few spritzes of extra virgin olive oil",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_373",
+      "name": "kosher salt",
+      "quantity": 0.75,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_771",
+      "name": "freshly ground black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Freshly ground"
+    },
+    {
+      "ingredient_id": "ing_3805",
+      "name": "c. chopped cilantro",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_3806",
+      "name": "Juice of 1 lime",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3807",
+      "name": "1/3 c. chopped green onions",
+      "quantity": 0.25,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 500 degrees. Line a baking sheet with aluminum foil and set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "After husking the tomatillos",
+      "description": "After husking the tomatillos, rinse them well in cool water (they can be sticky). Cut the stems and hard portions (if any) off the tomatillos and cut any very large ones in half.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Combine the tomatillos, unpeeled",
+      "description": "Combine the tomatillos, unpeeled garlic, onion, and the jalapeno on the lined baking sheet. Spritz with extra virgin olive oil until lightly coated and toss the ingredients with your hands to make sure they are all well-coated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Place the baking sheet",
+      "description": "Place the baking sheet in the preheated oven and bake for 15 minutes. If the vegetables have not charred, turn the broiler on to high and cook for 3-5 more minutes or until the skins of the peppers and tomatillos begin to turn black. Remove from the oven and allow to cool.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "When the vegetables have",
+      "description": "When the vegetables have cooled, carefully squeeze the skin of the roasted garlic, releasing the soft, roasted garlic clove, into the jar of a blender or workbowl of a food processor. Add the remaining roasted vegetables and then add the salt, pepper, and lime juice. Process until the desired consistency is reached and then transfer to a serving dish. Stir in the chopped cilantro and green onions and serve with chips",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "twopeasandtheirpod",
+    "platform": "twopeasandtheirpod",
+    "source": "https://www.twopeasandtheirpod.com/roasted-tomatillo-salsa/",
+    "country": "United States",
+    "external_id": "twopeasandtheirpod:roasted-tomatillo-salsa",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

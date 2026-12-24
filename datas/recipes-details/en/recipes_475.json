@@ -1,0 +1,267 @@
+{
+  "recipe_id": "rec_475",
+  "title": "Amazing Vegan Mac and Cheese",
+  "description": "This vegan mac and cheese recipe is incredibly creamy and remarkably cheese-like! You won't believe how delicious dairy-free mac and cheese can be. Recipe yields 2 large or 4 modest servings.",
+  "images": {
+    "banner": "images/rec_475_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://content.jwplatform.com/videos/tWeCB29V.mp4",
+    "thumbnail": "https://content.jwplatform.com/thumbs/tWeCB29V-720.jpg",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3330",
+      "name": "whole-grain macaroni elbows",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2884",
+      "name": "head of broccoli",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": true,
+      "notes": "florets cut into small bites , optional*",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3331",
+      "name": "½ tablespoons avocado oil or extra-virgin olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "chopped",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_3332",
+      "name": "peeled and grated russet potato",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "preferably organic",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "pressed or minced",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "garlic powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1112",
+      "name": "onion powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3333",
+      "name": "dry mustard powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1236",
+      "name": "fine sea salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "more to taste",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3334",
+      "name": "Small pinch of red pepper flakes",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3326",
+      "name": "raw cashews**",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "more as necessary",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_949",
+      "name": "nutritional yeast",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3335",
+      "name": "apple cider vinegar or distilled white vinegar",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "to taste",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Bring a large pot",
+      "description": "Bring a large pot of salted water to boil for the pasta. Cook according to package directions. If using broccoli, stir it into the pot when just 2 to 3 more minutes remain. Drain, and transfer the contents to a large serving bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Meanwhile, in a medium-to-large",
+      "description": "Meanwhile, in a medium-to-large saucepan, warm the oil over medium heat. Add the onion and a pinch of salt and cook, stirring often, until the onion is tender and turning translucent, about 5 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the grated potato",
+      "description": "Add the grated potato, garlic, garlic powder, onion powder, mustard powder, salt and red pepper flakes. Stir to combine, and cook, stirring constantly, for about 1 minute to enhance their flavors.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the cashews and",
+      "description": "Add the cashews and water, and stir to combine. Let the mixture come to a simmer. Continue simmering, stirring frequently and reducing heat as necessary to avoid a rapid boil, until the potatoes are completely tender and cooked through, about 5 to 8 minutes.",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Carefully pour the mixture",
+      "description": "Carefully pour the mixture into a blender. Add the nutritional yeast and 2 teaspoons vinegar. Blend until the mixture is completely smooth, about 2 minutes, stopping to scrape down the sides if necessary. If the mixture won’t blend easily or if you would prefer a thinner consistency, add water in ¼ cup increments, blending after each one.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Taste, and blend in",
+      "description": "Taste, and blend in additional salt until the sauce is utterly irresistible (I typically add at least another ½ teaspoon). If it needs a little more zip, add the remaining teaspoon of vinegar. Blend again.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Pour the sauce into",
+      "description": "Pour the sauce into the bowl of pasta. Stir until well combined, and serve immediately. Leftovers keep well, chilled and covered, for 3 to 4 days. Gentle reheat, adding a tiny splash of water if necessary to loosen up the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 506.0,
+    "protein": 18.3,
+    "carbohydrates": 66.5,
+    "fat": 21.7,
+    "saturated_fat": 3.5,
+    "trans_fat": 0.0,
+    "cholesterol": 0.0,
+    "sodium": 288.5,
+    "fiber": 8.7,
+    "sugar": 3.5
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/vegan-mac-and-cheese-recipe/",
+    "country": "Global",
+    "external_id": "cookieandkate:amazing-vegan-mac-and-cheese",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

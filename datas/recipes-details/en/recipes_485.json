@@ -1,0 +1,299 @@
+{
+  "recipe_id": "rec_485",
+  "title": "Raspberry Hand Pies with Cinnamon-Orange Glaze",
+  "description": "These handheld raspberry-orange treats feature delicious maple flavor and a touch of warming cinnamon. The whole grain dough is remarkably crisp and flaky. You can use it to make full-sized pies, too!",
+  "images": {
+    "banner": "images/rec_485_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3502",
+      "name": "whole wheat pastry flour or all-purpose flour",
+      "quantity": 2.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3503",
+      "name": "white whole wheat flour or regular whole wheat flour",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1361",
+      "name": "cold unsalted butter",
+      "quantity": 2.0,
+      "unit_id": "unit_stick",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3504",
+      "name": "ice water",
+      "quantity": 8.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3505",
+      "name": "arrowroot starch or 1 tablespoon cornstarch",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1192",
+      "name": "orange zest",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3506",
+      "name": "packages  Driscoll’s Raspberries",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_153",
+      "name": "egg",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "beaten",
+      "preparation": "Beaten"
+    },
+    {
+      "ingredient_id": "ing_525",
+      "name": "powdered sugar",
+      "quantity": 0.67,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3507",
+      "name": "fresh orange juice",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1192",
+      "name": "orange zest",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_316",
+      "name": "ground cinnamon",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To prepare the dough",
+      "description": "To prepare the dough: In a medium mixing bowl, combine both flours and the salt, then whisk to blend. Slice one stick of butter down the center lengthwise, then rotate the butter a quarter turn and slice it down the center lengthwise again, so you have quartered the butter. Slice across the butter to make even cubes. Repeat with the remaining stick of butter. Toss about half of the cubed butter into the bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Working quickly, squish each",
+      "description": "Working quickly, squish each piece of butter between your fingers under the flour so it turns into a flat, irregularly shaped disc. Continue with remaining cubes, then add the rest and repeat. Grab handfuls of buttery flour in your palms and press to break up the butter just a bit more. Drizzle 4 tablespoons ice water over the mixture and stir to combine. Repeat with an additional 2 tablespoons ice water, stirring to combine, and again with another 2 tablespoons. Mix with a spoon until it starts coming together into a workable dough. The mixture should be moist enough that you can squeeze it between your palms and it will stick together; if it won’t, try adding another two tablespoons of water or more, just until the mixture sticks together. Divide the mixture into two equally sized halves.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place two square pieces",
+      "description": "Place two square pieces of plastic wrap nearby, then shape each pie dough into a round disc about 5” in diameter and wrap it tightly in plastic wrap. Refrigerate for at least 1 hour or up to 3 days (this is necessary because cold butter is the key to a flaky crust!).",
+      "duration_seconds": 3600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "To prepare the filling",
+      "description": "To prepare the filling: In a medium mixing bowl, combine the maple syrup, starch, vanilla extract, orange zest and cinnamon. Whisk until there are no clumps of starch remaining. Add the raspberries and gently toss with a spoon to coat the berries in a light, even layer. Place the bowl in the refrigerator to chill for now.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "To prepare the hand",
+      "description": "To prepare the hand pies: Preheat the oven to 375 degrees Fahrenheit and line a large baking sheet with parchment paper. On a floured surface, use a rolling pin to roll half of the chilled pie dough into a circle about 12-inches across and between ⅛” to ¼” thick. Use the top of a drinking glass 3 ½” in diameter (a working glass is perfect) to cut 12 circles. Re-roll the scraps if necessary. Carefully transfer each round to your prepared baking sheet. Repeat with the remaining pie dough.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Brush half of the",
+      "description": "Brush half of the rounds with egg wash, then top each of those rounds with a heaping tablespoon of raspberry filling (about 7 raspberries per hand pie). Place another round on top of each raspberry-covered round. With a fork, gently press down on the outer ¼” of the rounds to seal the hand pies, working your way around until they are completely sealed. Gently poke a few holes on the top of each hand pie with the tines of your fork, then brush egg wash on top of each hand pie. Bake for 25 to 30 minutes, until the hand pies are deeply golden brown. Transfer the baking sheet to a cooling rack and let the hand pies cool for at least 30 minutes before glazing.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "To prepare the glaze",
+      "description": "To prepare the glaze: In a small bowl, combine the powdered sugar, orange juice, maple syrup, orange zest, cinnamon and salt. Whisk until the mixture is well blended and completely smooth. It should be thick but pourable (if it’s too thick to drizzle, mix in a bit more orange juice). Use a spoon to drizzle a striped pattern back and forth over the cooled hand pies. Wait for 5 to 10 minutes for the glaze to set and then serve! Leftover hand pies are best stored covered and refrigerated for up to 3 days.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 298.0,
+    "protein": 4.0,
+    "carbohydrates": 35.3,
+    "fat": 16.1,
+    "saturated_fat": 9.7,
+    "trans_fat": 0.0,
+    "cholesterol": 56.0,
+    "sodium": 251.7,
+    "fiber": 6.7,
+    "sugar": 11.2
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/raspberry-hand-pies-recipe/",
+    "country": "Global",
+    "external_id": "cookieandkate:raspberry-hand-pies-with-cinnamon-orange-glaze",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

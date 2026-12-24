@@ -1,0 +1,214 @@
+{
+  "recipe_id": "rec_463",
+  "title": "Spicy Shrimp Tomato Pasta",
+  "description": "It takes less than 30 minutes to make this super flavorful and filling Spicy Shrimp Tomato Pasta. Dinner made FAST!",
+  "images": {
+    "banner": "images/rec_463_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_527",
+      "name": "fettuccine",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2941",
+      "name": "peeled & deveined shrimp",
+      "quantity": 0.5,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "41/50 size",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_2942",
+      "name": "15 oz. can diced tomatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_887",
+      "name": "crushed red pepper flakes",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2943",
+      "name": "Freshly cracked pepper to taste",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2944",
+      "name": "Handful fresh parsley",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Bring a large pot",
+      "description": "Bring a large pot of water to a boil, add the pasta, and continue to boil for 7-10 minutes, or until tender. Drain the pasta in a colander.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "While the pasta is",
+      "description": "While the pasta is cooking, add the olive oil and butter to a large skillet and place over medium heat. Mince the garlic while waiting for the butter to melt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Rinse the shrimp with",
+      "description": "Rinse the shrimp with cool water and allow the excess water to drain away. Add the shrimp and minced garlic to the skillet. Saute the shrimp and garlic for 3-5 minutes, or just until the shrimp turns opaque and slightly pink (no longer grey and translucent). Remove the shrimp from the skillet and set it aside until later.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Add the can of",
+      "description": "Add the can of tomatoes with juices to the skillet, along with the crushed red pepper flakes, salt, and some freshly cracked pepper. Stir to combine and let the sauce simmer over medium heat for about five minutes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "When the sauce has",
+      "description": "When the sauce has thickened slightly, add the cooked and drained pasta. Toss to coat in the sauce. Add the cooked shrimp back to the skillet and toss to combine with the pasta. Taste and adjust the salt if needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Roughly chop a handful",
+      "description": "Roughly chop a handful of parsley leaves and sprinkle over top before serving.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 378.7,
+    "protein": 20.1,
+    "carbohydrates": 48.0,
+    "fat": 11.8,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 517.6,
+    "fiber": 4.0,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_shellfish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, shellfish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/spicy-shrimp-tomato-pasta/",
+    "country": "United States",
+    "external_id": "budgetbytes:spicy-shrimp-tomato-pasta",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "recipe_id": "rec_493",
+  "title": "Vegan Bang Bang Cauliflower",
+  "description": "These Vegan Bang Bang Cauliflower Wings are crispy, sweet & spicy and tossed in a creamy spicy mayo sauce! It’s pretty easy to make, and tastes phenomenal! P.S. you can also make it in the air fryer or without!",
+  "images": {
+    "banner": "images/rec_493_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "https://video.mediavine.com/videos/clo9h74nmrtgkgc3mrcu.js",
+    "thumbnail": "https://thumbnails.scriptwrapper.com/807/c1cr8y3qeqkg9gpjtkzl",
+    "duration_seconds": 60
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3596",
+      "name": "vegan mayonnaise",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3597",
+      "name": "sambal oelek or any other chili paste",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3598",
+      "name": "maple syrup or agave nectar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2557",
+      "name": "head cauliflower",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "chopped into florets",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_3599",
+      "name": "all-purpose flour gluten-free or regular",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3600",
+      "name": "sambal oelek or any chili paste",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3601",
+      "name": "unsweetened almond milk or any nut milk + two teaspoons lemon juice or apple cider vinegar",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_591",
+      "name": "ground black pepper",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_572",
+      "name": "garlic powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1112",
+      "name": "onion powder",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3602",
+      "name": "crispy Panko breadcrumbs seasoned with salt pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "onion powder & garlic powder",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Mix all the sauce",
+      "description": "Mix all the sauce ingredients together in a bowl. It should be liquid-y. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Preheat oven to 450",
+      "description": "Preheat oven to 450 degrees F/230 degrees C. Line a baking sheet with a silicone baking sheet or greased foil. Using a knife, remove florets from the cauliflower (aka cut off the leaves and don't use the stems).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a bowl, mix",
+      "description": "In a bowl, mix the flour, chilli paste, cornstarch, nut milk, ACV, sea salt, ground black pepper, garlic powder and onion powder. Stir to combine - the batter should be like a sticky tempura batter. If the batter is too thick, feel free to thin it out with some more milk and vice versa.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In a separate bowl",
+      "description": "In a separate bowl, place the panko breadcrumbs. Line it up beside the batter bowl. Toss the cauliflower in the batter mixture (you can add them all at once), using a spatula or spoon to coat them all.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Then, transfer them to",
+      "description": "Then, transfer them to the panko breadcrumbs (you can do this in two or three batches) to coat completely, then place onto the baking sheet, giving each floret enough space.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Bake for 22 minutes",
+      "description": "Bake for 22 minutes. Please ensure your oven is completely preheated and hot.",
+      "duration_seconds": 1320,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Remove from oven. toss",
+      "description": "Remove from oven. Toss the battered baked cauliflower in the sauce (I like to use a spatula to move them around to get properly coated) then using tongs or a spoon, remove and place back on the baking sheet. Bake for another 1-2 minutes for the sauce to soak into the wings.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Remove from oven, top",
+      "description": "Remove from oven, top with sesame seeds, eat immediately and enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "If using an air",
+      "description": "IF using an air fryer, preheat to 400 degrees F/200 degrees C.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Repeat all the steps",
+      "description": "Repeat all the steps and then place in your air fryer in a single row, so that all the cauliflower has a little bit of space around each piece. Cook for 12-15 minutes, shaking the basket halfway, then continuing to cook. After you add the sauce, bake for another 1 to 2 minutes in the air fryer!",
+      "duration_seconds": 720,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 481.0,
+    "protein": 8.0,
+    "carbohydrates": 66.0,
+    "fat": 20.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 672.0,
+    "fiber": 5.0,
+    "sugar": 12.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_eggs",
+      "allergen_gluten",
+      "allergen_tree_nuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, eggs, wheat/gluten, tree nuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "jessicainthekitchen",
+    "platform": "jessicainthekitchen",
+    "source": "https://jessicainthekitchen.com/bang-bang-cauliflower-vegan/",
+    "country": "Global",
+    "external_id": "jessicainthekitchen:vegan-bang-bang-cauliflower",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

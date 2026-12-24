@@ -1,0 +1,158 @@
+{
+  "recipe_id": "rec_459",
+  "title": "Peanut Butter S'mores Pots",
+  "description": "Get your favorite gooey s'mores flavors in a layered, oven baked S'mores Pot. Graham cracker crust, peanut butter, chocolate chips, and toasted marshmallows.",
+  "images": {
+    "banner": "images/rec_459_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2613",
+      "name": "graham crackers",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_145",
+      "name": "peanut butter",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2832",
+      "name": "milk chocolate chips",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2833",
+      "name": "marshmallows",
+      "quantity": 10.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat the oven to",
+      "description": "Preheat the oven to 350ºF. Place three whole graham crackers (rectangles, not the square half) and place them in a zip top bag. Use a rolling pin to crush the graham crackers into crumbs.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Melt the butter in",
+      "description": "Melt the butter in a medium bowl. Once melted, stir in the sugar and graham cracker crumbs. Stir the mixture until it looks like damp, coarse sand. Divide the mixture between two 8oz. ramekins and use the back of a spoon to pack the mixture into a solid layer.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Drop about 1 tbsp",
+      "description": "Drop about 1 Tbsp of peanut butter onto each graham cracker crust, followed by a sprinkle of chocolate chips (1 to 1.5 Tbsp for each ramekin). Arrange the marshmallows in a single layer in the ramekin. Use enough marshmallows so that they are touching each other, but not packed in tight. They will spread as they melt.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Bake the s'mores pots",
+      "description": "Bake the s'mores pots for 15 minutes, or until the marshmallows are puffy and light golden brown. Serve hot (use a pot holder or wrap the ramekin in a towel because it will be hot!).",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 516.5,
+    "protein": 7.0,
+    "carbohydrates": 65.5,
+    "fat": 26.8,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 304.1,
+    "fiber": 2.1,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_peanuts"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, peanuts. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/peanut-butter-smores-pots/",
+    "country": "United States",
+    "external_id": "budgetbytes:peanut-butter-s-mores-pots",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

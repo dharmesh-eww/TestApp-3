@@ -1,0 +1,250 @@
+{
+  "recipe_id": "rec_489",
+  "title": "Chili Garlic Tofu Bowls",
+  "description": "Chili Garlic Tofu Bowls are a fiber and flavor filled healthy lunch that you can pre-pack for your week ahead",
+  "images": {
+    "banner": "images/rec_489_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_499",
+      "name": "kale",
+      "quantity": 1.0,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1120",
+      "name": "cooking oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_737",
+      "name": "toasted sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Toasted"
+    },
+    {
+      "ingredient_id": "ing_682",
+      "name": "sesame seeds",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3552",
+      "name": "block firm tofu $2.00",
+      "quantity": 14.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3428",
+      "name": "chili garlic sauce*",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_085",
+      "name": "brown sugar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3553",
+      "name": "cooked brown rice",
+      "quantity": 4.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_088",
+      "name": "lime",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_219",
+      "name": "cilantro",
+      "quantity": 0.25,
+      "unit_id": "unit_bunch",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Remove the tofu from",
+      "description": "Remove the tofu from its package and wrap it in a clean, lint-free kitchen towel or a few layers of paper towel. Place the wrapped tofu between two plates and place something heavy on top (like a pot full of water). Let the tofu press for at least 30 minutes.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "While the tofu is",
+      "description": "While the tofu is pressing, prepare the kale. Remove the stems from the kale, then cut the leaves into one-inch wide strips. Rinse the leaves well in a colander with cool water. Let drain.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Mince the garlic and",
+      "description": "Mince the garlic and add it to large pot with one tablespoon cooking oil. Sauté over medium heat for about one minute. Add the washed kale and continue to stir and cook until the kale is wilted (about five minutes). Stir in the soy sauce, sesame oil, and sesame seeds. Set the kale aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Prepare the sauce for",
+      "description": "Prepare the sauce for the tofu. In a small bowl, stir together the chili garlic sauce, soy sauce, and brown sugar. Once the tofu is finished pressing, cut it into small cubes or rectangles.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Heat a large skillet",
+      "description": "Heat a large skillet over medium-high heat. Once hot, add one tablespoon of cooking oil. Tilt the skillet to make sure the surface is completely covered. Add the tofu pieces. Let them fry until golden brown on bottom, then flip and fry until golden brown on the other side. Continue until the pieces are golden brown on most sides. (The tofu will stick until it is browned, at which point it will loosen from the skillet, so don't try to move or flip the tofu pieces too early.)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Once the tofu is",
+      "description": "Once the tofu is browned on most sides, turn off the heat, pour the prepared chili garlic sauce into the skillet, and stir to coat. The sauce will thicken slightly and absorb into the tofu.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "To build the bowls",
+      "description": "To build the bowls, add one cup of cooked rice to each bowl along with 1/4 of the sesame kale and 1/4 of the chili garlic tofu pieces. Slice a lime into wedges and serve each bowl with one or two wedges and a few sprigs of fresh cilantro. Squeeze fresh lime juice over the bowl just before eating.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 421.4,
+    "protein": 17.7,
+    "carbohydrates": 61.5,
+    "fat": 12.4,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1261.8,
+    "fiber": 6.3,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy",
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy, sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/chili-garlic-tofu-bowls/",
+    "country": "United States",
+    "external_id": "budgetbytes:chili-garlic-tofu-bowls",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

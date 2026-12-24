@@ -1,0 +1,225 @@
+{
+  "recipe_id": "rec_452",
+  "title": "Chicken Larb",
+  "description": "This chicken larb is packed with bright, delicious flavors and contrasting textures. Serve them in lettuce cups for a low carb option or with sticky rice!",
+  "images": {
+    "banner": "images/rec_452_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2567",
+      "name": "uncooked jasmine rice )",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_044",
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_242",
+      "name": "shallots )",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_2568",
+      "name": "ground chicken )",
+      "quantity": 1.25,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_079",
+      "name": "fish sauce",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2569",
+      "name": "limes",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "juiced",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2570",
+      "name": "Thai bird chilies )",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_061",
+      "name": "scallions )",
+      "quantity": 3.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    },
+    {
+      "ingredient_id": "ing_219",
+      "name": "cilantro )",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_2571",
+      "name": "fresh mint )",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Roughly chopped"
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name": "salt )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "bibb, or boston lettuce )",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "In a dry wok",
+      "description": "In a dry wok or pan over low heat, toast the rice grains, stirring continuously until they turn golden and fragrant––about 10 minutes. Grind to a coarse powder in a mortar & pestle or spice grinder. Set aside.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat your wok over",
+      "description": "Heat your wok over high heat and add 2 tablespoons of oil. Fry half the shallots in the oil until crispy. Remove the shallots from the wok, leaving behind any oil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Place your wok back",
+      "description": "Place your wok back over high heat until smoking. Add the ground chicken. Stir-fry until the chicken is browned and crispy, and add in the sugar, fish sauce, and lime juice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Stir-fry for another minute",
+      "description": "Stir-fry for another minute, and add the toasted rice powder, chilies, the rest of the raw shallots, scallions, cilantro, and mint. Stir-fry for one more minute, and then taste for seasoning, adding salt or more chili, sugar, fish sauce, and/or lime juice to your taste if needed.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Serve in lettuce cups",
+      "description": "Serve in lettuce cups topped with the reserved crispy shallots.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 338.0,
+    "protein": 27.0,
+    "carbohydrates": 17.0,
+    "fat": 19.0,
+    "saturated_fat": 9.0,
+    "trans_fat": null,
+    "cholesterol": 122.0,
+    "sodium": 799.0,
+    "fiber": 2.0,
+    "sugar": 3.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_fish"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, fish. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this China dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "thewoksoflife",
+    "platform": "thewoksoflife",
+    "source": "https://thewoksoflife.com/chicken-larb/",
+    "country": "China",
+    "external_id": "thewoksoflife:chicken-larb",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

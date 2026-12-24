@@ -1,0 +1,254 @@
+{
+  "recipe_id": "rec_470",
+  "title": "Cheesy Bacon Bolognese Stuffed Sweet Potatoes",
+  "description": "Classic bolognese flavours topped with cheese, these Cheesy Bacon Bolognese Stuffed Sweet Potatoes are the best way to eat a sweet potato!",
+  "images": {
+    "banner": "images/rec_470_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_441",
+      "name": "sweet potatoes",
+      "quantity": 4.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_107",
+      "name": "minced garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_438",
+      "name": "carrot",
+      "quantity": 1.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_332",
+      "name": "zucchini",
+      "quantity": 1.0,
+      "unit_id": "unit_medium",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_3157",
+      "name": "lean short cut bacon",
+      "quantity": 16.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_3158",
+      "name": "lean ground beef mince",
+      "quantity": 32.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3159",
+      "name": "can condensed tomato soup",
+      "quantity": 13.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3004",
+      "name": "vegetable stock powder",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2805",
+      "name": "freshly grated parmesan cheese",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_3160",
+      "name": "handfull freshly chopped basil",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Firslty, prepare sweet potatoes*",
+      "description": "Firslty, prepare sweet potatoes*",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Prick each sweet potato",
+      "description": "Prick each sweet potato surface with a fork all over, and wrap sweet potatoes with paper towel (2 paper towel sheets per sweet potato should be enough). Microwave 1 sweet potato at a time on high for 8 minutes or until cooked through. (If not cooked all the way in the centre, microwave in 1 minute increments until fully cooked inside).",
+      "duration_seconds": 480,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Preheat oven to 200c",
+      "description": "Preheat oven to 200C | 410F. Place sweet potatoes on a lightly sprayed (with cooking oil) baking tray, cover with foil and place in the oven for about an hour, or until sweet potatoes are fully cooked in the centre (test with a fork).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Slice sweet potatoes horizontally",
+      "description": "Slice sweet potatoes horizontally to open, and allow them to cool slightly before scooping out the flesh. Leave an inch of layer of sweet potato flesh on the skin so the potatoes can withhold the filling. Reserve the filling to add into the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "While sweet potatoes are",
+      "description": "While sweet potatoes are cooking, cook your sauce:",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "In a medium -",
+      "description": "In a medium - large sized pan, fry onion, garlic, carrot and zucchini on medium heat until onion is transparent. Add the bacon and cook until crispy. Add the beef and cook stirring, while breaking up the mince. Once meat is browned, add the condensed soup (or sauce of choice) and vegetable stock powder, and cook until sauce begins to thicken and ingredients are soft. (Pour in 1/4 cup water if sauce is too thick). Add the reserved sweet potato flesh and mix into the sauce.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Distribute sauce evenly into",
+      "description": "Distribute sauce evenly into each sweet potato half until they're all filled.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Sprinkle with cheese, and",
+      "description": "Sprinkle with cheese, and place into the oven under medium grill/broil settings, and cook until cheese has melted.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Top with fresh herbs",
+      "description": "Top with fresh herbs and enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 655.0,
+    "protein": 38.0,
+    "carbohydrates": 36.0,
+    "fat": 40.0,
+    "saturated_fat": 14.0,
+    "trans_fat": 1.0,
+    "cholesterol": 128.0,
+    "sodium": 1.0,
+    "fiber": 5.0,
+    "sugar": 11.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Grill",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/cheesy-bacon-bolognese-stuffed-sweet-potatoes/",
+    "country": "Global",
+    "external_id": "cafedelites:cheesy-bacon-bolognese-stuffed-sweet-potatoes",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

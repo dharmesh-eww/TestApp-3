@@ -1,0 +1,196 @@
+{
+  "recipe_id": "rec_471",
+  "title": "Garlic Teriyaki Chicken Thighs",
+  "description": "Skillet Teriyaki Chicken Thighs are easily cooked on the stove without needing an oven! Better than any store bought teriyaki, this recipe is a family favourite!",
+  "images": {
+    "banner": "images/rec_471_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Mashed"
+    },
+    {
+      "ingredient_id": "ing_053",
+      "name": "soy sauce",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_437",
+      "name": "mirin",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_054",
+      "name": "sake",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_155",
+      "name": "chicken thighs *)",
+      "quantity": 5.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Sliced"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Combine together the crushed",
+      "description": "Combine together the crushed garlic, soy sauce, mirin, sake and sugar in a small bowl; mix well until sugar dissolves.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Pierce each chicken thigh",
+      "description": "Pierce each chicken thigh with the tip of a sharp knife all over to ensure a faster cook time. This also helps the sauce absorb through the chicken instead of just coating it.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Heat the oil in",
+      "description": "Heat the oil in a good quality non-stick pan or well seasoned skillet over medium heat. Sear the chicken for about 7-8 minutes each side, (depending on the thickness of each chicken thigh and how many incisions made), until golden browned and nearly cooked through to the bone.",
+      "duration_seconds": 420,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Drain any excess fat",
+      "description": "Drain any excess fat released from the chicken out of the pan (blot with paper towel if it's easier).**See Notes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Pour in the sauce",
+      "description": "Pour in the sauce and shake the pan around to evenly distribute the sauce. Cover pan with a lid and cook for a further minute.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Uncover and continue to",
+      "description": "Uncover and continue to cook until the teriyaki sauce thickens and reduces down (about 5-6 minutes). Coat each thigh in the sauce. Top with green onion (or shallot) slices. Serve immediately over steamed rice or vegetables.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 204.0,
+    "protein": 21.0,
+    "carbohydrates": 11.0,
+    "fat": 7.0,
+    "saturated_fat": 1.0,
+    "trans_fat": 0.0,
+    "cholesterol": 97.0,
+    "sodium": 818.0,
+    "fiber": 0.3,
+    "sugar": 8.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_gluten",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain wheat/gluten, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Steamer",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "cafedelites",
+    "platform": "cafedelites",
+    "source": "https://cafedelites.com/garlic-teriyaki-chicken-thighs/",
+    "country": "Global",
+    "external_id": "cafedelites:garlic-teriyaki-chicken-thighs",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

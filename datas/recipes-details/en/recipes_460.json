@@ -1,0 +1,280 @@
+{
+  "recipe_id": "rec_460",
+  "title": "Cheesy Jalapeno Bacon Stuffed Baguette with Garlic Butter",
+  "description": "A new idea for party food! This is great for making ahead. Just assemble then pop it in the freezer until you need it, then all you have to do is bake them when you are ready to serve! So many options for fillings....I've provided a few more ideas in the notes.",
+  "images": {
+    "banner": "images/rec_460_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_065",
+      "name": "oil",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2834",
+      "name": "/ 250g bacon",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "diced",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_2835",
+      "name": "x 20\" / 50 cm baguette / french stick",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2836",
+      "name": "/ 250g Philadelphia cream cheese",
+      "quantity": 8.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "softened",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_482",
+      "name": "cheddar cheese",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "shredded",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_919",
+      "name": "mozzarella cheese",
+      "quantity": 0.5,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "shredded",
+      "preparation": "Shredded"
+    },
+    {
+      "ingredient_id": "ing_2837",
+      "name": "packed jalapeños",
+      "quantity": 0.25,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "finely chopped",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_2838",
+      "name": "finely chopped scallions/shallots",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "green and white part",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_070",
+      "name": "Black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "minced",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_2839",
+      "name": "Pinch of salt",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Preheat oven to 180c/350f",
+      "description": "Preheat oven to 180C/350F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Heat oil in a",
+      "description": "Heat oil in a pan over high heat. Add bacon and cook until lightly browned. Remove onto a plate lined with a paper towel to drain excess fat. Set aside to cool.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Cut the ends off",
+      "description": "Cut the ends off the baguette and cut the baguette in half (or quarters - makes it easier to stuff).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Use a long knife",
+      "description": "Use a long knife (preferably bread knife) to cut the bread out, leaving about a 1/2\" / 1.5cm wall of bread and crust. (Note 2)",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Place the bacon, cream",
+      "description": "Place the bacon, cream cheese, cheddar and mozzarella cheese, jalapeños, scallions/shallots and pepper in a bowl and mix until combined.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Use a knife or",
+      "description": "Use a knife or piping bag to stuff the mixture inside the baguettes.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Garlic butter: melt butter",
+      "description": "Garlic Butter: melt butter with the garlic and salt in the microwave or on the stove.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Brush the baguette with",
+      "description": "Brush the baguette with garlic butter (or you can do this after you slice it).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Slice the baguette into",
+      "description": "Slice the baguette into 1 1/4cm / 1/2\" slices.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Keep the slices pressed",
+      "description": "Keep the slices pressed up against each other, and transfer to a large piece of foil.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Wrap the baguette, then",
+      "description": "Wrap the baguette, then bake for 15 to 20 minutes, or until the bread is crusty and the cheese inside is melted.",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "For optimal experience, serve",
+      "description": "For optimal experience, serve warm!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 38.0,
+    "serving_unit_id": "unit_g",
+    "calories": 104.0,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": null,
+    "fiber": null,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/cheesy-jalapeno-bacon-stuffed-baguette-with-garlic-butter/",
+    "country": "Global",
+    "external_id": "recipetineats:cheesy-jalapeno-bacon-stuffed-baguette-with-garlic-butter",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "recipe_id": "rec_487",
+  "title": "Honey Mustard Baked Chicken with Potatoes & Bacon",
+  "description": "This is one of those dishes that is easy enough for mid week but fancy enough for a dinner party. The flavour of the sauce is incredible. It's got the chicken juices mixed in as well as bacon. A fully loaded one pan meal!",
+  "images": {
+    "banner": "images/rec_487_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3522",
+      "name": "/ 1kg potatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_929",
+      "name": "Salt and pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3523",
+      "name": "1/2 lb / 1 - 1.25 kg chicken thighs",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "skin on and bone in )",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_929",
+      "name": "Salt and pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3524",
+      "name": "/ 200g bacon",
+      "quantity": 7.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_620",
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Minced"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name": "onion )",
+      "quantity": 0.5,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Diced"
+    },
+    {
+      "ingredient_id": "ing_020",
+      "name": "white wine )",
+      "quantity": 0.75,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_615",
+      "name": "dijon mustard",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_127",
+      "name": "honey",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_869",
+      "name": "dried thyme )",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3525",
+      "name": "milk or cream )",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water )",
+      "quantity": 0.33,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3526",
+      "name": "Fresh thyme leaves or finely chopped parsley",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Cook potatoes in boiling",
+      "description": "Cook potatoes in boiling water for 5 minutes, then drain. Sprinkle with salt and pepper and drizzle with olive oil.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Preheat oven to 190c/375f",
+      "description": "Preheat oven to 190C/375F.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Sprinkle chicken with salt",
+      "description": "Sprinkle chicken with salt and pepper.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat a large skillet",
+      "description": "Heat a large skillet / frypan over medium high heat. Add HALF the bacon and cook until lightly browned. Transfer bacon to a paper towel lined plate.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Turn the stove down",
+      "description": "Turn the stove down to medium. Add the chicken into the pan, skin side down. Cook for 3 minutes or until very lightly browned and chicken fat has \"melted\" into the pan. Turn the chicken over and cook for 2 minutes, then remove chicken onto a plate.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Drizzle 1 tbsp of",
+      "description": "Drizzle 1 tbsp of the fat in the pan over the potatoes, then pour off and discard the rest. Return the pan to the stove.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Add the garlic and",
+      "description": "Add the garlic and onion and cook until the onion is lightly browned and translucent - about 2 minutes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Add wine into the",
+      "description": "Add wine into the pan and scrape the brown bits off the bottom of the pan to mix in with the sauce. Bring to simmer and cook for 2 minutes or so, or until you can no longer smell alcohol fumes.",
+      "duration_seconds": 120,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add the remaining mustard",
+      "description": "Add the remaining Mustard Sauce ingredients and cooked bacon and stir to combine. Then add the chicken and potatoes back into the pan, sprinkle over remaining bacon.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Bake for 40 -",
+      "description": "Bake for 40 - 50 minutes (no cover), or until chicken and potatoes are golden brown.",
+      "duration_seconds": 2400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Rest for 5 minutes",
+      "description": "Rest for 5 minutes before serving, garnished with fresh thyme leaves and/or parsley, if desired.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 425.0,
+    "serving_unit_id": "unit_g",
+    "calories": 665.0,
+    "protein": 70.2,
+    "carbohydrates": 24.9,
+    "fat": 27.7,
+    "saturated_fat": 4.6,
+    "trans_fat": null,
+    "cholesterol": 179.0,
+    "sodium": 373.0,
+    "fiber": 3.1,
+    "sugar": 9.1
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Nagi | RecipeTin Eats",
+    "platform": "recipetineats",
+    "source": "https://www.recipetineats.com/honey-mustard-chicken-with-potatoes/",
+    "country": "Global",
+    "external_id": "recipetineats:honey-mustard-baked-chicken-with-potatoes-bacon",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

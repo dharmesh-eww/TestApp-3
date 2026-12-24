@@ -1,0 +1,221 @@
+{
+  "recipe_id": "rec_495",
+  "title": "White Beans with Tomato and Sausage",
+  "description": "These hearty White Beans with Tomato and Sausage make a quick and delicious weeknight meal. Serve it in a bowl like stew or spooned over toast.",
+  "images": {
+    "banner": "images/rec_495_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2639",
+      "name": "links Italian Sausage",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2640",
+      "name": "28oz. can crushed tomatoes",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_935",
+      "name": "dried basil",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_338",
+      "name": "dried oregano",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_936",
+      "name": "crushed red pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_pinch",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_1115",
+      "name": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3633",
+      "name": "15oz. cans Great Northern beans",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_782",
+      "name": "frozen chopped spinach",
+      "quantity": 4.0,
+      "unit_id": "unit_oz",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_3634",
+      "name": "Salt to taste",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Add the olive oil",
+      "description": "Add the olive oil and sausage links to a large pot and cook over medium-low heat until golden brown on the outside and slightly firm (about 5 minutes). Remove the sausage to a cutting board and slice them into rounds. Return the sausage slices to the pot.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Continue to sauté the",
+      "description": "Continue to sauté the sausage until fully browned. While the sausage is cooking, dice the onion and mince the garlic. Add the onions and garlic to the pot and continue to sauté until the onions are soft and transparent. The moisture from the onions should dissolve any browned bits of sausage from the bottom of the pot.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Once the onions are",
+      "description": "Once the onions are soft, add the can of crushed tomatoes, dried basil, oregano, red pepper flakes, and a healthy dose of freshly cracked pepper (15-20 cranks of a pepper mill). Stir to combine.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Empty the two cans",
+      "description": "Empty the two cans of Great Northern beans into a colander and rinse with cool water. Let the excess water drain away, then add the beans to the pot along with the frozen chopped spinach (no need to thaw). Stir the contents of the pot and allow them to heat through, stirring occasionally",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "(about 10 minutes). taste",
+      "description": "(about 10 minutes). Taste and add salt if needed (1/4-1/2 tsp). If a thicker mixture is desired, let the pot simmer longer until the sauce has reduced. Serve hot with crusty bread for dipping.",
+      "duration_seconds": 600,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.2,
+    "serving_unit_id": "unit_g",
+    "calories": 527.4,
+    "protein": 32.8,
+    "carbohydrates": 73.9,
+    "fat": 24.7,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1093.8,
+    "fiber": 22.8,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Adapted from Domesticate-Me.com",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/white-beans-tomato-sausage/",
+    "country": "United States",
+    "external_id": "budgetbytes:white-beans-with-tomato-and-sausage",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

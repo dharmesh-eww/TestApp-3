@@ -1,0 +1,209 @@
+{
+  "recipe_id": "rec_466",
+  "title": "Sticky Sesame Shiitake Mushrooms",
+  "description": "These Sticky Sesame Shiitake Mushrooms are the perfect mix of sweet, salty and umami!",
+  "images": {
+    "banner": "images/rec_466_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_688",
+      "name": "dried shiitake mushrooms",
+      "quantity": 1.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_069",
+      "name": "cornstarch",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_686",
+      "name": "sesame oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_185",
+      "name": "maple syrup*",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3021",
+      "name": "liquid aminos",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_682",
+      "name": "sesame seeds",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_591",
+      "name": "ground black pepper",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_216",
+      "name": "ground ginger",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3022",
+      "name": "chopped scallions & sesame seeds",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_3023",
+      "name": "cornstarch + ½ teaspoon water",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "First things first, you're",
+      "description": "First things first, you're going to want to reconstitute the dried mushrooms. Add 1 cup of mushrooms to a bowl or jar and pour hot water over them. Ensure the mushrooms are pushed down - maybe put something on top to ensure they are pushed into the water. Leave them to soak until plump, anywhere from 5 minutes to 20 minutes.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Dry the mushrooms as",
+      "description": "Dry the mushrooms as best as possible with some paper towels, then slice into thick slices. Coat them in the cornstarch until totally covered.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "In a pan over",
+      "description": "In a pan over medium high heat, heat the sesame oil. Add in mushrooms and fry up until completely crisp on both sides, about 3 to 5 minutes until the cornstarch is totally cooked out and the mushrooms are crisped up. Remove the mushrooms to a bowl (you can use the same bowl you tossed them into.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "In the same, pan",
+      "description": "In the same, pan, add all the ingredients for the sauce over medium heat. You can either whisk them together in a small bowl before, or in the same pan, because dishes. Stir to prevent burning and let is thicken up, about 2 to 3 minutes. Taste the sauce and add the extra tablespoon maple syrup if you want it sweeter",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add back in the",
+      "description": "Add back in the mushrooms, and toss to coat, until they become thick and sticky, about 2 to 3 more minutes. This may take a bit longer based on your mushrooms, so be sure to watch them.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Remove from heat, and",
+      "description": "Remove from heat, and allow to cool slightly. Serve with noodles, hot rice or anything else you want to serve them with. Enjoy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 359.0,
+    "protein": 7.0,
+    "carbohydrates": 53.0,
+    "fat": 15.0,
+    "saturated_fat": 2.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 1929.0,
+    "fiber": 4.0,
+    "sugar": 13.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_sesame"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain sesame. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "jessicainthekitchen",
+    "platform": "jessicainthekitchen",
+    "source": "https://jessicainthekitchen.com/sticky-sesame-shiitake-mushrooms/",
+    "country": "Global",
+    "external_id": "jessicainthekitchen:sticky-sesame-shiitake-mushrooms",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

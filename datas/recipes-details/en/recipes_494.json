@@ -1,0 +1,259 @@
+{
+  "recipe_id": "rec_494",
+  "title": "Creole White Beans with Chicken",
+  "description": "These flavorful Creole White Beans are full of vegetables, Creole spices, and belly filling power. Make a pot on Sunday afternoon and stay full all week.",
+  "images": {
+    "banner": "images/rec_494_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3603",
+      "name": "navy beans",
+      "quantity": 1.0,
+      "unit_id": "unit_lb",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_761",
+      "name": "yellow onion",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_428",
+      "name": "celery",
+      "quantity": 4.0,
+      "unit_id": "unit_stalk",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3604",
+      "name": "green bell peppers",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1165",
+      "name": "red bell pepper",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_956",
+      "name": "fresh parsley",
+      "quantity": 0.5,
+      "unit_id": "unit_bunch",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_155",
+      "name": "chicken thighs",
+      "quantity": 4.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3605",
+      "name": "Creole Seasoning",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_338",
+      "name": "dried oregano",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_321",
+      "name": "smoked paprika",
+      "quantity": 0.5,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2127",
+      "name": "freshly cracked pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_075",
+      "name": "water",
+      "quantity": 6.0,
+      "unit_id": "unit_cup",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Place the beans in",
+      "description": "Place the beans in a large pot and cover with water. Soak the beans overnight in the refrigerator OR, place the beans in a large pot, cover with water, and bring to a boil over high heat. Boil for one minute, turn the heat off and let the beans sit, covered, for one hour. Drain the beans in a colander.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Mince the garlic and",
+      "description": "Mince the garlic and dice the onion, celery, and bell peppers. Pull the parsley leaves from the stems and give them a rough chop.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Add the olive oil",
+      "description": "Add the olive oil, garlic, and onion to a large pot and sauté over medium heat until the onions begin to turn transparent (3-5 minutes). Add the celery and bell peppers and sauté a few minutes more, or just until they begin to soften.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Remove the skin from",
+      "description": "Remove the skin from the chicken thighs (if they came with skin) and trim the excess fat if desired. Nestle the chicken thighs down into the sautéed vegetables.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Add the soaked beans",
+      "description": "Add the soaked beans, a handful of the parsley (the rest will be used later), Creole seasoning, oregano, smoked paprika, some cracked pepper, and six cups of water. Stir gently to distribute the spices, but not to disturb the thighs.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cover the pot and",
+      "description": "Cover the pot and bring it to a boil over high heat. Once it reaches a full boil, turn the heat down to low and let it simmer for two hours. Make sure the pot is simmering the whole time, increasing the heat slightly if needed to help it maintain a simmer.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "After two hours, test",
+      "description": "After two hours, test the beans to make sure they are soft. Remove the chicken thighs and use two forks to shred the meat and remove the bones (if using bone-in thighs).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "Use a large wooden",
+      "description": "Use a large wooden spoon to smash the beans against the side of the pot to help the liquid thicken. Taste the beans and adjust the salt or Creole seasoning if desired. Return the shredded chicken to the pot and top with fresh parsley. Serve alone or over a bed of rice.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 199.4,
+    "protein": 14.7,
+    "carbohydrates": 26.7,
+    "fat": 4.4,
+    "saturated_fat": null,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 353.9,
+    "fiber": 6.7,
+    "sugar": null
+  },
+  "allergens": {
+    "allergen_ids": [],
+    "is_verified": false,
+    "notes": "No common major allergens detected from ingredient names. Always verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this United States dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "budgetbytes",
+    "platform": "budgetbytes",
+    "source": "https://www.budgetbytes.com/creole-white-beans-with-chicken/",
+    "country": "United States",
+    "external_id": "budgetbytes:creole-white-beans-with-chicken",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

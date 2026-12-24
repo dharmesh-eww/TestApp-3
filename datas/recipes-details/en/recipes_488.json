@@ -1,0 +1,141 @@
+{
+  "recipe_id": "rec_488",
+  "title": "Rosemary Parmesan Sweet Potato",
+  "description": "A simple, savory baked sweet potato. This sweet potato would be fantastic as a side dish or accompanied by a giant green salad.",
+  "images": {
+    "banner": "images/rec_488_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_2685",
+      "name": "sweet potato",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3543",
+      "name": "chopped green onions",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Chopped"
+    },
+    {
+      "ingredient_id": "ing_913",
+      "name": "grated Parmesan cheese",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Grated"
+    },
+    {
+      "ingredient_id": "ing_3544",
+      "name": "pat of butter",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3545",
+      "name": "finely chopped fresh rosemary",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Finely chopped"
+    },
+    {
+      "ingredient_id": "ing_3546",
+      "name": "freshly ground sea salt and black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "to taste",
+      "preparation": "Freshly ground"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Bake your sweet potato",
+      "description": "Bake your sweet potato: scrub it with a vegetable brush and throw it in the oven at 400 degrees for about 45 minutes. I didn’t even bother poking holes in the potato beforehand.",
+      "duration_seconds": 2700,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Slice the potato lengthwise",
+      "description": "Slice the potato lengthwise, and squish the ends toward the middle a bit to open it up. Fill with remaining ingredients (amounts given above are approximate, use your best judgment).",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": null,
+    "serving_unit_id": "unit_g",
+    "calories": 273.0,
+    "protein": 7.4,
+    "carbohydrates": 27.5,
+    "fat": 15.3,
+    "saturated_fat": 9.6,
+    "trans_fat": 0.0,
+    "cholesterol": 40.2,
+    "sodium": 270.4,
+    "fiber": 4.2,
+    "sugar": 6.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Cookie and Kate",
+    "platform": "cookieandkate",
+    "source": "https://cookieandkate.com/rosemary-parmesan-sweet-potato/",
+    "country": "Global",
+    "external_id": "cookieandkate:rosemary-parmesan-sweet-potato",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

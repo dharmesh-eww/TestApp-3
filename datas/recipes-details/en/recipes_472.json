@@ -1,0 +1,314 @@
+{
+  "recipe_id": "rec_472",
+  "title": "Biscoff Cheesecake (No-Bake)",
+  "description": "No-Bake Biscoff Cheesecake is a chilled dessert made with a Biscoff biscuit crust and a creamy filling of cream cheese, whipped cream and Biscoff spread. It sets in the refrigerator without using an oven, making it an easy make-ahead dessert. The cheesecake has a smooth, creamy texture with the signature caramelized flavor of Biscoff biscuits. Finish it with melted Biscoff spread and biscuit crumbs for an attractive and delicious topping.",
+  "images": {
+    "banner": "images/rec_472_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3300",
+      "name": "or about 12 Lotus Biscoff Classic Biscuits",
+      "quantity": 125.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "not the flavored varieties)",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name": "butter",
+      "quantity": 40.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Melted"
+    },
+    {
+      "ingredient_id": "ing_3301",
+      "name": "/1 cup cream cheese",
+      "quantity": 200.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3302",
+      "name": "/5 tablespoons powdered sugar",
+      "quantity": 40.0,
+      "unit_id": "unit_g",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3303",
+      "name": "/½ cup + 2 tablespoons whipping cream",
+      "quantity": 150.0,
+      "unit_id": "unit_ml",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3304",
+      "name": "Biscoff spread",
+      "quantity": 5.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_186",
+      "name": "vanilla extract",
+      "quantity": 0.5,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_2839",
+      "name": "pinch of salt",
+      "quantity": 1.0,
+      "unit_id": "unit_small",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3304",
+      "name": "Biscoff spread",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3305",
+      "name": "Biscoff biscuits",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Crushed"
+    },
+    {
+      "ingredient_id": "ing_3305",
+      "name": "Biscoff biscuits",
+      "quantity": 2.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": "Halved"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Line the base and",
+      "description": "Line the base and sides of a 5-inch detachable cake pan with parchment paper. You can also use a small springform pan. For individual servings, use dessert bowls or serving glasses.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Melt the butter in",
+      "description": "Melt the butter in a small pan or microwave until completely melted.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Crush the biscoff biscuits",
+      "description": "Crush the Biscoff biscuits into fine crumbs using a food processor, mixer or blender. Alternatively, place them in a zip-top bag and crush them with a rolling pin.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Transfer the biscuit crumbs",
+      "description": "Transfer the biscuit crumbs to a bowl. Add the melted butter and mix well until the crumbs are evenly coated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Transfer the crumb mixture",
+      "description": "Transfer the crumb mixture to the prepared pan and press it firmly into an even layer using the back of a spoon or the bottom of a glass or small bowl.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Refrigerate the base for",
+      "description": "Refrigerate the base for 20 to 30 minutes while you prepare the filling.",
+      "duration_seconds": 1800,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Beat the softened cream",
+      "description": "Beat the softened cream cheese, powdered sugar, salt and vanilla extract until smooth and creamy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 8,
+      "title": "In another chilled bowl",
+      "description": "In another chilled bowl, whip the cold whipping cream until stiff peaks form. Stop whipping as soon as the cream holds its shape, as overwhipping can make it grainy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 9,
+      "title": "Add the whipped cream",
+      "description": "Add the whipped cream to the cream cheese mixture and fold gently until evenly combined. Do not over-mix. If the filling feels a little soft, refrigerate it for 10 to 15 minutes.",
+      "duration_seconds": 900,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 10,
+      "title": "Add the biscoff spread",
+      "description": "Add the Biscoff spread and fold gently until fully incorporated and smooth. Avoid over-mixing to keep the filling light and airy.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 11,
+      "title": "Transfer the filling over",
+      "description": "Transfer the filling over the chilled biscuit base and spread it evenly using an offset spatula or the back of a spoon. Gently tap the pan on the countertop a few times to release any trapped air bubbles.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 12,
+      "title": "Cover and refrigerate for",
+      "description": "Cover and refrigerate for 5 to 6 hours or overnight until set.",
+      "duration_seconds": 21600,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 13,
+      "title": "Warm the biscoff spread",
+      "description": "Warm the Biscoff spread by placing it in a small heatproof bowl over a plate of hot water for about 1 minute, then stir until smooth and pourable. Alternatively, microwave it for a few seconds.",
+      "duration_seconds": 60,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 14,
+      "title": "Spread or drizzle the",
+      "description": "Spread or drizzle the melted Biscoff spread over the chilled cheesecake and garnish with Biscoff biscuit crumbs and biscuits before serving.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 15,
+      "title": "After the cheesecake has",
+      "description": "After the cheesecake has chilled for about 4 hours, pour the melted Biscoff spread over the top and spread it into a thin, even layer with an offset spatula or the back of a spoon. Leave a few gentle spatula marks if you like, or create simple swirls, a marble pattern or a spider web design.",
+      "duration_seconds": 14400,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 16,
+      "title": "Refrigerate again for 1",
+      "description": "Refrigerate again for 1 to 2 hours or overnight before serving.",
+      "duration_seconds": 7200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 17,
+      "title": "Before unmoulding, crush a",
+      "description": "Before unmoulding, crush a few Biscoff biscuits into fine crumbs for garnish.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 18,
+      "title": "Remove the cheesecake from",
+      "description": "Remove the cheesecake from the pan. If using a detachable cake pan, carefully push up the base to release the cheesecake. If using a springform pan, unlock and remove the sides. Peel away the parchment paper and transfer the cheesecake to a serving plate.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 482.0,
+    "protein": 5.0,
+    "carbohydrates": 34.0,
+    "fat": 37.0,
+    "saturated_fat": 19.0,
+    "trans_fat": 0.2,
+    "cholesterol": 76.0,
+    "sodium": 254.0,
+    "fiber": null,
+    "sugar": 22.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this India dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Dassana Amit",
+    "platform": "vegrecipesofindia",
+    "source": "https://www.vegrecipesofindia.com/biscoff-cheesecake/",
+    "country": "India",
+    "external_id": "vegrecipesofindia:biscoff-cheesecake-no-bake",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

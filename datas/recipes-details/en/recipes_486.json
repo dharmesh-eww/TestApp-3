@@ -1,0 +1,252 @@
+{
+  "recipe_id": "rec_486",
+  "title": "Curried Satay Veggie Bowls",
+  "description": "These quick and easy Curried Satay Veggie Bowls take less than 20 minutes to make, they’re naturally gluten-free and vegan, and they are made with the most heavenly red curry sauce!",
+  "images": {
+    "banner": "images/rec_486_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_3508",
+      "name": "15-ounce can chickpeas",
+      "quantity": 1.0,
+      "unit_id": "unit_whole",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_146",
+      "name": "coconut milk",
+      "quantity": 3.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1714",
+      "name": "avocado oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3509",
+      "name": "creamy natural peanut butter",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_506",
+      "name": "red curry paste",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_336",
+      "name": "mustard",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_216",
+      "name": "ground ginger",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit_id": "unit_cloves",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3510",
+      "name": "dash of lime juice / Rice Vinegar",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3511",
+      "name": "pinch of Kosher salt and freshly-ground black pepper",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3512",
+      "name": "zucchinis",
+      "quantity": 2.0,
+      "unit_id": "unit_small",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3513",
+      "name": "tamari – gluten free soy sauce",
+      "quantity": 1.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3514",
+      "name": "toppings: chopped fresh cilantro )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": "Chopped"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "To make the satay",
+      "description": "To make the satay sauce, combine the chickpeas, red curry paste, garlic, ginger, oil, mustard and coconut milk in a food processor or blender. Blend until mixed. With the food processor on low, slowly add the peanut butter, Lime juice/ Rice Vinegar, salt and pepper. Blend again until creamy. For thinner sauce, add 1 tablespoon (15 ml) or more coconut milk. Stop and scrape sides once or twice if needed. Put the sauce in a bowl and set aside. Extra sauce can be stored in fridge for up to 5 days.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "For the bowls, spiralize",
+      "description": "For the bowls, spiralize the zucchini, then press with a paper towel to remove the excess water. In a large skillet or wok, add the oil and stir fry the zucchini noodles with the tamari for 5 minutes, or until zucchini noodles are soft, but not mushy. Remove and place zucchini noodles in one large serving bowl or 2 smaller serving bowls. Drizzle each bowl with the creamy satay sauce and top with a handful of ribbon-cut vegetables, cilantro, crushed nuts and crushed red pepper flakes. Add a dash of Sriracha, if desired.",
+      "duration_seconds": 300,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Once you add the",
+      "description": "Once you add the sauce, serve immediately. Due to the high water content in the zucchini noodles, the sauce will become soupy if left to sit.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Simply add more zucchini",
+      "description": "Simply add more zucchini noodles to thicken the sauce, or spoon out a few tablespoons of liquid. But not to worry: even the thinned out sauce is delicious with the noodles. Totally slurp worthy!",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Note: to make zucchini",
+      "description": "Note: To make zucchini noodles without a spiralizer, simply julienne slice them or use a potato peeler to create long flat shavings or ribbons.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 571.0,
+    "protein": 24.0,
+    "carbohydrates": 69.0,
+    "fat": 25.0,
+    "saturated_fat": 7.0,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 412.0,
+    "fiber": 19.0,
+    "sugar": 16.0
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk",
+      "allergen_gluten",
+      "allergen_peanuts",
+      "allergen_soy"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy, wheat/gluten, peanuts, soy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Wok",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Blender / Food Processor",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "jessicainthekitchen",
+    "platform": "jessicainthekitchen",
+    "source": "https://jessicainthekitchen.com/curried-satay-veggie-bowls/",
+    "country": "Global",
+    "external_id": "jessicainthekitchen:curried-satay-veggie-bowls",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}

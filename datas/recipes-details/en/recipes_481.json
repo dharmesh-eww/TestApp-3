@@ -1,0 +1,283 @@
+{
+  "recipe_id": "rec_481",
+  "title": "Vegan Chili Cheese Fries",
+  "description": "AMAZING vegan chili cheese fries made with fiber-rich lentils for a decadent, satisfying meal that’s nourishing for the body AND soul. Just 10 ingredients required!",
+  "images": {
+    "banner": "images/rec_481_banner.jpg",
+    "gallery": []
+  },
+  "video": {
+    "url": "",
+    "thumbnail": "",
+    "duration_seconds": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_089",
+      "name": "potatoes",
+      "quantity": 2.0,
+      "unit_id": "unit_large",
+      "is_optional": false,
+      "notes": "scrubbed clean but NOT peeled, cut into 1/2 inch “fries” )",
+      "preparation": "Peeled"
+    },
+    {
+      "ingredient_id": "ing_1714",
+      "name": "avocado oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_169",
+      "name": "sea salt",
+      "quantity": 0.25,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3414",
+      "name": "lentils",
+      "quantity": 1.0,
+      "unit_id": "unit_can",
+      "is_optional": false,
+      "notes": "drained and rinsed",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_193",
+      "name": "chili powder )",
+      "quantity": 4.0,
+      "unit_id": "unit_tsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_321",
+      "name": "smoked paprika",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_613",
+      "name": "apple cider vinegar",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3415",
+      "name": "ketchup",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3416",
+      "name": "coconut aminos",
+      "quantity": 2.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_042",
+      "name": "cayenne pepper )",
+      "quantity": 0.12,
+      "unit_id": "unit_tsp",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_1714",
+      "name": "avocado oil",
+      "quantity": 1.0,
+      "unit_id": "unit_tbsp",
+      "is_optional": false,
+      "notes": "for cooking",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3417",
+      "name": "Easy Vegan Cheddar Cheese",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3418",
+      "name": "Quick Pickled Onions",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": false,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_3419",
+      "name": "Vegan Sour Cream )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_697",
+      "name": "Green onions )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    },
+    {
+      "ingredient_id": "ing_219",
+      "name": "Cilantro )",
+      "quantity": null,
+      "unit_id": "unit_as_needed",
+      "is_optional": true,
+      "notes": "",
+      "preparation": ""
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Cheese: if serving with",
+      "description": "CHEESE: if serving with homemade Vegan Cheddar Cheese, begin soaking your cashews and carrots now: 2/3 cup (80 g) cashews + 1/2 cup (64 g) thinly sliced peeled carrots covered with boiling water. Set aside.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 2,
+      "title": "Fries: preheat oven to",
+      "description": "FRIES: Preheat oven to 425 degrees F (218 C). For easier cleanup (but slightly less crispy fries), line a baking sheet with parchment paper (we didn’t). Add sliced potatoes to the baking sheet and toss with oil and salt. Spread the fries out so they are all on a flat side with the peel facing up, and ensure that no fries are overlapping. Bake for 20-25 minutes or until beginning to brown on the bottom, then carefully toss and bake for another 8-10 minutes until tender but crispy.PRO TIP: If your fries are sticking, use a metal (or other thin/hard) spatula, flip it upside down, and push it under the fries to lift and flip, keeping all the crispy goodness (think scraping rather than scooping).",
+      "duration_seconds": 1200,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 3,
+      "title": "Chili: while the fries",
+      "description": "CHILI: While the fries bake, add your lentils to a mixing bowl along with the chili powder, smoked paprika, apple cider vinegar, ketchup, coconut aminos, and cayenne (optional). Toss until evenly coated.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 4,
+      "title": "Heat a 10-inch or",
+      "description": "Heat a 10-inch or larger nonstick or well-seasoned cast iron skillet over medium heat. Add avocado oil and place your lentil mixture into the skillet. Distribute the mixture in the pan, ensuring an even layer. Cook for 4-5 minutes, undisturbed. It should be sizzling and bubbling nicely — if it’s not, turn up the heat a bit.",
+      "duration_seconds": 240,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 5,
+      "title": "Once some of the",
+      "description": "Once some of the liquid has cooked off and the mixture is slightly browned on the bottom, use a spatula to flip sections as evenly as possible to brown the other side for another 3 minutes. Once the mixture is darkened in color and looks thick and chili-like, turn off the heat and set aside.",
+      "duration_seconds": 180,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 6,
+      "title": "Cheese: finish making the",
+      "description": "CHEESE: Finish making the Vegan Cheddar Cheese at this time. Stop cooking when the “cheese” looks creamy and thick like queso but before it firms up too much.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    },
+    {
+      "step": 7,
+      "title": "Time to assemble! plate",
+      "description": "Time to assemble! Plate your fries and top with lentil chili and vegan cheese sauce (there will be extra cheese sauce*). Garnish with pickled onions (and/or pickled jalapeños), vegan sour cream, green onions, and cilantro (all optional). Leftover chili and vegan cheddar keep (stored separately) in the refrigerator for 2-3 days or in the freezer for up to 1 month.",
+      "duration_seconds": 0,
+      "image": "",
+      "tip": ""
+    }
+  ],
+  "nutrition": {
+    "serving_size": 1.0,
+    "serving_unit_id": "unit_g",
+    "calories": 489.0,
+    "protein": 19.4,
+    "carbohydrates": 66.7,
+    "fat": 18.6,
+    "saturated_fat": 2.5,
+    "trans_fat": null,
+    "cholesterol": null,
+    "sodium": 652.0,
+    "fiber": 13.6,
+    "sugar": 9.6
+  },
+  "allergens": {
+    "allergen_ids": [
+      "allergen_milk"
+    ],
+    "is_verified": false,
+    "notes": "Ingredient-derived notice: may contain dairy. Verify product labels."
+  },
+  "equipment": [
+    {
+      "name": "Oven",
+      "quantity": 1
+    },
+    {
+      "name": "Large Pan / Skillet",
+      "quantity": 1
+    },
+    {
+      "name": "Pot / Saucepan",
+      "quantity": 1
+    },
+    {
+      "name": "Mixing Bowl",
+      "quantity": 1
+    },
+    {
+      "name": "Baking Tray / Dish",
+      "quantity": 1
+    },
+    {
+      "name": "Knife & Cutting Board",
+      "quantity": 1
+    }
+  ],
+  "tips": [
+    "Taste and adjust seasoning before serving this Global dish.",
+    "Have all ingredients prepped and measured before you start cooking."
+  ],
+  "storage": {
+    "refrigerator_days": 3,
+    "freezer_days": 30,
+    "reheating_instructions": "Reheat gently on the stovetop or in the oven until warmed through."
+  },
+  "metadata": {
+    "author": "Minimalist Baker",
+    "platform": "minimalistbaker",
+    "source": "https://minimalistbaker.com/vegan-chili-cheese-fries/",
+    "country": "Global",
+    "external_id": "minimalistbaker:vegan-chili-cheese-fries",
+    "created_at": "2026-12-24T00:00:00.000Z",
+    "updated_at": "2026-12-24T00:00:00.000Z"
+  }
+}
